@@ -1,0 +1,22 @@
+digraph G { graph [rankdir=TB,bgcolor="white",pad=.35,nodesep=.35,ranksep=.65,fontname="Arial",splines=polyline]; node [shape=box,style="rounded,filled",fillcolor="#f1f5f9",color="#d5dfe9",fontname="Arial",fontsize=12,margin=".18,.12",fontcolor="#203e61"]; edge [color="#91a7bc",arrowsize=.65,penwidth=1.1,fontname="Arial",fontsize=10];
+            raw [label="Seeded simulation
+Raw exports + trusted ledgers"];
+            etl [label="Audited ETL
+268 controlled exceptions · 15 controls",fillcolor="#e8f4ef"];
+            model [label="Clean facts and dimensions
+Integer paise · explicit table grains"];
+            db [label="PostgreSQL SQL analyses
+32 executed business questions"];
+            api [label="FastAPI + SQLite demo
+Validated, parameterised reads"];
+            web [label="React / TypeScript workspace
+Compact extract · live filtering"];
+            reports [label="Excel / MIS / Power BI assets
+Shared metric definitions"];
+            decisions [label="Business decisions
+Inventory · margin · retention"];
+            raw -> etl -> model;
+            model -> db; model -> api; model -> web; model -> reports;
+            {rank=same;db;api;web;reports;}
+            db -> decisions; web -> decisions; reports -> decisions;
+        }

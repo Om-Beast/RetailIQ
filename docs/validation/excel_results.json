@@ -1,0 +1,28 @@
+{
+  "engine": "@oai/artifact-tool",
+  "sheets": 14,
+  "input_edit_test": {
+    "delta_inr": 100,
+    "expected_delta_inr": 100,
+    "restored": true
+  },
+  "main_workbook": "/workspace/scratch/ea4a255d8c77/RetailIQ/reports/excel/RetailIQ_Business_Analytics.xlsx",
+  "native_pivots": false,
+  "native_power_query": false,
+  "previews": [
+    "Executive_Summary.png",
+    "Sales_Analysis.png",
+    "SKU_Performance.png",
+    "Inventory_Ageing.png",
+    "Target_vs_Actual.png",
+    "Returns_Analysis.png",
+    "Reconciliation.png",
+    "Automated_MIS.png",
+    "Data_Dictionary.png",
+    "Formula_Guide.png",
+    "Sales_Source.png",
+    "Monthly_Source.png",
+    "Product_Source.png",
+    "Exceptions.png"
+  ]
+}

@@ -1,0 +1,269 @@
+entity,record_id,rule,severity,resolution
+fact_sales,142394,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,54441,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,13622,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,38341,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,107295,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,79368,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,70005,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,76337,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,55136,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,44732,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,44470,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,58310,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,28803,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,49175,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,36651,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,128676,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,35712,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,63916,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,121873,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,62292,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,113295,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,38638,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,119866,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,29677,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,97875,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,38239,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,35141,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,25825,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,80946,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,1172,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,21385,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,70527,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,69494,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,149205,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,114992,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,49495,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,101729,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,9699,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,83290,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,132420,Duplicate line ID,High,Kept first raw occurrence
+fact_sales,966,Invalid order date,High,Restored field from operational ledger
+fact_sales,1872,Invalid order date,High,Restored field from operational ledger
+fact_sales,6460,Invalid order date,High,Restored field from operational ledger
+fact_sales,19312,Invalid order date,High,Restored field from operational ledger
+fact_sales,25882,Invalid order date,High,Restored field from operational ledger
+fact_sales,28191,Invalid order date,High,Restored field from operational ledger
+fact_sales,32051,Invalid order date,High,Restored field from operational ledger
+fact_sales,40325,Invalid order date,High,Restored field from operational ledger
+fact_sales,46276,Invalid order date,High,Restored field from operational ledger
+fact_sales,52091,Invalid order date,High,Restored field from operational ledger
+fact_sales,52797,Invalid order date,High,Restored field from operational ledger
+fact_sales,78048,Invalid order date,High,Restored field from operational ledger
+fact_sales,78913,Invalid order date,High,Restored field from operational ledger
+fact_sales,82241,Invalid order date,High,Restored field from operational ledger
+fact_sales,84421,Invalid order date,High,Restored field from operational ledger
+fact_sales,89514,Invalid order date,High,Restored field from operational ledger
+fact_sales,89890,Invalid order date,High,Restored field from operational ledger
+fact_sales,97588,Invalid order date,High,Restored field from operational ledger
+fact_sales,113435,Invalid order date,High,Restored field from operational ledger
+fact_sales,124661,Invalid order date,High,Restored field from operational ledger
+fact_sales,128944,Invalid order date,High,Restored field from operational ledger
+fact_sales,130145,Invalid order date,High,Restored field from operational ledger
+fact_sales,143375,Invalid order date,High,Restored field from operational ledger
+fact_sales,144242,Invalid order date,High,Restored field from operational ledger
+fact_sales,9806,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,10739,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,22115,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,29033,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,33114,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,35805,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,36898,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,44150,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,46728,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,49655,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,68694,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,72096,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,76228,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,80962,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,90135,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,91912,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,98048,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,99259,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,106108,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,130930,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,143465,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,149972,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,150404,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,152545,Inconsistent date format,Medium,Parsed explicit day/month/year format
+fact_sales,1394,Missing customer,High,Restored field from operational ledger
+fact_sales,14305,Missing customer,High,Restored field from operational ledger
+fact_sales,22948,Missing customer,High,Restored field from operational ledger
+fact_sales,23660,Missing customer,High,Restored field from operational ledger
+fact_sales,31856,Missing customer,High,Restored field from operational ledger
+fact_sales,33427,Missing customer,High,Restored field from operational ledger
+fact_sales,54439,Missing customer,High,Restored field from operational ledger
+fact_sales,60850,Missing customer,High,Restored field from operational ledger
+fact_sales,64823,Missing customer,High,Restored field from operational ledger
+fact_sales,65945,Missing customer,High,Restored field from operational ledger
+fact_sales,67803,Missing customer,High,Restored field from operational ledger
+fact_sales,71852,Missing customer,High,Restored field from operational ledger
+fact_sales,75410,Missing customer,High,Restored field from operational ledger
+fact_sales,79769,Missing customer,High,Restored field from operational ledger
+fact_sales,82133,Missing customer,High,Restored field from operational ledger
+fact_sales,84419,Missing customer,High,Restored field from operational ledger
+fact_sales,86700,Missing customer,High,Restored field from operational ledger
+fact_sales,101947,Missing customer,High,Restored field from operational ledger
+fact_sales,110670,Missing customer,High,Restored field from operational ledger
+fact_sales,111380,Missing customer,High,Restored field from operational ledger
+fact_sales,126347,Missing customer,High,Restored field from operational ledger
+fact_sales,150955,Missing customer,High,Restored field from operational ledger
+fact_sales,153660,Missing customer,High,Restored field from operational ledger
+fact_sales,154551,Missing customer,High,Restored field from operational ledger
+fact_sales,13610,Orphan product,High,Restored field from operational ledger
+fact_sales,16783,Orphan product,High,Restored field from operational ledger
+fact_sales,17249,Orphan product,High,Restored field from operational ledger
+fact_sales,27555,Orphan product,High,Restored field from operational ledger
+fact_sales,35145,Orphan product,High,Restored field from operational ledger
+fact_sales,44626,Orphan product,High,Restored field from operational ledger
+fact_sales,46383,Orphan product,High,Restored field from operational ledger
+fact_sales,51085,Orphan product,High,Restored field from operational ledger
+fact_sales,51641,Orphan product,High,Restored field from operational ledger
+fact_sales,55141,Orphan product,High,Restored field from operational ledger
+fact_sales,61897,Orphan product,High,Restored field from operational ledger
+fact_sales,76248,Orphan product,High,Restored field from operational ledger
+fact_sales,89191,Orphan product,High,Restored field from operational ledger
+fact_sales,91902,Orphan product,High,Restored field from operational ledger
+fact_sales,96669,Orphan product,High,Restored field from operational ledger
+fact_sales,105692,Orphan product,High,Restored field from operational ledger
+fact_sales,114360,Orphan product,High,Restored field from operational ledger
+fact_sales,116934,Orphan product,High,Restored field from operational ledger
+fact_sales,122345,Orphan product,High,Restored field from operational ledger
+fact_sales,128537,Orphan product,High,Restored field from operational ledger
+fact_sales,137859,Orphan product,High,Restored field from operational ledger
+fact_sales,141163,Orphan product,High,Restored field from operational ledger
+fact_sales,147587,Orphan product,High,Restored field from operational ledger
+fact_sales,152243,Orphan product,High,Restored field from operational ledger
+fact_sales,8067,Negative price,High,Restored field from operational ledger
+fact_sales,8571,Negative price,High,Restored field from operational ledger
+fact_sales,11907,Negative price,High,Restored field from operational ledger
+fact_sales,14564,Negative price,High,Restored field from operational ledger
+fact_sales,17956,Negative price,High,Restored field from operational ledger
+fact_sales,19900,Negative price,High,Restored field from operational ledger
+fact_sales,33931,Negative price,High,Restored field from operational ledger
+fact_sales,46034,Negative price,High,Restored field from operational ledger
+fact_sales,48511,Negative price,High,Restored field from operational ledger
+fact_sales,50726,Negative price,High,Restored field from operational ledger
+fact_sales,60072,Negative price,High,Restored field from operational ledger
+fact_sales,78949,Negative price,High,Restored field from operational ledger
+fact_sales,82337,Negative price,High,Restored field from operational ledger
+fact_sales,85102,Negative price,High,Restored field from operational ledger
+fact_sales,89844,Negative price,High,Restored field from operational ledger
+fact_sales,90284,Negative price,High,Restored field from operational ledger
+fact_sales,90632,Negative price,High,Restored field from operational ledger
+fact_sales,110339,Negative price,High,Restored field from operational ledger
+fact_sales,111031,Negative price,High,Restored field from operational ledger
+fact_sales,111176,Negative price,High,Restored field from operational ledger
+fact_sales,117854,Negative price,High,Restored field from operational ledger
+fact_sales,125279,Negative price,High,Restored field from operational ledger
+fact_sales,149409,Negative price,High,Restored field from operational ledger
+fact_sales,153217,Negative price,High,Restored field from operational ledger
+fact_sales,12704,Invalid quantity,High,Restored field from operational ledger
+fact_sales,28392,Invalid quantity,High,Restored field from operational ledger
+fact_sales,41156,Invalid quantity,High,Restored field from operational ledger
+fact_sales,42382,Invalid quantity,High,Restored field from operational ledger
+fact_sales,49935,Invalid quantity,High,Restored field from operational ledger
+fact_sales,60811,Invalid quantity,High,Restored field from operational ledger
+fact_sales,62751,Invalid quantity,High,Restored field from operational ledger
+fact_sales,68480,Invalid quantity,High,Restored field from operational ledger
+fact_sales,82572,Invalid quantity,High,Restored field from operational ledger
+fact_sales,87516,Invalid quantity,High,Restored field from operational ledger
+fact_sales,90345,Invalid quantity,High,Restored field from operational ledger
+fact_sales,93520,Invalid quantity,High,Restored field from operational ledger
+fact_sales,93773,Invalid quantity,High,Restored field from operational ledger
+fact_sales,96611,Invalid quantity,High,Restored field from operational ledger
+fact_sales,99890,Invalid quantity,High,Restored field from operational ledger
+fact_sales,104079,Invalid quantity,High,Restored field from operational ledger
+fact_sales,109905,Invalid quantity,High,Restored field from operational ledger
+fact_sales,113611,Invalid quantity,High,Restored field from operational ledger
+fact_sales,117897,Invalid quantity,High,Restored field from operational ledger
+fact_sales,124914,Invalid quantity,High,Restored field from operational ledger
+fact_sales,125247,Invalid quantity,High,Restored field from operational ledger
+fact_sales,133812,Invalid quantity,High,Restored field from operational ledger
+fact_sales,139711,Invalid quantity,High,Restored field from operational ledger
+fact_sales,149507,Invalid quantity,High,Restored field from operational ledger
+fact_sales,4539,Invalid discount,High,Restored field from operational ledger
+fact_sales,18926,Invalid discount,High,Restored field from operational ledger
+fact_sales,28082,Invalid discount,High,Restored field from operational ledger
+fact_sales,39064,Invalid discount,High,Restored field from operational ledger
+fact_sales,50096,Invalid discount,High,Restored field from operational ledger
+fact_sales,59235,Invalid discount,High,Restored field from operational ledger
+fact_sales,60028,Invalid discount,High,Restored field from operational ledger
+fact_sales,60172,Invalid discount,High,Restored field from operational ledger
+fact_sales,60441,Invalid discount,High,Restored field from operational ledger
+fact_sales,64417,Invalid discount,High,Restored field from operational ledger
+fact_sales,68512,Invalid discount,High,Restored field from operational ledger
+fact_sales,84361,Invalid discount,High,Restored field from operational ledger
+fact_sales,85302,Invalid discount,High,Restored field from operational ledger
+fact_sales,90873,Invalid discount,High,Restored field from operational ledger
+fact_sales,114893,Invalid discount,High,Restored field from operational ledger
+fact_sales,132157,Invalid discount,High,Restored field from operational ledger
+fact_sales,135775,Invalid discount,High,Restored field from operational ledger
+fact_sales,136066,Invalid discount,High,Restored field from operational ledger
+fact_sales,136268,Invalid discount,High,Restored field from operational ledger
+fact_sales,136811,Invalid discount,High,Restored field from operational ledger
+fact_sales,142866,Invalid discount,High,Restored field from operational ledger
+fact_sales,147935,Invalid discount,High,Restored field from operational ledger
+fact_sales,149364,Invalid discount,High,Restored field from operational ledger
+fact_sales,152436,Invalid discount,High,Restored field from operational ledger
+fact_sales,5406,Missing warehouse,High,Restored field from operational ledger
+fact_sales,7697,Missing warehouse,High,Restored field from operational ledger
+fact_sales,8624,Missing warehouse,High,Restored field from operational ledger
+fact_sales,22774,Missing warehouse,High,Restored field from operational ledger
+fact_sales,25195,Missing warehouse,High,Restored field from operational ledger
+fact_sales,25710,Missing warehouse,High,Restored field from operational ledger
+fact_sales,29184,Missing warehouse,High,Restored field from operational ledger
+fact_sales,34609,Missing warehouse,High,Restored field from operational ledger
+fact_sales,42758,Missing warehouse,High,Restored field from operational ledger
+fact_sales,43072,Missing warehouse,High,Restored field from operational ledger
+fact_sales,45249,Missing warehouse,High,Restored field from operational ledger
+fact_sales,51339,Missing warehouse,High,Restored field from operational ledger
+fact_sales,59241,Missing warehouse,High,Restored field from operational ledger
+fact_sales,59570,Missing warehouse,High,Restored field from operational ledger
+fact_sales,60105,Missing warehouse,High,Restored field from operational ledger
+fact_sales,66434,Missing warehouse,High,Restored field from operational ledger
+fact_sales,68072,Missing warehouse,High,Restored field from operational ledger
+fact_sales,74100,Missing warehouse,High,Restored field from operational ledger
+fact_sales,103521,Missing warehouse,High,Restored field from operational ledger
+fact_sales,118485,Missing warehouse,High,Restored field from operational ledger
+fact_sales,119762,Missing warehouse,High,Restored field from operational ledger
+fact_sales,141535,Missing warehouse,High,Restored field from operational ledger
+fact_sales,143390,Missing warehouse,High,Restored field from operational ledger
+fact_sales,150317,Missing warehouse,High,Restored field from operational ledger
+fact_sales,5265,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,13837,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,14964,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,27284,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,30289,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,30524,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,36465,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,38525,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,42698,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,56444,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,67655,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,70175,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,75655,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,77200,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,82178,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,90928,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,93594,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,109100,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,109520,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,122185,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,122394,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,130588,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,136476,Gross sales discrepancy,High,Restored field from operational ledger
+fact_sales,146593,Gross sales discrepancy,High,Restored field from operational ledger
+fact_returns,27690,Return exceeds fulfilled quantity,Critical,Restored return from operational return ledger
+fact_returns,33502,Return exceeds fulfilled quantity,Critical,Restored return from operational return ledger
+fact_returns,71537,Return exceeds fulfilled quantity,Critical,Restored return from operational return ledger
+fact_returns,148316,Return exceeds fulfilled quantity,Critical,Restored return from operational return ledger
+fact_returns,106661,Return exceeds fulfilled quantity,Critical,Restored return from operational return ledger
+fact_returns,70804,Return exceeds fulfilled quantity,Critical,Restored return from operational return ledger
+fact_returns,92241,Return exceeds fulfilled quantity,Critical,Restored return from operational return ledger
+fact_returns,106895,Return exceeds fulfilled quantity,Critical,Restored return from operational return ledger
+fact_returns,43581,Return exceeds fulfilled quantity,Critical,Restored return from operational return ledger
+fact_returns,38018,Return exceeds fulfilled quantity,Critical,Restored return from operational return ledger
+fact_returns,34945,Return exceeds fulfilled quantity,Critical,Restored return from operational return ledger
+fact_returns,119572,Return exceeds fulfilled quantity,Critical,Restored return from operational return ledger

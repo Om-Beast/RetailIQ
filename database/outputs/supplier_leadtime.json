@@ -1,0 +1,114 @@
+[
+  {
+    "supplier": "Supplier 01",
+    "received_pos": 898,
+    "actual_lead_days": "18.4131403118040089",
+    "average_delay_days": "2.4131403118040089",
+    "late_share": "0.61915367483296213808"
+  },
+  {
+    "supplier": "Supplier 13",
+    "received_pos": 1078,
+    "actual_lead_days": "12.1864564007421150",
+    "average_delay_days": "2.1864564007421150",
+    "late_share": "0.60296846011131725417"
+  },
+  {
+    "supplier": "Supplier 03",
+    "received_pos": 929,
+    "actual_lead_days": "14.1087190527448870",
+    "average_delay_days": "1.1087190527448870",
+    "late_share": "0.58234660925726587729"
+  },
+  {
+    "supplier": "Supplier 06",
+    "received_pos": 615,
+    "actual_lead_days": "13.0650406504065041",
+    "average_delay_days": "1.0650406504065041",
+    "late_share": "0.58211382113821138211"
+  },
+  {
+    "supplier": "Supplier 05",
+    "received_pos": 786,
+    "actual_lead_days": "22.0585241730279898",
+    "average_delay_days": "1.0585241730279898",
+    "late_share": "0.58142493638676844784"
+  },
+  {
+    "supplier": "Supplier 15",
+    "received_pos": 832,
+    "actual_lead_days": "15.0132211538461538",
+    "average_delay_days": "1.0132211538461538",
+    "late_share": "0.56850961538461538462"
+  },
+  {
+    "supplier": "Supplier 04",
+    "received_pos": 868,
+    "actual_lead_days": "26.0103686635944700",
+    "average_delay_days": "1.0103686635944700",
+    "late_share": "0.56912442396313364055"
+  },
+  {
+    "supplier": "Supplier 14",
+    "received_pos": 1017,
+    "actual_lead_days": "19.0000000000000000",
+    "average_delay_days": "1.00000000000000000000",
+    "late_share": "0.57522123893805309735"
+  },
+  {
+    "supplier": "Supplier 12",
+    "received_pos": 506,
+    "actual_lead_days": "12.9960474308300395",
+    "average_delay_days": "0.99604743083003952569",
+    "late_share": "0.57905138339920948617"
+  },
+  {
+    "supplier": "Supplier 08",
+    "received_pos": 830,
+    "actual_lead_days": "16.9807228915662651",
+    "average_delay_days": "0.98072289156626506024",
+    "late_share": "0.56506024096385542169"
+  },
+  {
+    "supplier": "Supplier 16",
+    "received_pos": 660,
+    "actual_lead_days": "16.9469696969696970",
+    "average_delay_days": "0.94696969696969696970",
+    "late_share": "0.55757575757575757576"
+  },
+  {
+    "supplier": "Supplier 07",
+    "received_pos": 777,
+    "actual_lead_days": "17.9395109395109395",
+    "average_delay_days": "0.93951093951093951094",
+    "late_share": "0.57271557271557271557"
+  },
+  {
+    "supplier": "Supplier 10",
+    "received_pos": 517,
+    "actual_lead_days": "13.9361702127659574",
+    "average_delay_days": "0.93617021276595744681",
+    "late_share": "0.55125725338491295938"
+  },
+  {
+    "supplier": "Supplier 02",
+    "received_pos": 935,
+    "actual_lead_days": "9.8866310160427807",
+    "average_delay_days": "0.88663101604278074866",
+    "late_share": "0.54545454545454545455"
+  },
+  {
+    "supplier": "Supplier 11",
+    "received_pos": 742,
+    "actual_lead_days": "9.8854447439353100",
+    "average_delay_days": "0.88544474393530997305",
+    "late_share": "0.54716981132075471698"
+  },
+  {
+    "supplier": "Supplier 09",
+    "received_pos": 657,
+    "actual_lead_days": "20.8280060882800609",
+    "average_delay_days": "0.82800608828006088280",
+    "late_share": "0.54642313546423135464"
+  }
+]

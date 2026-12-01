@@ -1,0 +1,22 @@
+[
+  {
+    "channel": "Fashion Marketplace",
+    "mature_unit_return_rate": "0.21903930728819070110",
+    "shipped_units": "58437"
+  },
+  {
+    "channel": "Value Marketplace",
+    "mature_unit_return_rate": "0.18393030009680542110",
+    "shipped_units": "15495"
+  },
+  {
+    "channel": "DTC Website",
+    "mature_unit_return_rate": "0.09869731240750552683",
+    "shipped_units": "54733"
+  },
+  {
+    "channel": "Retail Stores",
+    "mature_unit_return_rate": "0.06717781402936378467",
+    "shipped_units": "30650"
+  }
+]

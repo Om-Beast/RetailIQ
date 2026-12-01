@@ -1,0 +1,17 @@
+[
+  {
+    "warehouse": "Mumbai FC",
+    "units": "13843",
+    "value_paise": "977551300"
+  },
+  {
+    "warehouse": "Bengaluru FC",
+    "units": "13631",
+    "value_paise": "968481600"
+  },
+  {
+    "warehouse": "Delhi FC",
+    "units": "13162",
+    "value_paise": "914037700"
+  }
+]

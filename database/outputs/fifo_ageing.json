@@ -1,0 +1,27 @@
+[
+  {
+    "age_bucket": "0-30",
+    "units": "9359",
+    "value_paise": "595277700"
+  },
+  {
+    "age_bucket": "31-60",
+    "units": "5286",
+    "value_paise": "299651300"
+  },
+  {
+    "age_bucket": "61-90",
+    "units": "3063",
+    "value_paise": "171657400"
+  },
+  {
+    "age_bucket": "91-180",
+    "units": "5042",
+    "value_paise": "304829400"
+  },
+  {
+    "age_bucket": "180+",
+    "units": "17886",
+    "value_paise": "1488654800"
+  }
+]

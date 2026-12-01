@@ -1,0 +1,258 @@
+[
+  {
+    "number": 1,
+    "slug": "executive_reconciliation",
+    "file": "01_executive_reconciliation.sql",
+    "question": "How much gross sales becomes contribution?",
+    "interpretation": "Read the bridge in paise. Orders are distinct fulfilled orders; an attempted order is not revenue.",
+    "action": "Review the largest cost deductions before expanding discounts."
+  },
+  {
+    "number": 2,
+    "slug": "monthly_mom",
+    "file": "02_monthly_mom.sql",
+    "question": "Which months grew or declined?",
+    "interpretation": "The first month has no previous observation. Growth is a ratio of aggregate currency amounts.",
+    "action": "Investigate channel mix and promotion intensity in declining months."
+  },
+  {
+    "number": 3,
+    "slug": "monthly_yoy",
+    "file": "03_monthly_yoy.sql",
+    "question": "How does monthly revenue compare with the same month last year?",
+    "interpretation": "The simulation includes every month. The first 12 observations have no prior-year baseline.",
+    "action": "Use annual seasonality before attributing a change to a campaign."
+  },
+  {
+    "number": 4,
+    "slug": "channel_profitability",
+    "file": "04_channel_profitability.sql",
+    "question": "Does the highest-revenue channel also have the highest margin?",
+    "interpretation": "Contribution includes fees, shipping and return processing. Fixed overhead is excluded.",
+    "action": "Use contribution and service quality when allocating incremental channel spend."
+  },
+  {
+    "number": 5,
+    "slug": "category_ranking",
+    "file": "05_category_ranking.sql",
+    "question": "Which categories contribute the most revenue?",
+    "interpretation": "Ranking is based on the same returned-order revenue definition used in the dashboard.",
+    "action": "Prioritise commercially significant categories for range reviews."
+  },
+  {
+    "number": 6,
+    "slug": "sku_margin_rank",
+    "file": "06_sku_margin_rank.sql",
+    "question": "Which SKUs produce the highest gross profit?",
+    "interpretation": "Dense rank preserves ties within each category. These are SKU, not style, results.",
+    "action": "Check availability on the strongest profit-generating sizes and colours."
+  },
+  {
+    "number": 7,
+    "slug": "abc_pareto",
+    "file": "07_abc_pareto.sql",
+    "question": "Which SKUs account for the first 80% of revenue?",
+    "interpretation": "The SKU crossing a threshold stays in the preceding class. Ties use product ID for deterministic results.",
+    "action": "Protect availability of A items while reviewing the economics of C inventory."
+  },
+  {
+    "number": 8,
+    "slug": "customer_rfm",
+    "file": "08_customer_rfm.sql",
+    "question": "Which customers have the strongest recent purchase history?",
+    "interpretation": "SQL NTILE uses customer-ID tie breaks; Python uses average-rank quintiles. Exact tied scores can differ, and neither score is predictive CLV.",
+    "action": "Use segment-specific retention messages, not indiscriminate discounts."
+  },
+  {
+    "number": 9,
+    "slug": "repeat_purchase",
+    "file": "09_repeat_purchase.sql",
+    "question": "What share of purchasing customers bought more than once?",
+    "interpretation": "A multi-line order is counted once. The denominator contains actual buyers.",
+    "action": "Track the second-purchase experience for new customers."
+  },
+  {
+    "number": 10,
+    "slug": "cohort_retention",
+    "file": "10_cohort_retention.sql",
+    "question": "Do acquired customer cohorts continue purchasing?",
+    "interpretation": "Only observed periods appear. Future months are unavailable, not zero retention.",
+    "action": "Compare cohorts at equal maturity before judging retention."
+  },
+  {
+    "number": 11,
+    "slug": "latest_inventory",
+    "file": "11_latest_inventory.sql",
+    "question": "Where is the current inventory capital held?",
+    "interpretation": "Inventory is a point-in-time balance. Never sum month-end balances into a stock quantity.",
+    "action": "Review capital allocation between warehouses before placing new orders."
+  },
+  {
+    "number": 12,
+    "slug": "fifo_ageing",
+    "file": "12_fifo_ageing.sql",
+    "question": "How old are the units still held at the cutoff?",
+    "interpretation": "Age comes from remaining receipt layers. Resalable returns preserve original receipt dates.",
+    "action": "Review older layers for transfers and controlled clearance."
+  },
+  {
+    "number": 13,
+    "slug": "dead_stock",
+    "file": "13_dead_stock.sql",
+    "question": "Which old stock has no recent fulfilled demand?",
+    "interpretation": "The LEFT JOIN retains SKUs with no demand records. Cost exposure is not a promised cash recovery.",
+    "action": "Pause procurement and review clearances for these positions."
+  },
+  {
+    "number": 14,
+    "slug": "reorder_plan",
+    "file": "14_reorder_plan.sql",
+    "question": "Which stock positions should enter a replenishment review?",
+    "interpretation": "All 90 calendar days enter the denominator. Supply position includes outstanding purchase orders.",
+    "action": "Review inbound receipt dates and lost sales before approving orders."
+  },
+  {
+    "number": 15,
+    "slug": "inventory_reconciliation",
+    "file": "15_inventory_reconciliation.sql",
+    "question": "Do stock movements reconcile for every SKU and warehouse?",
+    "interpretation": "Every variance should be exactly zero units. Opening stock is an explicit movement.",
+    "action": "Block publication if any position fails reconciliation."
+  },
+  {
+    "number": 16,
+    "slug": "return_reasons",
+    "file": "16_return_reasons.sql",
+    "question": "Which return reasons account for the most units and refunds?",
+    "interpretation": "Reasons are categorical simulation outcomes. Refunds reflect actual partial-return quantities.",
+    "action": "Inspect fit-related reasons alongside size-level demand and returns."
+  },
+  {
+    "number": 17,
+    "slug": "return_fact_reconciliation",
+    "file": "17_return_fact_reconciliation.sql",
+    "question": "Do enriched sales refunds equal the independent return fact?",
+    "interpretation": "Return facts are aggregated to their sales-line grain before joining. Expected mismatches are zero.",
+    "action": "Fail the reporting run on a return reconciliation mismatch."
+  },
+  {
+    "number": 18,
+    "slug": "discount_profitability",
+    "file": "18_discount_profitability.sql",
+    "question": "How does contribution vary with discount depth?",
+    "interpretation": "Band comparisons mix products and channels. They do not prove a causal discount effect.",
+    "action": "Review deeply discounted, low-contribution ranges before the next campaign."
+  },
+  {
+    "number": 19,
+    "slug": "regional_sales",
+    "file": "19_regional_sales.sql",
+    "question": "Which customer regions contribute the most?",
+    "interpretation": "Region belongs to the customer; warehouse is a different operational dimension.",
+    "action": "Compare local availability and category preferences before planning supply."
+  },
+  {
+    "number": 20,
+    "slug": "running_revenue",
+    "file": "20_running_revenue.sql",
+    "question": "What is cumulative realised revenue through the period?",
+    "interpretation": "Daily totals are aggregated before the running window is applied.",
+    "action": "Compare pace against the seasonally appropriate sales plan."
+  },
+  {
+    "number": 21,
+    "slug": "receipt_gaps",
+    "file": "21_receipt_gaps.sql",
+    "question": "Where are the largest gaps between receipts?",
+    "interpretation": "LEAD measures the next observed receipt, not an assumed supplier commitment.",
+    "action": "Investigate receipt gaps on SKUs that also have stockout attempts."
+  },
+  {
+    "number": 22,
+    "slug": "supplier_leadtime",
+    "file": "22_supplier_leadtime.sql",
+    "question": "Which suppliers frequently miss expected dates?",
+    "interpretation": "Outstanding POs are excluded from realised lead-time averages.",
+    "action": "Update supplier conversations and lead-time assumptions using observed delays."
+  },
+  {
+    "number": 23,
+    "slug": "largest_line_per_order",
+    "file": "23_largest_line_per_order.sql",
+    "question": "Which line contributes the most revenue to each order?",
+    "interpretation": "ROW_NUMBER returns exactly one deterministic line per order.",
+    "action": "Use the dominant basket item to inspect purchase and return behaviour."
+  },
+  {
+    "number": 24,
+    "slug": "target_variance",
+    "file": "24_target_variance.sql",
+    "question": "Which month, channel and category combinations miss plan?",
+    "interpretation": "Facts are aggregated independently to the target grain before joining, avoiding multiplied targets.",
+    "action": "Prioritise material negative variances and inspect availability versus demand."
+  },
+  {
+    "number": 25,
+    "slug": "transfer_candidates",
+    "file": "25_transfer_candidates.sql",
+    "question": "Where could stock transfers reduce an imbalance?",
+    "interpretation": "Transfers are advisory candidates. The query does not model transport cost, service time or reserved commitments.",
+    "action": "Validate transit time and inbound POs before authorising any transfer."
+  },
+  {
+    "number": 26,
+    "slug": "promotion_review",
+    "file": "26_promotion_review.sql",
+    "question": "Which promotion rules coincide with weak contribution?",
+    "interpretation": "Campaign exposure is observational. Discounts and channel mix move together by design.",
+    "action": "Consider a controlled test before making a broad causal claim."
+  },
+  {
+    "number": 27,
+    "slug": "customer_affinity",
+    "file": "27_customer_affinity.sql",
+    "question": "What is each customer's highest-spend category?",
+    "interpretation": "Affinity is historical spending preference, not a prediction.",
+    "action": "Use relevant category content while avoiding unsupported personalisation claims."
+  },
+  {
+    "number": 28,
+    "slug": "inventory_sellthrough",
+    "file": "28_inventory_sellthrough.sql",
+    "question": "How much available stock was shipped during the full simulation?",
+    "interpretation": "Gross unit sell-through = shipments / (opening + receipts + resalable returns). Returned units can re-enter supply; net sell-through would use retained units.",
+    "action": "Compare like categories and time windows when reviewing stock productivity."
+  },
+  {
+    "number": 29,
+    "slug": "sampled_gmroi",
+    "file": "29_sampled_gmroi.sql",
+    "question": "Which categories earn the most gross profit per inventory rupee?",
+    "interpretation": "The average uses sampled opening and month-end balances, not a daily time-weighted inventory mean. Ratios cover the full 730-day period.",
+    "action": "Review low stock productivity alongside seasonality, availability and ageing."
+  },
+  {
+    "number": 30,
+    "slug": "stockout_attempts",
+    "file": "30_stockout_attempts.sql",
+    "question": "Which SKUs lose the largest share of order attempts?",
+    "interpretation": "This rate measures attempted order lines in the simulator; it is not a demand-loss estimate for a real company.",
+    "action": "Prioritise supply reviews for sustained demand with repeated availability failures."
+  },
+  {
+    "number": 31,
+    "slug": "mature_returns",
+    "file": "31_mature_returns.sql",
+    "question": "How do return rates change when recent, immature orders are excluded?",
+    "interpretation": "The simulator allows up to 25 days to return. Excluding newer orders reduces right-censoring.",
+    "action": "Use a mature cohort to compare channel or product return rates."
+  },
+  {
+    "number": 32,
+    "slug": "monthly_mix_shift",
+    "file": "32_monthly_mix_shift.sql",
+    "question": "Is channel mix associated with changes in contribution?",
+    "interpretation": "A greater share in a lower-contribution channel can dilute blended margin even if sales rise.",
+    "action": "Separate mix, fees, returns and discount hypotheses before changing spend."
+  }
+]

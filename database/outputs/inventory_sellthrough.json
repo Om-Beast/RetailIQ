@@ -1,0 +1,50 @@
+[
+  {
+    "category": "Oversized Clothing",
+    "shipped_units": "27964",
+    "available_units": "31937",
+    "gross_sellthrough": "0.87559883520681341391"
+  },
+  {
+    "category": "T-shirts",
+    "shipped_units": "24117",
+    "available_units": "28146",
+    "gross_sellthrough": "0.85685354934981880196"
+  },
+  {
+    "category": "Shirts",
+    "shipped_units": "24668",
+    "available_units": "28884",
+    "gross_sellthrough": "0.85403683700318515441"
+  },
+  {
+    "category": "Cargo Pants",
+    "shipped_units": "20434",
+    "available_units": "24486",
+    "gross_sellthrough": "0.83451768357428734787"
+  },
+  {
+    "category": "Accessories",
+    "shipped_units": "19664",
+    "available_units": "26046",
+    "gross_sellthrough": "0.75497197266374875221"
+  },
+  {
+    "category": "Hoodies",
+    "shipped_units": "16297",
+    "available_units": "21841",
+    "gross_sellthrough": "0.74616546861407444714"
+  },
+  {
+    "category": "Jackets",
+    "shipped_units": "16542",
+    "available_units": "22341",
+    "gross_sellthrough": "0.74043238888142876326"
+  },
+  {
+    "category": "Jeans",
+    "shipped_units": "18781",
+    "available_units": "25422",
+    "gross_sellthrough": "0.73876956966407049013"
+  }
+]

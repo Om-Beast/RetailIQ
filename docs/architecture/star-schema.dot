@@ -1,0 +1,37 @@
+digraph G { graph [rankdir=TB,bgcolor="white",pad=.35,nodesep=.35,ranksep=.65,fontname="Arial",splines=polyline]; node [shape=box,style="rounded,filled",fillcolor="#f1f5f9",color="#d5dfe9",fontname="Arial",fontsize=12,margin=".18,.12",fontcolor="#203e61"]; edge [color="#91a7bc",arrowsize=.65,penwidth=1.1,fontname="Arial",fontsize=10];
+            sales [label="fact_sales
+One attempted order line",fillcolor="#e5f1ed"];
+            product [label="dim_product
+One SKU"];
+            customer [label="dim_customer
+One customer"];
+            date [label="dim_date
+One calendar day"];
+            channel [label="dim_channel
+One channel"];
+            warehouse [label="dim_warehouse
+One fulfilment centre"];
+            promotion [label="dim_promotion
+One promotion rule"];
+            supplier [label="dim_supplier
+One supplier"];
+            stock [label="fact_inventory_snapshot
+SKU / warehouse / sampled date"];
+            ret [label="fact_returns
+One partial return event"];
+            moves [label="fact_inventory_movements
+One signed receipt allocation"];
+            po [label="fact_purchase_orders
+One SKU / warehouse PO"];
+            targets [label="fact_sales_targets
+Month / channel / category / warehouse"];
+            {rank=same;product;customer;date;channel;}
+            product -> sales; customer -> sales; date -> sales; channel -> sales;
+            promotion -> sales; warehouse -> sales;
+            sales -> stock [style=invis];
+            product -> stock; product -> ret; product -> moves; product -> po;
+            warehouse -> stock; warehouse -> moves; warehouse -> po; warehouse -> targets;
+            channel -> targets; supplier -> product; supplier -> po;
+            {rank=same;stock;ret;moves;}
+            {rank=same;po;targets;}
+        }

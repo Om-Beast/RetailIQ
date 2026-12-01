@@ -1,0 +1,17 @@
+supplier_id,supplier,lead_time_days,moq
+1,Supplier 01,16,12
+2,Supplier 02,9,12
+3,Supplier 03,13,12
+4,Supplier 04,25,12
+5,Supplier 05,21,12
+6,Supplier 06,12,12
+7,Supplier 07,17,12
+8,Supplier 08,16,12
+9,Supplier 09,20,12
+10,Supplier 10,13,12
+11,Supplier 11,9,12
+12,Supplier 12,12,12
+13,Supplier 13,10,12
+14,Supplier 14,18,12
+15,Supplier 15,14,12
+16,Supplier 16,16,12

@@ -1,0 +1,11 @@
+flowchart TD
+  Sim["Seeded retail simulation"] --> Raw["Raw exports and trusted ledgers"]
+  Raw --> ETL["Audited cleaning and reconciliation"]
+  ETL --> Model["Clean facts and dimensions"]
+  Model --> SQL["PostgreSQL analyses"]
+  Model --> API["FastAPI and SQLite demo"]
+  Model --> Static["Compact analytical extract"]
+  Model --> Reports["Excel and Power BI assets"]
+  Static --> Web["React decision workspace"]
+  API --> Local["Local API clients"]
+  SQL --> Cases["Calculated business case study"]

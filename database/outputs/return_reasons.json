@@ -1,0 +1,22 @@
+[
+  {
+    "reason": "Size / fit",
+    "returned_units": "13128",
+    "refund_paise": "1560663293"
+  },
+  {
+    "reason": "Changed mind",
+    "returned_units": "6086",
+    "refund_paise": "725724678"
+  },
+  {
+    "reason": "Quality issue",
+    "returned_units": "3346",
+    "refund_paise": "390657420"
+  },
+  {
+    "reason": "Wrong item",
+    "returned_units": "1147",
+    "refund_paise": "132320932"
+  }
+]

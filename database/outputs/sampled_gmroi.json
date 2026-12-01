@@ -1,0 +1,66 @@
+[
+  {
+    "category": "Oversized Clothing",
+    "profit_paise": "1126376815",
+    "cogs_paise": "1179598800",
+    "average_sampled_inventory_paise": "187464144.00000000",
+    "period_gmroi": "6.0084920292810768",
+    "period_turnover": "6.2923969076454429"
+  },
+  {
+    "category": "T-shirts",
+    "profit_paise": "816585791",
+    "cogs_paise": "839999000",
+    "average_sampled_inventory_paise": "152830972.00000000",
+    "period_gmroi": "5.3430648272000783",
+    "period_turnover": "5.4962615823708823"
+  },
+  {
+    "category": "Shirts",
+    "profit_paise": "1068614879",
+    "cogs_paise": "1165047300",
+    "average_sampled_inventory_paise": "222595388.00000000",
+    "period_gmroi": "4.8007053901763679",
+    "period_turnover": "5.2339238043871780"
+  },
+  {
+    "category": "Cargo Pants",
+    "profit_paise": "1218547849",
+    "cogs_paise": "1314296400",
+    "average_sampled_inventory_paise": "257830448.00000000",
+    "period_gmroi": "4.7261596078055141",
+    "period_turnover": "5.0975220738863239"
+  },
+  {
+    "category": "Accessories",
+    "profit_paise": "440284901",
+    "cogs_paise": "460495200",
+    "average_sampled_inventory_paise": "185705808.00000000",
+    "period_gmroi": "2.3708730800708182",
+    "period_turnover": "2.4797027349839268"
+  },
+  {
+    "category": "Jeans",
+    "profit_paise": "1117591643",
+    "cogs_paise": "1256583400",
+    "average_sampled_inventory_paise": "510895528.00000000",
+    "period_gmroi": "2.1875150236194669",
+    "period_turnover": "2.4595701687175465"
+  },
+  {
+    "category": "Jackets",
+    "profit_paise": "1773146899",
+    "cogs_paise": "1884383400",
+    "average_sampled_inventory_paise": "854460900.00000000",
+    "period_gmroi": "2.0751644680289057",
+    "period_turnover": "2.2053477227571209"
+  },
+  {
+    "category": "Hoodies",
+    "profit_paise": "1193101937",
+    "cogs_paise": "1267875800",
+    "average_sampled_inventory_paise": "584772680.00000000",
+    "period_gmroi": "2.0402833063268277",
+    "period_turnover": "2.1681515627576856"
+  }
+]

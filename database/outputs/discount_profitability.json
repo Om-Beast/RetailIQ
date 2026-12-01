@@ -1,0 +1,26 @@
+[
+  {
+    "discount_band": "<15%",
+    "revenue_paise": "8806781243",
+    "contribution_margin": "0.48886780450258993676",
+    "fulfilled_lines": 60532
+  },
+  {
+    "discount_band": "15-29%",
+    "revenue_paise": "5652290672",
+    "contribution_margin": "0.22493141998129709774",
+    "fulfilled_lines": 47365
+  },
+  {
+    "discount_band": "30-44%",
+    "revenue_paise": "3519811699",
+    "contribution_margin": "-0.06804229046344788571",
+    "fulfilled_lines": 38680
+  },
+  {
+    "discount_band": "45%+",
+    "revenue_paise": "143646400",
+    "contribution_margin": "-0.25984207749028169171",
+    "fulfilled_lines": 1808
+  }
+]

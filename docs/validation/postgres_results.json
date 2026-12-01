@@ -1,0 +1,201 @@
+{
+  "engine": "PGlite: real PostgreSQL compiled to WebAssembly, embedded, not a networked PostgreSQL server",
+  "version": "PostgreSQL 17.5 on x86_64-pc-linux-gnu, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 3.1.74 (1092ec30a3fb1d46b1782ff1b4db5094d3d06ae5), 32-bit",
+  "elapsed_seconds": 22.45,
+  "query_count": 32,
+  "checks": [
+    {
+      "check": "PostgreSQL sales count",
+      "passed": true,
+      "observed": 155069
+    },
+    {
+      "check": "PostgreSQL vs Python net revenue paise",
+      "passed": true,
+      "observed": 18122530014
+    },
+    {
+      "check": "PostgreSQL vs Python contribution paise",
+      "passed": true,
+      "observed": 5299908149
+    },
+    {
+      "check": "PostgreSQL FIFO ageing vs Python paise",
+      "passed": true,
+      "observed": 1793484200
+    },
+    {
+      "check": "SQL 1: executive_reconciliation",
+      "passed": true,
+      "rows": 1
+    },
+    {
+      "check": "SQL 2: monthly_mom",
+      "passed": true,
+      "rows": 24
+    },
+    {
+      "check": "SQL 3: monthly_yoy",
+      "passed": true,
+      "rows": 24
+    },
+    {
+      "check": "SQL 4: channel_profitability",
+      "passed": true,
+      "rows": 4
+    },
+    {
+      "check": "SQL 5: category_ranking",
+      "passed": true,
+      "rows": 8
+    },
+    {
+      "check": "SQL 6: sku_margin_rank",
+      "passed": true,
+      "rows": 50
+    },
+    {
+      "check": "SQL 7: abc_pareto",
+      "passed": true,
+      "rows": 1277
+    },
+    {
+      "check": "SQL 8: customer_rfm",
+      "passed": true,
+      "rows": 11845
+    },
+    {
+      "check": "SQL 9: repeat_purchase",
+      "passed": true,
+      "rows": 1
+    },
+    {
+      "check": "SQL 10: cohort_retention",
+      "passed": true,
+      "rows": 300
+    },
+    {
+      "check": "SQL 11: latest_inventory",
+      "passed": true,
+      "rows": 3
+    },
+    {
+      "check": "SQL 12: fifo_ageing",
+      "passed": true,
+      "rows": 5
+    },
+    {
+      "check": "SQL 13: dead_stock",
+      "passed": true,
+      "rows": 229
+    },
+    {
+      "check": "SQL 14: reorder_plan",
+      "passed": true,
+      "rows": 3840
+    },
+    {
+      "check": "SQL 15: inventory_reconciliation",
+      "passed": true,
+      "rows": 3840
+    },
+    {
+      "check": "PostgreSQL all SKU warehouse movements reconcile",
+      "passed": true,
+      "positions": 3840
+    },
+    {
+      "check": "SQL 16: return_reasons",
+      "passed": true,
+      "rows": 4
+    },
+    {
+      "check": "SQL 17: return_fact_reconciliation",
+      "passed": true,
+      "rows": 1
+    },
+    {
+      "check": "PostgreSQL independent returns reconcile",
+      "passed": true
+    },
+    {
+      "check": "SQL 18: discount_profitability",
+      "passed": true,
+      "rows": 4
+    },
+    {
+      "check": "SQL 19: regional_sales",
+      "passed": true,
+      "rows": 4
+    },
+    {
+      "check": "SQL 20: running_revenue",
+      "passed": true,
+      "rows": 730
+    },
+    {
+      "check": "SQL 21: receipt_gaps",
+      "passed": true,
+      "rows": 50
+    },
+    {
+      "check": "SQL 22: supplier_leadtime",
+      "passed": true,
+      "rows": 16
+    },
+    {
+      "check": "SQL 23: largest_line_per_order",
+      "passed": true,
+      "rows": 50
+    },
+    {
+      "check": "SQL 24: target_variance",
+      "passed": true,
+      "rows": 2304
+    },
+    {
+      "check": "SQL 25: transfer_candidates",
+      "passed": true,
+      "rows": 25
+    },
+    {
+      "check": "SQL 26: promotion_review",
+      "passed": true,
+      "rows": 4
+    },
+    {
+      "check": "SQL 27: customer_affinity",
+      "passed": true,
+      "rows": 100
+    },
+    {
+      "check": "SQL 28: inventory_sellthrough",
+      "passed": true,
+      "rows": 8
+    },
+    {
+      "check": "SQL 29: sampled_gmroi",
+      "passed": true,
+      "rows": 8
+    },
+    {
+      "check": "SQL 30: stockout_attempts",
+      "passed": true,
+      "rows": 50
+    },
+    {
+      "check": "SQL 31: mature_returns",
+      "passed": true,
+      "rows": 4
+    },
+    {
+      "check": "SQL 32: monthly_mix_shift",
+      "passed": true,
+      "rows": 96
+    },
+    {
+      "check": "Over-return CHECK rejects invalid data",
+      "passed": true
+    }
+  ]
+}

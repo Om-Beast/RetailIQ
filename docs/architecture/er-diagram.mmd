@@ -1,0 +1,23 @@
+erDiagram
+  dim_supplier ||--o{ dim_product : supplies
+  dim_supplier ||--o{ fact_purchase_orders : receives
+  dim_product ||--o{ fact_sales : identifies
+  dim_product ||--o{ fact_returns : identifies
+  dim_product ||--o{ fact_inventory_snapshot : values
+  dim_product ||--o{ fact_inventory_movements : moves
+  dim_product ||--o{ fact_purchase_orders : orders
+  dim_customer ||--o{ fact_sales : buys
+  dim_channel ||--o{ fact_sales : sells
+  dim_channel ||--o{ fact_returns : returns
+  dim_channel ||--o{ fact_sales_targets : plans
+  dim_promotion ||--o{ fact_sales : prices
+  dim_date ||--o{ fact_sales : dates
+  dim_warehouse ||--o{ fact_sales : fulfils
+  dim_warehouse ||--o{ fact_returns : receives
+  dim_warehouse ||--o{ fact_inventory_snapshot : holds
+  dim_warehouse ||--o{ fact_inventory_movements : records
+  dim_warehouse ||--o{ fact_purchase_orders : receives
+  dim_warehouse ||--o{ fact_sales_targets : plans
+  fact_sales ||--o{ fact_returns : references
+  dim_product ||--o{ inventory_receipt_layers : ages
+  dim_warehouse ||--o{ inventory_receipt_layers : holds

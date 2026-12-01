@@ -1,0 +1,2102 @@
+[
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2024-12-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 2273,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2025-01-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 649,
+    "retention": "0.28552573691157061153"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2025-02-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 605,
+    "retention": "0.26616805983282006159"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2025-03-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 652,
+    "retention": "0.28684557853057633084"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2025-04-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 611,
+    "retention": "0.26880774307083150022"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2025-05-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 670,
+    "retention": "0.29476462824461064672"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2025-06-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 673,
+    "retention": "0.29608446986361636604"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2025-07-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 700,
+    "retention": "0.30796304443466783986"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2025-08-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 711,
+    "retention": "0.31280246370435547734"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2025-09-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 686,
+    "retention": "0.30180378354597448306"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2025-10-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 908,
+    "retention": "0.39947206335239771227"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2025-11-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 911,
+    "retention": "0.40079190497140343159"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2025-12-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 733,
+    "retention": "0.32248130224373075231"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 774,
+    "retention": "0.34051913770347558293"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 723,
+    "retention": "0.31808183018037835460"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 792,
+    "retention": "0.34843818741750989881"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 747,
+    "retention": "0.32864056313242410911"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 799,
+    "retention": "0.35151781786185657721"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 807,
+    "retention": "0.35503739551253849538"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 850,
+    "retention": "0.37395512538495380554"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 836,
+    "retention": "0.36779586449626044875"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 806,
+    "retention": "0.35459744830620325561"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 1059,
+    "retention": "0.46590409150901891773"
+  },
+  {
+    "cohort": "2024-12-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 2273,
+    "active_customers": 1012,
+    "retention": "0.44522657281126264848"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2025-01-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 1592,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2025-02-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 333,
+    "retention": "0.20917085427135678392"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2025-03-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 380,
+    "retention": "0.23869346733668341709"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2025-04-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 340,
+    "retention": "0.21356783919597989950"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2025-05-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 401,
+    "retention": "0.25188442211055276382"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2025-06-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 387,
+    "retention": "0.24309045226130653266"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2025-07-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 389,
+    "retention": "0.24434673366834170854"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2025-08-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 418,
+    "retention": "0.26256281407035175879"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2025-09-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 419,
+    "retention": "0.26319095477386934673"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2025-10-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 588,
+    "retention": "0.36934673366834170854"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2025-11-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 546,
+    "retention": "0.34296482412060301508"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2025-12-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 451,
+    "retention": "0.28329145728643216080"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 448,
+    "retention": "0.28140703517587939698"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 420,
+    "retention": "0.26381909547738693467"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 471,
+    "retention": "0.29585427135678391960"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 452,
+    "retention": "0.28391959798994974874"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 507,
+    "retention": "0.31846733668341708543"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 449,
+    "retention": "0.28203517587939698492"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 471,
+    "retention": "0.29585427135678391960"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 479,
+    "retention": "0.30087939698492462312"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 473,
+    "retention": "0.29711055276381909548"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 640,
+    "retention": "0.40201005025125628141"
+  },
+  {
+    "cohort": "2025-01-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 1592,
+    "active_customers": 645,
+    "retention": "0.40515075376884422111"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2025-02-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 1185,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2025-03-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 277,
+    "retention": "0.23375527426160337553"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2025-04-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 272,
+    "retention": "0.22953586497890295359"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2025-05-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 269,
+    "retention": "0.22700421940928270042"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2025-06-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 272,
+    "retention": "0.22953586497890295359"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2025-07-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 287,
+    "retention": "0.24219409282700421941"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2025-08-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 255,
+    "retention": "0.21518987341772151899"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2025-09-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 271,
+    "retention": "0.22869198312236286920"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2025-10-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 362,
+    "retention": "0.30548523206751054852"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2025-11-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 392,
+    "retention": "0.33080168776371308017"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2025-12-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 307,
+    "retention": "0.25907172995780590717"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 290,
+    "retention": "0.24472573839662447257"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 285,
+    "retention": "0.24050632911392405063"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 293,
+    "retention": "0.24725738396624472574"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 319,
+    "retention": "0.26919831223628691983"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 323,
+    "retention": "0.27257383966244725738"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 305,
+    "retention": "0.25738396624472573840"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 317,
+    "retention": "0.26751054852320675105"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 301,
+    "retention": "0.25400843881856540084"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 348,
+    "retention": "0.29367088607594936709"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 453,
+    "retention": "0.38227848101265822785"
+  },
+  {
+    "cohort": "2025-02-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 1185,
+    "active_customers": 465,
+    "retention": "0.39240506329113924051"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2025-03-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 1110,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2025-04-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 217,
+    "retention": "0.19549549549549549550"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2025-05-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 217,
+    "retention": "0.19549549549549549550"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2025-06-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 225,
+    "retention": "0.20270270270270270270"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2025-07-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 216,
+    "retention": "0.19459459459459459459"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2025-08-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 237,
+    "retention": "0.21351351351351351351"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2025-09-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 234,
+    "retention": "0.21081081081081081081"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2025-10-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 346,
+    "retention": "0.31171171171171171171"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2025-11-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 319,
+    "retention": "0.28738738738738738739"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2025-12-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 256,
+    "retention": "0.23063063063063063063"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 234,
+    "retention": "0.21081081081081081081"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 274,
+    "retention": "0.24684684684684684685"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 290,
+    "retention": "0.26126126126126126126"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 254,
+    "retention": "0.22882882882882882883"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 259,
+    "retention": "0.23333333333333333333"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 274,
+    "retention": "0.24684684684684684685"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 267,
+    "retention": "0.24054054054054054054"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 269,
+    "retention": "0.24234234234234234234"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 272,
+    "retention": "0.24504504504504504505"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 423,
+    "retention": "0.38108108108108108108"
+  },
+  {
+    "cohort": "2025-03-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 1110,
+    "active_customers": 372,
+    "retention": "0.33513513513513513514"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2025-04-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 904,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2025-05-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 194,
+    "retention": "0.21460176991150442478"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2025-06-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 167,
+    "retention": "0.18473451327433628319"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2025-07-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 165,
+    "retention": "0.18252212389380530973"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2025-08-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 192,
+    "retention": "0.21238938053097345133"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2025-09-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 178,
+    "retention": "0.19690265486725663717"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2025-10-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 232,
+    "retention": "0.25663716814159292035"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2025-11-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 269,
+    "retention": "0.29756637168141592920"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2025-12-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 208,
+    "retention": "0.23008849557522123894"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 204,
+    "retention": "0.22566371681415929204"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 195,
+    "retention": "0.21570796460176991150"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 207,
+    "retention": "0.22898230088495575221"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 206,
+    "retention": "0.22787610619469026549"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 211,
+    "retention": "0.23340707964601769912"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 217,
+    "retention": "0.24004424778761061947"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 216,
+    "retention": "0.23893805309734513274"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 237,
+    "retention": "0.26216814159292035398"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 222,
+    "retention": "0.24557522123893805310"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 324,
+    "retention": "0.35840707964601769912"
+  },
+  {
+    "cohort": "2025-04-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 904,
+    "active_customers": 320,
+    "retention": "0.35398230088495575221"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2025-05-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 809,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2025-06-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 141,
+    "retention": "0.17428924598269468480"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2025-07-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 165,
+    "retention": "0.20395550061804697157"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2025-08-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 162,
+    "retention": "0.20024721878862793572"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2025-09-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 152,
+    "retention": "0.18788627935723114957"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2025-10-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 227,
+    "retention": "0.28059332509270704574"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2025-11-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 203,
+    "retention": "0.25092707045735475896"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2025-12-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 177,
+    "retention": "0.21878862793572311496"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 166,
+    "retention": "0.20519159456118665019"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 173,
+    "retention": "0.21384425216316440049"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 175,
+    "retention": "0.21631644004944375773"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 151,
+    "retention": "0.18665018541409147095"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 183,
+    "retention": "0.22620519159456118665"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 183,
+    "retention": "0.22620519159456118665"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 195,
+    "retention": "0.24103831891223733004"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 192,
+    "retention": "0.23733003708281829419"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 184,
+    "retention": "0.22744128553770086527"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 271,
+    "retention": "0.33498145859085290482"
+  },
+  {
+    "cohort": "2025-05-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 809,
+    "active_customers": 234,
+    "retention": "0.28924598269468479604"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2025-06-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 623,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2025-07-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 117,
+    "retention": "0.18780096308186195827"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2025-08-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 119,
+    "retention": "0.19101123595505617978"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2025-09-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 103,
+    "retention": "0.16532905296950240770"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2025-10-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 175,
+    "retention": "0.28089887640449438202"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2025-11-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 164,
+    "retention": "0.26324237560192616372"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2025-12-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 132,
+    "retention": "0.21187800963081861958"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 120,
+    "retention": "0.19261637239165329053"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 118,
+    "retention": "0.18940609951845906902"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 133,
+    "retention": "0.21348314606741573034"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 134,
+    "retention": "0.21508828250401284109"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 134,
+    "retention": "0.21508828250401284109"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 133,
+    "retention": "0.21348314606741573034"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 150,
+    "retention": "0.24077046548956661316"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 130,
+    "retention": "0.20866773675762439807"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 142,
+    "retention": "0.22792937399678972713"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 178,
+    "retention": "0.28571428571428571429"
+  },
+  {
+    "cohort": "2025-06-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 623,
+    "active_customers": 187,
+    "retention": "0.30016051364365971108"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2025-07-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 516,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2025-08-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 79,
+    "retention": "0.15310077519379844961"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2025-09-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 86,
+    "retention": "0.16666666666666666667"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2025-10-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 130,
+    "retention": "0.25193798449612403101"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2025-11-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 129,
+    "retention": "0.25000000000000000000"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2025-12-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 99,
+    "retention": "0.19186046511627906977"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 112,
+    "retention": "0.21705426356589147287"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 91,
+    "retention": "0.17635658914728682171"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 107,
+    "retention": "0.20736434108527131783"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 87,
+    "retention": "0.16860465116279069767"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 113,
+    "retention": "0.21899224806201550388"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 106,
+    "retention": "0.20542635658914728682"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 104,
+    "retention": "0.20155038759689922481"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 107,
+    "retention": "0.20736434108527131783"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 113,
+    "retention": "0.21899224806201550388"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 144,
+    "retention": "0.27906976744186046512"
+  },
+  {
+    "cohort": "2025-07-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 516,
+    "active_customers": 165,
+    "retention": "0.31976744186046511628"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2025-08-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 462,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2025-09-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 66,
+    "retention": "0.14285714285714285714"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2025-10-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 121,
+    "retention": "0.26190476190476190476"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2025-11-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 115,
+    "retention": "0.24891774891774891775"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2025-12-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 78,
+    "retention": "0.16883116883116883117"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 87,
+    "retention": "0.18831168831168831169"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 79,
+    "retention": "0.17099567099567099567"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 85,
+    "retention": "0.18398268398268398268"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 88,
+    "retention": "0.19047619047619047619"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 92,
+    "retention": "0.19913419913419913420"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 91,
+    "retention": "0.19696969696969696970"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 106,
+    "retention": "0.22943722943722943723"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 93,
+    "retention": "0.20129870129870129870"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 103,
+    "retention": "0.22294372294372294372"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 147,
+    "retention": "0.31818181818181818182"
+  },
+  {
+    "cohort": "2025-08-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 462,
+    "active_customers": 135,
+    "retention": "0.29220779220779220779"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2025-09-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 333,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2025-10-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 75,
+    "retention": "0.22522522522522522523"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2025-11-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 101,
+    "retention": "0.30330330330330330330"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2025-12-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 48,
+    "retention": "0.14414414414414414414"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 60,
+    "retention": "0.18018018018018018018"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 47,
+    "retention": "0.14114114114114114114"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 67,
+    "retention": "0.20120120120120120120"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 59,
+    "retention": "0.17717717717717717718"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 60,
+    "retention": "0.18018018018018018018"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 62,
+    "retention": "0.18618618618618618619"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 70,
+    "retention": "0.21021021021021021021"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 66,
+    "retention": "0.19819819819819819820"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 61,
+    "retention": "0.18318318318318318318"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 104,
+    "retention": "0.31231231231231231231"
+  },
+  {
+    "cohort": "2025-09-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 333,
+    "active_customers": 85,
+    "retention": "0.25525525525525525526"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2025-10-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 450,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2025-11-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 113,
+    "retention": "0.25111111111111111111"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2025-12-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 78,
+    "retention": "0.17333333333333333333"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 89,
+    "retention": "0.19777777777777777778"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 75,
+    "retention": "0.16666666666666666667"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 87,
+    "retention": "0.19333333333333333333"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 76,
+    "retention": "0.16888888888888888889"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 102,
+    "retention": "0.22666666666666666667"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 96,
+    "retention": "0.21333333333333333333"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 97,
+    "retention": "0.21555555555555555556"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 90,
+    "retention": "0.20000000000000000000"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 90,
+    "retention": "0.20000000000000000000"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 139,
+    "retention": "0.30888888888888888889"
+  },
+  {
+    "cohort": "2025-10-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 450,
+    "active_customers": 108,
+    "retention": "0.24000000000000000000"
+  },
+  {
+    "cohort": "2025-11-01T00:00:00.000Z",
+    "month": "2025-11-01T00:00:00.000Z",
+    "cohort_size": 354,
+    "active_customers": 354,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2025-11-01T00:00:00.000Z",
+    "month": "2025-12-01T00:00:00.000Z",
+    "cohort_size": 354,
+    "active_customers": 60,
+    "retention": "0.16949152542372881356"
+  },
+  {
+    "cohort": "2025-11-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 354,
+    "active_customers": 63,
+    "retention": "0.17796610169491525424"
+  },
+  {
+    "cohort": "2025-11-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 354,
+    "active_customers": 52,
+    "retention": "0.14689265536723163842"
+  },
+  {
+    "cohort": "2025-11-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 354,
+    "active_customers": 57,
+    "retention": "0.16101694915254237288"
+  },
+  {
+    "cohort": "2025-11-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 354,
+    "active_customers": 62,
+    "retention": "0.17514124293785310734"
+  },
+  {
+    "cohort": "2025-11-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 354,
+    "active_customers": 60,
+    "retention": "0.16949152542372881356"
+  },
+  {
+    "cohort": "2025-11-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 354,
+    "active_customers": 50,
+    "retention": "0.14124293785310734463"
+  },
+  {
+    "cohort": "2025-11-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 354,
+    "active_customers": 63,
+    "retention": "0.17796610169491525424"
+  },
+  {
+    "cohort": "2025-11-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 354,
+    "active_customers": 51,
+    "retention": "0.14406779661016949153"
+  },
+  {
+    "cohort": "2025-11-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 354,
+    "active_customers": 54,
+    "retention": "0.15254237288135593220"
+  },
+  {
+    "cohort": "2025-11-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 354,
+    "active_customers": 99,
+    "retention": "0.27966101694915254237"
+  },
+  {
+    "cohort": "2025-11-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 354,
+    "active_customers": 86,
+    "retention": "0.24293785310734463277"
+  },
+  {
+    "cohort": "2025-12-01T00:00:00.000Z",
+    "month": "2025-12-01T00:00:00.000Z",
+    "cohort_size": 181,
+    "active_customers": 181,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2025-12-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 181,
+    "active_customers": 35,
+    "retention": "0.19337016574585635359"
+  },
+  {
+    "cohort": "2025-12-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 181,
+    "active_customers": 27,
+    "retention": "0.14917127071823204420"
+  },
+  {
+    "cohort": "2025-12-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 181,
+    "active_customers": 40,
+    "retention": "0.22099447513812154696"
+  },
+  {
+    "cohort": "2025-12-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 181,
+    "active_customers": 30,
+    "retention": "0.16574585635359116022"
+  },
+  {
+    "cohort": "2025-12-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 181,
+    "active_customers": 34,
+    "retention": "0.18784530386740331492"
+  },
+  {
+    "cohort": "2025-12-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 181,
+    "active_customers": 31,
+    "retention": "0.17127071823204419890"
+  },
+  {
+    "cohort": "2025-12-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 181,
+    "active_customers": 30,
+    "retention": "0.16574585635359116022"
+  },
+  {
+    "cohort": "2025-12-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 181,
+    "active_customers": 32,
+    "retention": "0.17679558011049723757"
+  },
+  {
+    "cohort": "2025-12-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 181,
+    "active_customers": 35,
+    "retention": "0.19337016574585635359"
+  },
+  {
+    "cohort": "2025-12-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 181,
+    "active_customers": 51,
+    "retention": "0.28176795580110497238"
+  },
+  {
+    "cohort": "2025-12-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 181,
+    "active_customers": 49,
+    "retention": "0.27071823204419889503"
+  },
+  {
+    "cohort": "2026-01-01T00:00:00.000Z",
+    "month": "2026-01-01T00:00:00.000Z",
+    "cohort_size": 207,
+    "active_customers": 207,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2026-01-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 207,
+    "active_customers": 24,
+    "retention": "0.11594202898550724638"
+  },
+  {
+    "cohort": "2026-01-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 207,
+    "active_customers": 42,
+    "retention": "0.20289855072463768116"
+  },
+  {
+    "cohort": "2026-01-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 207,
+    "active_customers": 30,
+    "retention": "0.14492753623188405797"
+  },
+  {
+    "cohort": "2026-01-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 207,
+    "active_customers": 35,
+    "retention": "0.16908212560386473430"
+  },
+  {
+    "cohort": "2026-01-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 207,
+    "active_customers": 32,
+    "retention": "0.15458937198067632850"
+  },
+  {
+    "cohort": "2026-01-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 207,
+    "active_customers": 41,
+    "retention": "0.19806763285024154589"
+  },
+  {
+    "cohort": "2026-01-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 207,
+    "active_customers": 34,
+    "retention": "0.16425120772946859903"
+  },
+  {
+    "cohort": "2026-01-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 207,
+    "active_customers": 31,
+    "retention": "0.14975845410628019324"
+  },
+  {
+    "cohort": "2026-01-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 207,
+    "active_customers": 70,
+    "retention": "0.33816425120772946860"
+  },
+  {
+    "cohort": "2026-01-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 207,
+    "active_customers": 42,
+    "retention": "0.20289855072463768116"
+  },
+  {
+    "cohort": "2026-02-01T00:00:00.000Z",
+    "month": "2026-02-01T00:00:00.000Z",
+    "cohort_size": 135,
+    "active_customers": 135,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2026-02-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 135,
+    "active_customers": 20,
+    "retention": "0.14814814814814814815"
+  },
+  {
+    "cohort": "2026-02-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 135,
+    "active_customers": 17,
+    "retention": "0.12592592592592592593"
+  },
+  {
+    "cohort": "2026-02-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 135,
+    "active_customers": 30,
+    "retention": "0.22222222222222222222"
+  },
+  {
+    "cohort": "2026-02-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 135,
+    "active_customers": 15,
+    "retention": "0.11111111111111111111"
+  },
+  {
+    "cohort": "2026-02-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 135,
+    "active_customers": 31,
+    "retention": "0.22962962962962962963"
+  },
+  {
+    "cohort": "2026-02-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 135,
+    "active_customers": 26,
+    "retention": "0.19259259259259259259"
+  },
+  {
+    "cohort": "2026-02-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 135,
+    "active_customers": 27,
+    "retention": "0.20000000000000000000"
+  },
+  {
+    "cohort": "2026-02-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 135,
+    "active_customers": 36,
+    "retention": "0.26666666666666666667"
+  },
+  {
+    "cohort": "2026-02-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 135,
+    "active_customers": 32,
+    "retention": "0.23703703703703703704"
+  },
+  {
+    "cohort": "2026-03-01T00:00:00.000Z",
+    "month": "2026-03-01T00:00:00.000Z",
+    "cohort_size": 129,
+    "active_customers": 129,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2026-03-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 129,
+    "active_customers": 22,
+    "retention": "0.17054263565891472868"
+  },
+  {
+    "cohort": "2026-03-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 129,
+    "active_customers": 26,
+    "retention": "0.20155038759689922481"
+  },
+  {
+    "cohort": "2026-03-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 129,
+    "active_customers": 22,
+    "retention": "0.17054263565891472868"
+  },
+  {
+    "cohort": "2026-03-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 129,
+    "active_customers": 19,
+    "retention": "0.14728682170542635659"
+  },
+  {
+    "cohort": "2026-03-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 129,
+    "active_customers": 17,
+    "retention": "0.13178294573643410853"
+  },
+  {
+    "cohort": "2026-03-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 129,
+    "active_customers": 26,
+    "retention": "0.20155038759689922481"
+  },
+  {
+    "cohort": "2026-03-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 129,
+    "active_customers": 28,
+    "retention": "0.21705426356589147287"
+  },
+  {
+    "cohort": "2026-03-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 129,
+    "active_customers": 28,
+    "retention": "0.21705426356589147287"
+  },
+  {
+    "cohort": "2026-04-01T00:00:00.000Z",
+    "month": "2026-04-01T00:00:00.000Z",
+    "cohort_size": 118,
+    "active_customers": 118,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2026-04-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 118,
+    "active_customers": 23,
+    "retention": "0.19491525423728813559"
+  },
+  {
+    "cohort": "2026-04-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 118,
+    "active_customers": 20,
+    "retention": "0.16949152542372881356"
+  },
+  {
+    "cohort": "2026-04-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 118,
+    "active_customers": 15,
+    "retention": "0.12711864406779661017"
+  },
+  {
+    "cohort": "2026-04-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 118,
+    "active_customers": 20,
+    "retention": "0.16949152542372881356"
+  },
+  {
+    "cohort": "2026-04-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 118,
+    "active_customers": 21,
+    "retention": "0.17796610169491525424"
+  },
+  {
+    "cohort": "2026-04-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 118,
+    "active_customers": 30,
+    "retention": "0.25423728813559322034"
+  },
+  {
+    "cohort": "2026-04-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 118,
+    "active_customers": 31,
+    "retention": "0.26271186440677966102"
+  },
+  {
+    "cohort": "2026-05-01T00:00:00.000Z",
+    "month": "2026-05-01T00:00:00.000Z",
+    "cohort_size": 86,
+    "active_customers": 86,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2026-05-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 86,
+    "active_customers": 14,
+    "retention": "0.16279069767441860465"
+  },
+  {
+    "cohort": "2026-05-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 86,
+    "active_customers": 15,
+    "retention": "0.17441860465116279070"
+  },
+  {
+    "cohort": "2026-05-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 86,
+    "active_customers": 11,
+    "retention": "0.12790697674418604651"
+  },
+  {
+    "cohort": "2026-05-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 86,
+    "active_customers": 19,
+    "retention": "0.22093023255813953488"
+  },
+  {
+    "cohort": "2026-05-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 86,
+    "active_customers": 14,
+    "retention": "0.16279069767441860465"
+  },
+  {
+    "cohort": "2026-05-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 86,
+    "active_customers": 19,
+    "retention": "0.22093023255813953488"
+  },
+  {
+    "cohort": "2026-06-01T00:00:00.000Z",
+    "month": "2026-06-01T00:00:00.000Z",
+    "cohort_size": 75,
+    "active_customers": 75,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2026-06-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 75,
+    "active_customers": 11,
+    "retention": "0.14666666666666666667"
+  },
+  {
+    "cohort": "2026-06-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 75,
+    "active_customers": 17,
+    "retention": "0.22666666666666666667"
+  },
+  {
+    "cohort": "2026-06-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 75,
+    "active_customers": 9,
+    "retention": "0.12000000000000000000"
+  },
+  {
+    "cohort": "2026-06-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 75,
+    "active_customers": 16,
+    "retention": "0.21333333333333333333"
+  },
+  {
+    "cohort": "2026-06-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 75,
+    "active_customers": 17,
+    "retention": "0.22666666666666666667"
+  },
+  {
+    "cohort": "2026-07-01T00:00:00.000Z",
+    "month": "2026-07-01T00:00:00.000Z",
+    "cohort_size": 70,
+    "active_customers": 70,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2026-07-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 70,
+    "active_customers": 9,
+    "retention": "0.12857142857142857143"
+  },
+  {
+    "cohort": "2026-07-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 70,
+    "active_customers": 10,
+    "retention": "0.14285714285714285714"
+  },
+  {
+    "cohort": "2026-07-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 70,
+    "active_customers": 20,
+    "retention": "0.28571428571428571429"
+  },
+  {
+    "cohort": "2026-07-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 70,
+    "active_customers": 21,
+    "retention": "0.30000000000000000000"
+  },
+  {
+    "cohort": "2026-08-01T00:00:00.000Z",
+    "month": "2026-08-01T00:00:00.000Z",
+    "cohort_size": 60,
+    "active_customers": 60,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2026-08-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 60,
+    "active_customers": 8,
+    "retention": "0.13333333333333333333"
+  },
+  {
+    "cohort": "2026-08-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 60,
+    "active_customers": 13,
+    "retention": "0.21666666666666666667"
+  },
+  {
+    "cohort": "2026-08-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 60,
+    "active_customers": 11,
+    "retention": "0.18333333333333333333"
+  },
+  {
+    "cohort": "2026-09-01T00:00:00.000Z",
+    "month": "2026-09-01T00:00:00.000Z",
+    "cohort_size": 60,
+    "active_customers": 60,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2026-09-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 60,
+    "active_customers": 14,
+    "retention": "0.23333333333333333333"
+  },
+  {
+    "cohort": "2026-09-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 60,
+    "active_customers": 10,
+    "retention": "0.16666666666666666667"
+  },
+  {
+    "cohort": "2026-10-01T00:00:00.000Z",
+    "month": "2026-10-01T00:00:00.000Z",
+    "cohort_size": 66,
+    "active_customers": 66,
+    "retention": "1.00000000000000000000"
+  },
+  {
+    "cohort": "2026-10-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 66,
+    "active_customers": 17,
+    "retention": "0.25757575757575757576"
+  },
+  {
+    "cohort": "2026-11-01T00:00:00.000Z",
+    "month": "2026-11-01T00:00:00.000Z",
+    "cohort_size": 47,
+    "active_customers": 47,
+    "retention": "1.00000000000000000000"
+  }
+]

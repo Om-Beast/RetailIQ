@@ -1,0 +1,16 @@
+flowchart TD
+  Product["Product: one SKU"] --> Sales["Sales: one order line"]
+  Customer["Customer: one buyer record"] --> Sales
+  Channel["Channel: one selling channel"] --> Sales
+  Date["Date: one calendar day"] --> Sales
+  Warehouse["Warehouse: one fulfilment centre"] --> Sales
+  Promotion["Promotion: one pricing rule"] --> Sales
+  Product --> Returns["Returns: one partial return event"]
+  Product --> Stock["Stock: SKU / warehouse / snapshot"]
+  Warehouse --> Stock
+  Date --> Stock
+  Product --> Movement["Movement: one receipt allocation"]
+  Supplier["Supplier: one supplier"] --> PO["PO: SKU / warehouse order"]
+  Product --> PO
+  Channel --> Targets["Targets: month / channel / category / warehouse"]
+  Warehouse --> Targets

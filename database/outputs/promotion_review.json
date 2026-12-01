@@ -1,0 +1,26 @@
+[
+  {
+    "promotion": "Marketplace growth campaign",
+    "discounts_paise": "1624663760",
+    "revenue_paise": "2162555458",
+    "contribution_margin": "-0.08643527328213378933"
+  },
+  {
+    "promotion": "Weekend event",
+    "discounts_paise": "1047994560",
+    "revenue_paise": "4046572602",
+    "contribution_margin": "0.32786290263129696344"
+  },
+  {
+    "promotion": "Festive campaign",
+    "discounts_paise": "1125784591",
+    "revenue_paise": "3253947473",
+    "contribution_margin": "0.32925867854044489673"
+  },
+  {
+    "promotion": "Everyday pricing",
+    "discounts_paise": "1550869052",
+    "revenue_paise": "8659454481",
+    "contribution_margin": "0.35668733449399836391"
+  }
+]

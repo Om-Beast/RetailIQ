@@ -1,0 +1,1 @@
+["dim_supplier", "dim_channel", "dim_warehouse", "dim_customer", "dim_date", "dim_promotion", "dim_product", "fact_sales", "fact_returns", "fact_inventory_snapshot", "fact_inventory_movements", "fact_purchase_orders", "fact_sales_targets", "inventory_receipt_layers"]

@@ -1,0 +1,60 @@
+// Create each measure separately in Power BI Desktop. Amounts are displayed in INR.
+// Mark dim_date[date_key] as a date table. See MODEL.md for relationship directions.
+Gross Sales = DIVIDE(SUM(fact_sales[gross_sales_paise]),100)
+Discounts = DIVIDE(SUM(fact_sales[discount_paise]),100)
+Net Sales = [Gross Sales] - [Discounts]
+Return Refunds = DIVIDE(SUM(fact_sales[refund_paise]),100)
+Net Revenue = DIVIDE(SUM(fact_sales[net_revenue_paise]),100)
+Net COGS = DIVIDE(SUM(fact_sales[cogs_paise]),100)
+Gross Profit = [Net Revenue] - [Net COGS]
+Gross Margin = DIVIDE([Gross Profit],[Net Revenue])
+Channel Fees = DIVIDE(SUM(fact_sales[channel_fee_paise]),100)
+Shipping Cost = DIVIDE(SUM(fact_sales[shipping_paise]),100)
+Return Processing = DIVIDE(SUM(fact_sales[return_cost_paise]),100)
+Contribution = [Gross Profit] - [Channel Fees] - [Shipping Cost] - [Return Processing]
+Contribution Margin = DIVIDE([Contribution],[Net Revenue])
+Fulfilled Orders = CALCULATE(DISTINCTCOUNT(fact_sales[order_id]),fact_sales[fulfilled_qty]>0)
+Units Shipped = SUM(fact_sales[fulfilled_qty])
+Net Units = SUM(fact_sales[net_units])
+Returned Units = SUM(fact_sales[returned_qty])
+Unit Return Rate = DIVIDE([Returned Units],[Units Shipped])
+AOV = DIVIDE([Net Revenue],[Fulfilled Orders])
+Revenue Previous Month = CALCULATE([Net Revenue],DATEADD(dim_date[date_key],-1,MONTH))
+Revenue Previous Year = CALCULATE([Net Revenue],SAMEPERIODLASTYEAR(dim_date[date_key]))
+MoM Growth = DIVIDE([Net Revenue]-[Revenue Previous Month],[Revenue Previous Month])
+YoY Growth = DIVIDE([Net Revenue]-[Revenue Previous Year],[Revenue Previous Year])
+// Targets query expands monthly plans into daily allocation before loading.
+Sales Target = DIVIDE(SUM(fact_sales_targets_daily[daily_target_paise]),100)
+Target Achievement = DIVIDE([Net Revenue],[Sales Target])
+Revenue Variance = [Net Revenue]-[Sales Target]
+Variance Percent = DIVIDE([Revenue Variance],[Sales Target])
+Purchasing Customers = CALCULATE(DISTINCTCOUNT(fact_sales[customer_id]),fact_sales[fulfilled_qty]>0)
+Repeat Customers = COUNTROWS(FILTER(VALUES(dim_customer[customer_id]),CALCULATE([Fulfilled Orders])>1))
+Repeat Purchase Rate = DIVIDE([Repeat Customers],[Purchasing Customers])
+Historical Customer Value = [Net Revenue]
+// Semi-additive balances: find the latest available snapshot at/before selection end.
+Snapshot Date =
+VAR Cutoff=MAX(dim_date[date_key])
+RETURN CALCULATE(MAX(fact_inventory_snapshot[snapshot_date]),REMOVEFILTERS(dim_date),fact_inventory_snapshot[snapshot_date]<=Cutoff)
+Stock On Hand =
+VAR Snapshot=[Snapshot Date]
+RETURN CALCULATE(SUM(fact_inventory_snapshot[on_hand_qty]),REMOVEFILTERS(dim_date),fact_inventory_snapshot[snapshot_date]=Snapshot,REMOVEFILTERS(dim_channel))
+Inventory Value =
+VAR Snapshot=[Snapshot Date]
+RETURN DIVIDE(CALCULATE(SUM(fact_inventory_snapshot[inventory_value_paise]),REMOVEFILTERS(dim_date),fact_inventory_snapshot[snapshot_date]=Snapshot,REMOVEFILTERS(dim_channel)),100)
+Aged Capital Over 90 Days =
+VAR Snapshot=[Snapshot Date]
+RETURN DIVIDE(CALCULATE(SUMX(fact_inventory_snapshot,(fact_inventory_snapshot[age_91_180]+fact_inventory_snapshot[age_180_plus])*RELATED(dim_product[unit_cost_paise])),REMOVEFILTERS(dim_date),fact_inventory_snapshot[snapshot_date]=Snapshot,REMOVEFILTERS(dim_channel)),100)
+// Mean of sampled opening/month-end balances. Not a daily time-weighted mean.
+Average Sampled Inventory = AVERAGEX(VALUES(fact_inventory_snapshot[snapshot_date]),DIVIDE(CALCULATE(SUM(fact_inventory_snapshot[inventory_value_paise]),REMOVEFILTERS(dim_channel)),100))
+Period Inventory Turnover = DIVIDE(CALCULATE([Net COGS],REMOVEFILTERS(dim_channel)),[Average Sampled Inventory])
+Period GMROI = DIVIDE(CALCULATE([Gross Profit],REMOVEFILTERS(dim_channel)),[Average Sampled Inventory])
+Days In Selection = COUNTROWS(VALUES(dim_date[date_key]))
+Days Inventory Approximation = DIVIDE([Days In Selection],[Period Inventory Turnover])
+// Final-cutoff analytical table. Label its fixed date and do not relate it to sales dates.
+Suggested Reorder Units = SUM(inventory_analysis[suggested_reorder_qty])
+Safety Stock Units = SUM(inventory_analysis[safety_stock])
+// For a single SKU/warehouse row, not a grand total of cover ratios.
+Weeks of Cover = IF(HASONEVALUE(inventory_analysis[product_id])&&HASONEVALUE(inventory_analysis[warehouse_id]),MAX(inventory_analysis[weeks_of_cover]))
+Gross To Net Difference = [Gross Sales]-[Discounts]-[Return Refunds]-[Net Revenue]
+Contribution Bridge Difference = [Gross Profit]-[Channel Fees]-[Shipping Cost]-[Return Processing]-[Contribution]

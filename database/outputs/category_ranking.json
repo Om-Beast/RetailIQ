@@ -1,0 +1,50 @@
+[
+  {
+    "category": "Jackets",
+    "revenue_paise": "3657530299",
+    "profit_paise": "1773146899",
+    "revenue_rank": 1
+  },
+  {
+    "category": "Cargo Pants",
+    "revenue_paise": "2532844249",
+    "profit_paise": "1218547849",
+    "revenue_rank": 2
+  },
+  {
+    "category": "Hoodies",
+    "revenue_paise": "2460977737",
+    "profit_paise": "1193101937",
+    "revenue_rank": 3
+  },
+  {
+    "category": "Jeans",
+    "revenue_paise": "2374175043",
+    "profit_paise": "1117591643",
+    "revenue_rank": 4
+  },
+  {
+    "category": "Oversized Clothing",
+    "revenue_paise": "2305975615",
+    "profit_paise": "1126376815",
+    "revenue_rank": 5
+  },
+  {
+    "category": "Shirts",
+    "revenue_paise": "2233662179",
+    "profit_paise": "1068614879",
+    "revenue_rank": 6
+  },
+  {
+    "category": "T-shirts",
+    "revenue_paise": "1656584791",
+    "profit_paise": "816585791",
+    "revenue_rank": 7
+  },
+  {
+    "category": "Accessories",
+    "revenue_paise": "900780101",
+    "profit_paise": "440284901",
+    "revenue_rank": 8
+  }
+]

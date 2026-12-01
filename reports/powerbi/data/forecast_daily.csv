@@ -1,0 +1,689 @@
+category,date,kind,actual,baseline,forecast,lower,upper,model
+Accessories,2026-10-06,Backtest,50.0,41.0,40.09472141222394,,,Calendar ridge
+Accessories,2026-10-07,Backtest,43.0,39.0,40.32892530487766,,,Calendar ridge
+Accessories,2026-10-08,Backtest,42.0,52.0,39.485648156931966,,,Calendar ridge
+Accessories,2026-10-09,Backtest,45.0,46.0,40.044242889138886,,,Calendar ridge
+Accessories,2026-10-10,Backtest,74.0,49.0,45.30420254699823,,,Calendar ridge
+Accessories,2026-10-11,Backtest,76.0,54.0,45.7405835217215,,,Calendar ridge
+Accessories,2026-10-12,Backtest,53.0,41.0,40.872405637247915,,,Calendar ridge
+Accessories,2026-10-13,Backtest,55.0,41.0,40.17653935905103,,,Calendar ridge
+Accessories,2026-10-14,Backtest,43.0,39.0,40.40709436336968,,,Calendar ridge
+Accessories,2026-10-15,Backtest,33.0,52.0,39.56016847578056,,,Calendar ridge
+Accessories,2026-10-16,Backtest,49.0,46.0,40.11511569675644,,,Calendar ridge
+Accessories,2026-10-17,Backtest,54.0,49.0,45.3714301511544,,,Calendar ridge
+Accessories,2026-10-18,Backtest,54.0,54.0,45.804169308860274,,,Calendar ridge
+Accessories,2026-10-19,Backtest,44.0,41.0,40.93235407148555,,,Calendar ridge
+Accessories,2026-10-20,Backtest,46.0,41.0,40.23285598085501,,,Calendar ridge
+Accessories,2026-10-21,Backtest,46.0,39.0,40.45978578791922,,,Calendar ridge
+Accessories,2026-10-22,Backtest,47.0,52.0,39.60924239100907,,,Calendar ridge
+Accessories,2026-10-23,Backtest,39.0,46.0,40.16058086107654,,,Calendar ridge
+Accessories,2026-10-24,Backtest,53.0,49.0,45.413296390866165,,,Calendar ridge
+Accessories,2026-10-25,Backtest,49.0,54.0,45.84244751524346,,,Calendar ridge
+Accessories,2026-10-26,Backtest,42.0,41.0,40.9670561975767,,,Calendar ridge
+Accessories,2026-10-27,Backtest,37.0,41.0,40.263995037910384,,,Calendar ridge
+Accessories,2026-10-28,Backtest,55.0,39.0,40.48737584156451,,,Calendar ridge
+Accessories,2026-10-29,Backtest,52.0,52.0,39.633298557077175,,,Calendar ridge
+Accessories,2026-10-30,Backtest,57.0,46.0,40.18111930113455,,,Calendar ridge
+Accessories,2026-10-31,Backtest,61.0,49.0,45.43033430743289,,,Calendar ridge
+Accessories,2026-11-01,Backtest,28.0,54.0,36.0494850204415,,,Calendar ridge
+Accessories,2026-11-02,Backtest,28.0,41.0,31.170630686507714,,,Calendar ridge
+Accessories,2026-11-03,Backtest,36.0,41.0,30.4641268041808,,,Calendar ridge
+Accessories,2026-11-04,Backtest,34.0,39.0,30.684086197537816,,,Calendar ridge
+Accessories,2026-11-05,Backtest,19.0,52.0,29.82660982756719,,,Calendar ridge
+Accessories,2026-11-06,Backtest,25.0,46.0,30.37105481679918,,,Calendar ridge
+Accessories,2026-11-07,Backtest,36.0,49.0,35.6169183978702,,,Calendar ridge
+Accessories,2026-11-08,Backtest,33.0,54.0,36.03926113324764,,,Calendar ridge
+Accessories,2026-11-09,Backtest,26.0,41.0,31.157107001011617,,,Calendar ridge
+Accessories,2026-11-10,Backtest,28.0,41.0,30.44733060243223,,,Calendar ridge
+Accessories,2026-11-11,Backtest,24.0,39.0,30.664045729976756,,,Calendar ridge
+Accessories,2026-11-12,Backtest,28.0,52.0,29.80335430466406,,,Calendar ridge
+Accessories,2026-11-13,Backtest,34.0,46.0,30.344614400411018,,,Calendar ridge
+Accessories,2026-11-14,Backtest,26.0,49.0,35.58732419231526,,,Calendar ridge
+Accessories,2026-11-15,Backtest,40.0,54.0,36.00654517610112,,,Calendar ridge
+Accessories,2026-11-16,Backtest,30.0,41.0,31.121302253625238,,,Calendar ridge
+Accessories,2026-11-17,Backtest,36.0,41.0,30.408470940180457,,,Calendar ridge
+Accessories,2026-11-18,Backtest,40.0,39.0,30.62216593223249,,,Calendar ridge
+Accessories,2026-11-19,Backtest,27.0,52.0,29.7584900445069,,,Calendar ridge
+Accessories,2026-11-20,Backtest,24.0,46.0,30.296802234070988,,,Calendar ridge
+Accessories,2026-11-21,Backtest,39.0,49.0,35.53660154835526,,,Calendar ridge
+Accessories,2026-11-22,Backtest,47.0,54.0,35.95295034434121,,,Calendar ridge
+Accessories,2026-11-23,Backtest,21.0,41.0,31.064874373812053,,,Calendar ridge
+Accessories,2026-11-24,Backtest,38.0,41.0,30.34924999040512,,,Calendar ridge
+Accessories,2026-11-25,Backtest,37.0,39.0,30.56019271710047,,,Calendar ridge
+Accessories,2026-11-26,Backtest,31.0,52.0,29.693806183063266,,,Calendar ridge
+Accessories,2026-11-27,Backtest,27.0,46.0,30.229450147484663,,,Calendar ridge
+Accessories,2026-11-28,Backtest,34.0,49.0,35.46662444736591,,,Calendar ridge
+Accessories,2026-11-29,Backtest,37.0,54.0,35.8803922164725,,,Calendar ridge
+Accessories,2026-11-30,Backtest,34.0,41.0,30.98977997035503,,,Calendar ridge
+Accessories,2026-12-01,Future,,,22.789115392605847,11.617264940439378,33.96096584477232,Calendar ridge
+Accessories,2026-12-02,Future,,,22.942059207035644,11.770208754869175,34.113909659202115,Calendar ridge
+Accessories,2026-12-03,Future,,,21.74622043650152,10.574369984335052,32.91807088866799,Calendar ridge
+Accessories,2026-12-04,Future,,,22.433016732502633,11.261166280336164,33.604867184669104,Calendar ridge
+Accessories,2026-12-05,Future,,,27.985327492747018,16.81347704058055,39.157177944913485,Calendar ridge
+Accessories,2026-12-06,Future,,,28.34554637599771,17.17369592383124,39.51739682816418,Calendar ridge
+Accessories,2026-12-07,Future,,,23.138529871357047,11.966679419190578,34.31038032352352,Calendar ridge
+Accessories,2026-12-08,Future,,,22.735212104924766,11.563361652758298,33.90706255709124,Calendar ridge
+Accessories,2026-12-09,Future,,,22.88431341074455,11.712462958578081,34.05616386291102,Calendar ridge
+Accessories,2026-12-10,Future,,,21.684674529554858,10.51282407738839,32.85652498172133,Calendar ridge
+Accessories,2026-12-11,Future,,,22.36771423736874,11.195863785202272,33.53956468953521,Calendar ridge
+Accessories,2026-12-12,Future,,,27.916313043529094,16.744462591362627,39.08816349569556,Calendar ridge
+Accessories,2026-12-13,Future,,,28.2728657052259,17.10101525305943,39.44471615739237,Calendar ridge
+Accessories,2026-12-14,Future,,,23.062229796455444,11.890379344288975,34.234080248621915,Calendar ridge
+Accessories,2026-12-15,Future,,,22.655340514357366,11.483490062190898,33.82719096652384,Calendar ridge
+Accessories,2026-12-16,Future,,,22.800919249844295,11.629068797677826,33.972769702010766,Calendar ridge
+Accessories,2026-12-17,Future,,,21.597807786039926,10.425957333873457,32.7696582382064,Calendar ridge
+Accessories,2026-12-18,Future,,,22.277425926550368,11.1055754743839,33.44927637871684,Calendar ridge
+Accessories,2026-12-19,Future,,,27.822655193215347,16.65080474104888,38.994505645381814,Calendar ridge
+Accessories,2026-12-20,Future,,,28.175891340325773,17.004040888159302,39.34774179249224,Calendar ridge
+Accessories,2026-12-21,Future,,,22.96199292328797,11.7901424711215,34.13384337545444,Calendar ridge
+Accessories,2026-12-22,Future,,,22.551896104670252,11.380045652503783,33.72374655683672,Calendar ridge
+Accessories,2026-12-23,Future,,,22.694323224546903,11.522472772380434,33.86617367671337,Calendar ridge
+Accessories,2026-12-24,Future,,,21.488116998655403,10.316266546488935,32.659967450821874,Calendar ridge
+Accessories,2026-12-25,Future,,,22.16469814639174,10.99284769422527,33.33654859855821,Calendar ridge
+Accessories,2026-12-26,Future,,,27.70694908829065,16.535098636124182,38.878799540457116,Calendar ridge
+Accessories,2026-12-27,Future,,,28.05726645997728,16.88541600781081,39.22911691214375,Calendar ridge
+Accessories,2026-12-28,Future,,,22.840509680570545,11.668659228404076,34.012360132737015,Calendar ridge
+Accessories,2026-12-29,Future,,,22.42761575847417,11.255765306307703,33.59946621064064,Calendar ridge
+Accessories,2026-12-30,Future,,,22.567307861470393,11.395457409303924,33.739158313636864,Calendar ridge
+Cargo Pants,2026-10-06,Backtest,53.0,30.0,42.61475488058733,,,Calendar ridge
+Cargo Pants,2026-10-07,Backtest,59.0,31.0,41.984658110422714,,,Calendar ridge
+Cargo Pants,2026-10-08,Backtest,53.0,52.0,43.62350591789706,,,Calendar ridge
+Cargo Pants,2026-10-09,Backtest,60.0,50.0,43.71148606409757,,,Calendar ridge
+Cargo Pants,2026-10-10,Backtest,95.0,74.0,48.260729810076484,,,Calendar ridge
+Cargo Pants,2026-10-11,Backtest,64.0,66.0,48.00267009854526,,,Calendar ridge
+Cargo Pants,2026-10-12,Backtest,57.0,59.0,43.901509435138756,,,Calendar ridge
+Cargo Pants,2026-10-13,Backtest,55.0,30.0,42.62617395726907,,,Calendar ridge
+Cargo Pants,2026-10-14,Backtest,50.0,31.0,41.99425062673607,,,Calendar ridge
+Cargo Pants,2026-10-15,Backtest,50.0,52.0,43.63130928928193,,,Calendar ridge
+Cargo Pants,2026-10-16,Backtest,50.0,50.0,43.71753823543062,,,Calendar ridge
+Cargo Pants,2026-10-17,Backtest,59.0,74.0,48.26506924444264,,,Calendar ridge
+Cargo Pants,2026-10-18,Backtest,74.0,66.0,48.00533576585589,,,Calendar ridge
+Cargo Pants,2026-10-19,Backtest,58.0,59.0,43.9025408005998,,,Calendar ridge
+Cargo Pants,2026-10-20,Backtest,49.0,30.0,42.62561096970272,,,Calendar ridge
+Cargo Pants,2026-10-21,Backtest,65.0,31.0,41.9921337067592,,,Calendar ridge
+Cargo Pants,2026-10-22,Backtest,55.0,52.0,43.62767931734502,,,Calendar ridge
+Cargo Pants,2026-10-23,Backtest,58.0,50.0,43.712436539720564,,,Calendar ridge
+Cargo Pants,2026-10-24,Backtest,68.0,74.0,48.25853758865309,,,Calendar ridge
+Cargo Pants,2026-10-25,Backtest,47.0,66.0,47.99741633682867,,,Calendar ridge
+Cargo Pants,2026-10-26,Backtest,50.0,59.0,43.89327619584119,,,Calendar ridge
+Cargo Pants,2026-10-27,Backtest,56.0,30.0,42.615044184778114,,,Calendar ridge
+Cargo Pants,2026-10-28,Backtest,47.0,31.0,41.98030812257006,,,Calendar ridge
+Cargo Pants,2026-10-29,Backtest,48.0,52.0,43.614638687291766,,,Calendar ridge
+Cargo Pants,2026-10-30,Backtest,53.0,50.0,43.69822497675524,,,Calendar ridge
+Cargo Pants,2026-10-31,Backtest,59.0,74.0,48.24319955222562,,,Calendar ridge
+Cargo Pants,2026-11-01,Backtest,27.0,66.0,39.99758642615231,,,Calendar ridge
+Cargo Pants,2026-11-02,Backtest,33.0,59.0,35.89240971737249,,,Calendar ridge
+Cargo Pants,2026-11-03,Backtest,30.0,30.0,34.613186558132405,,,Calendar ridge
+Cargo Pants,2026-11-04,Backtest,34.0,31.0,33.9775050606594,,,Calendar ridge
+Cargo Pants,2026-11-05,Backtest,27.0,52.0,35.610936182797694,,,Calendar ridge
+Cargo Pants,2026-11-06,Backtest,32.0,50.0,35.69366928851883,,,Calendar ridge
+Cargo Pants,2026-11-07,Backtest,36.0,74.0,40.237837191558725,,,Calendar ridge
+Cargo Pants,2026-11-08,Backtest,30.0,66.0,39.97487433665246,,,Calendar ridge
+Cargo Pants,2026-11-09,Backtest,15.0,59.0,35.868984680353876,,,Calendar ridge
+Cargo Pants,2026-11-10,Backtest,47.0,30.0,34.589095759460164,,,Calendar ridge
+Cargo Pants,2026-11-11,Backtest,32.0,31.0,33.95279588320824,,,Calendar ridge
+Cargo Pants,2026-11-12,Backtest,30.0,52.0,35.58565619243056,,,Calendar ridge
+Cargo Pants,2026-11-13,Backtest,33.0,50.0,35.667866220011376,,,Calendar ridge
+Cargo Pants,2026-11-14,Backtest,46.0,74.0,40.21155893447388,,,Calendar ridge
+Cargo Pants,2026-11-15,Backtest,37.0,66.0,39.94816892116906,,,Calendar ridge
+Cargo Pants,2026-11-16,Backtest,34.0,59.0,35.841900263053816,,,Calendar ridge
+Cargo Pants,2026-11-17,Backtest,29.0,30.0,34.561680609078074,,,Calendar ridge
+Cargo Pants,2026-11-18,Backtest,34.0,31.0,33.925098366347974,,,Calendar ridge
+Cargo Pants,2026-11-19,Backtest,19.0,52.0,35.557724759252785,,,Calendar ridge
+Cargo Pants,2026-11-20,Backtest,37.0,50.0,35.639749389896345,,,Calendar ridge
+Cargo Pants,2026-11-21,Backtest,36.0,74.0,40.18330528166378,,,Calendar ridge
+Cargo Pants,2026-11-22,Backtest,33.0,66.0,39.91982706039411,,,Calendar ridge
+Cargo Pants,2026-11-23,Backtest,27.0,59.0,35.81351883514642,,,Calendar ridge
+Cargo Pants,2026-11-24,Backtest,31.0,30.0,34.53330826657915,,,Calendar ridge
+Cargo Pants,2026-11-25,Backtest,21.0,31.0,33.896783759109944,,,Calendar ridge
+Cargo Pants,2026-11-26,Backtest,34.0,52.0,35.52951652004326,,,Calendar ridge
+Cargo Pants,2026-11-27,Backtest,31.0,50.0,35.61169612000694,,,Calendar ridge
+Cargo Pants,2026-11-28,Backtest,36.0,74.0,40.15545553652819,,,Calendar ridge
+Cargo Pants,2026-11-29,Backtest,44.0,66.0,39.892229335219795,,,Calendar ridge
+Cargo Pants,2026-11-30,Backtest,31.0,59.0,35.78622155056405,,,Calendar ridge
+Cargo Pants,2026-12-01,Future,,,25.641166775726553,12.631424332118888,38.65090921933422,Calendar ridge
+Cargo Pants,2026-12-02,Future,,,24.9786998629411,11.968957419333433,37.98844230654876,Calendar ridge
+Cargo Pants,2026-12-03,Future,,,26.262310638356503,13.252568194748838,39.27205308196417,Calendar ridge
+Cargo Pants,2026-12-04,Future,,,26.685277253067603,13.675534809459938,39.69501969667527,Calendar ridge
+Cargo Pants,2026-12-05,Future,,,31.634688042419523,18.624945598811856,44.64443048602719,Calendar ridge
+Cargo Pants,2026-12-06,Future,,,30.769878822227952,17.760136378620288,43.779621265835615,Calendar ridge
+Cargo Pants,2026-12-07,Future,,,26.6228898834009,13.613147439793236,39.632632327008565,Calendar ridge
+Cargo Pants,2026-12-08,Future,,,25.667339706983036,12.65759726337537,38.6770821505907,Calendar ridge
+Cargo Pants,2026-12-09,Future,,,25.002524909258497,11.992782465650832,38.01226735286616,Calendar ridge
+Cargo Pants,2026-12-10,Future,,,26.2838221409203,13.274079697312635,39.293564584527964,Calendar ridge
+Cargo Pants,2026-12-11,Future,,,26.70451023767812,13.694767794070456,39.714252681285785,Calendar ridge
+Cargo Pants,2026-12-12,Future,,,31.651678209127166,18.6419357655195,44.66142065273483,Calendar ridge
+Cargo Pants,2026-12-13,Future,,,30.78466253476907,17.774920091161405,43.79440497837673,Calendar ridge
+Cargo Pants,2026-12-14,Future,,,26.635504158437108,13.625761714829443,39.64524660204477,Calendar ridge
+Cargo Pants,2026-12-15,Future,,,25.67782220314742,12.668079759539756,38.687564646755085,Calendar ridge
+Cargo Pants,2026-12-16,Future,,,25.010913916011788,12.001171472404122,38.02065635961945,Calendar ridge
+Cargo Pants,2026-12-17,Future,,,26.290156567220443,13.280414123612777,39.299899010828106,Calendar ridge
+Cargo Pants,2026-12-18,Future,,,26.708829600466466,13.6990871568588,39.71857204407413,Calendar ridge
+Cargo Pants,2026-12-19,Future,,,31.65402262163479,18.644280178027124,44.66376506524246,Calendar ridge
+Cargo Pants,2026-12-20,Future,,,30.785072694646587,17.775330251038923,43.79481513825425,Calendar ridge
+Cargo Pants,2026-12-21,Future,,,26.63402133571163,13.624278892103964,39.64376377931929,Calendar ridge
+Cargo Pants,2026-12-22,Future,,,25.67448822801004,12.664745784402376,38.684230671617705,Calendar ridge
+Cargo Pants,2026-12-23,Future,,,25.005771166439395,11.99602872283173,38.01551361004706,Calendar ridge
+Cargo Pants,2026-12-24,Future,,,26.28324795643539,13.273505512827724,39.29299040004305,Calendar ridge
+Cargo Pants,2026-12-25,Future,,,26.70019856423783,13.690456120630165,39.709941007845494,Calendar ridge
+Cargo Pants,2026-12-26,Future,,,31.64371310542506,18.633970661817393,44.65345554903273,Calendar ridge
+Cargo Pants,2026-12-27,Future,,,30.77312914060748,17.763386696999817,43.782871584215144,Calendar ridge
+Cargo Pants,2026-12-28,Future,,,26.620488669532946,13.610746225925281,39.63023111314061,Calendar ridge
+Cargo Pants,2026-12-29,Future,,,25.659411845625428,12.649669402017762,38.66915428923309,Calendar ridge
+Cargo Pants,2026-12-30,Future,,,24.98919692059296,11.979454476985294,37.99893936420062,Calendar ridge
+Hoodies,2026-10-06,Backtest,15.0,8.0,8.0,,,Seasonal naive
+Hoodies,2026-10-07,Backtest,9.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-10-08,Backtest,16.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-10-09,Backtest,13.0,17.0,17.0,,,Seasonal naive
+Hoodies,2026-10-10,Backtest,23.0,15.0,15.0,,,Seasonal naive
+Hoodies,2026-10-11,Backtest,19.0,21.0,21.0,,,Seasonal naive
+Hoodies,2026-10-12,Backtest,22.0,16.0,16.0,,,Seasonal naive
+Hoodies,2026-10-13,Backtest,19.0,8.0,8.0,,,Seasonal naive
+Hoodies,2026-10-14,Backtest,12.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-10-15,Backtest,21.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-10-16,Backtest,12.0,17.0,17.0,,,Seasonal naive
+Hoodies,2026-10-17,Backtest,17.0,15.0,15.0,,,Seasonal naive
+Hoodies,2026-10-18,Backtest,26.0,21.0,21.0,,,Seasonal naive
+Hoodies,2026-10-19,Backtest,16.0,16.0,16.0,,,Seasonal naive
+Hoodies,2026-10-20,Backtest,6.0,8.0,8.0,,,Seasonal naive
+Hoodies,2026-10-21,Backtest,10.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-10-22,Backtest,15.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-10-23,Backtest,20.0,17.0,17.0,,,Seasonal naive
+Hoodies,2026-10-24,Backtest,15.0,15.0,15.0,,,Seasonal naive
+Hoodies,2026-10-25,Backtest,22.0,21.0,21.0,,,Seasonal naive
+Hoodies,2026-10-26,Backtest,9.0,16.0,16.0,,,Seasonal naive
+Hoodies,2026-10-27,Backtest,13.0,8.0,8.0,,,Seasonal naive
+Hoodies,2026-10-28,Backtest,12.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-10-29,Backtest,16.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-10-30,Backtest,12.0,17.0,17.0,,,Seasonal naive
+Hoodies,2026-10-31,Backtest,14.0,15.0,15.0,,,Seasonal naive
+Hoodies,2026-11-01,Backtest,91.0,21.0,21.0,,,Seasonal naive
+Hoodies,2026-11-02,Backtest,79.0,16.0,16.0,,,Seasonal naive
+Hoodies,2026-11-03,Backtest,93.0,8.0,8.0,,,Seasonal naive
+Hoodies,2026-11-04,Backtest,90.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-11-05,Backtest,86.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-11-06,Backtest,77.0,17.0,17.0,,,Seasonal naive
+Hoodies,2026-11-07,Backtest,89.0,15.0,15.0,,,Seasonal naive
+Hoodies,2026-11-08,Backtest,93.0,21.0,21.0,,,Seasonal naive
+Hoodies,2026-11-09,Backtest,71.0,16.0,16.0,,,Seasonal naive
+Hoodies,2026-11-10,Backtest,72.0,8.0,8.0,,,Seasonal naive
+Hoodies,2026-11-11,Backtest,67.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-11-12,Backtest,74.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-11-13,Backtest,60.0,17.0,17.0,,,Seasonal naive
+Hoodies,2026-11-14,Backtest,79.0,15.0,15.0,,,Seasonal naive
+Hoodies,2026-11-15,Backtest,88.0,21.0,21.0,,,Seasonal naive
+Hoodies,2026-11-16,Backtest,78.0,16.0,16.0,,,Seasonal naive
+Hoodies,2026-11-17,Backtest,74.0,8.0,8.0,,,Seasonal naive
+Hoodies,2026-11-18,Backtest,66.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-11-19,Backtest,65.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-11-20,Backtest,56.0,17.0,17.0,,,Seasonal naive
+Hoodies,2026-11-21,Backtest,79.0,15.0,15.0,,,Seasonal naive
+Hoodies,2026-11-22,Backtest,71.0,21.0,21.0,,,Seasonal naive
+Hoodies,2026-11-23,Backtest,63.0,16.0,16.0,,,Seasonal naive
+Hoodies,2026-11-24,Backtest,80.0,8.0,8.0,,,Seasonal naive
+Hoodies,2026-11-25,Backtest,65.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-11-26,Backtest,75.0,9.0,9.0,,,Seasonal naive
+Hoodies,2026-11-27,Backtest,68.0,17.0,17.0,,,Seasonal naive
+Hoodies,2026-11-28,Backtest,101.0,15.0,15.0,,,Seasonal naive
+Hoodies,2026-11-29,Backtest,91.0,21.0,21.0,,,Seasonal naive
+Hoodies,2026-11-30,Backtest,58.0,16.0,16.0,,,Seasonal naive
+Hoodies,2026-12-01,Future,,,80.0,71.0,89.0,Seasonal naive
+Hoodies,2026-12-02,Future,,,65.0,56.0,74.0,Seasonal naive
+Hoodies,2026-12-03,Future,,,75.0,66.0,84.0,Seasonal naive
+Hoodies,2026-12-04,Future,,,68.0,59.0,77.0,Seasonal naive
+Hoodies,2026-12-05,Future,,,101.0,92.0,110.0,Seasonal naive
+Hoodies,2026-12-06,Future,,,91.0,82.0,100.0,Seasonal naive
+Hoodies,2026-12-07,Future,,,58.0,49.0,67.0,Seasonal naive
+Hoodies,2026-12-08,Future,,,80.0,71.0,89.0,Seasonal naive
+Hoodies,2026-12-09,Future,,,65.0,56.0,74.0,Seasonal naive
+Hoodies,2026-12-10,Future,,,75.0,66.0,84.0,Seasonal naive
+Hoodies,2026-12-11,Future,,,68.0,59.0,77.0,Seasonal naive
+Hoodies,2026-12-12,Future,,,101.0,92.0,110.0,Seasonal naive
+Hoodies,2026-12-13,Future,,,91.0,82.0,100.0,Seasonal naive
+Hoodies,2026-12-14,Future,,,58.0,49.0,67.0,Seasonal naive
+Hoodies,2026-12-15,Future,,,80.0,71.0,89.0,Seasonal naive
+Hoodies,2026-12-16,Future,,,65.0,56.0,74.0,Seasonal naive
+Hoodies,2026-12-17,Future,,,75.0,66.0,84.0,Seasonal naive
+Hoodies,2026-12-18,Future,,,68.0,59.0,77.0,Seasonal naive
+Hoodies,2026-12-19,Future,,,101.0,92.0,110.0,Seasonal naive
+Hoodies,2026-12-20,Future,,,91.0,82.0,100.0,Seasonal naive
+Hoodies,2026-12-21,Future,,,58.0,49.0,67.0,Seasonal naive
+Hoodies,2026-12-22,Future,,,80.0,71.0,89.0,Seasonal naive
+Hoodies,2026-12-23,Future,,,65.0,56.0,74.0,Seasonal naive
+Hoodies,2026-12-24,Future,,,75.0,66.0,84.0,Seasonal naive
+Hoodies,2026-12-25,Future,,,68.0,59.0,77.0,Seasonal naive
+Hoodies,2026-12-26,Future,,,101.0,92.0,110.0,Seasonal naive
+Hoodies,2026-12-27,Future,,,91.0,82.0,100.0,Seasonal naive
+Hoodies,2026-12-28,Future,,,58.0,49.0,67.0,Seasonal naive
+Hoodies,2026-12-29,Future,,,80.0,71.0,89.0,Seasonal naive
+Hoodies,2026-12-30,Future,,,65.0,56.0,74.0,Seasonal naive
+Jackets,2026-10-06,Backtest,16.0,8.0,8.0,,,Seasonal naive
+Jackets,2026-10-07,Backtest,15.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-10-08,Backtest,14.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-10-09,Backtest,14.0,17.0,17.0,,,Seasonal naive
+Jackets,2026-10-10,Backtest,23.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-10-11,Backtest,27.0,23.0,23.0,,,Seasonal naive
+Jackets,2026-10-12,Backtest,13.0,12.0,12.0,,,Seasonal naive
+Jackets,2026-10-13,Backtest,23.0,8.0,8.0,,,Seasonal naive
+Jackets,2026-10-14,Backtest,11.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-10-15,Backtest,18.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-10-16,Backtest,16.0,17.0,17.0,,,Seasonal naive
+Jackets,2026-10-17,Backtest,23.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-10-18,Backtest,20.0,23.0,23.0,,,Seasonal naive
+Jackets,2026-10-19,Backtest,6.0,12.0,12.0,,,Seasonal naive
+Jackets,2026-10-20,Backtest,16.0,8.0,8.0,,,Seasonal naive
+Jackets,2026-10-21,Backtest,25.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-10-22,Backtest,13.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-10-23,Backtest,19.0,17.0,17.0,,,Seasonal naive
+Jackets,2026-10-24,Backtest,20.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-10-25,Backtest,17.0,23.0,23.0,,,Seasonal naive
+Jackets,2026-10-26,Backtest,15.0,12.0,12.0,,,Seasonal naive
+Jackets,2026-10-27,Backtest,14.0,8.0,8.0,,,Seasonal naive
+Jackets,2026-10-28,Backtest,17.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-10-29,Backtest,22.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-10-30,Backtest,23.0,17.0,17.0,,,Seasonal naive
+Jackets,2026-10-31,Backtest,17.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-11-01,Backtest,100.0,23.0,23.0,,,Seasonal naive
+Jackets,2026-11-02,Backtest,78.0,12.0,12.0,,,Seasonal naive
+Jackets,2026-11-03,Backtest,83.0,8.0,8.0,,,Seasonal naive
+Jackets,2026-11-04,Backtest,59.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-11-05,Backtest,89.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-11-06,Backtest,81.0,17.0,17.0,,,Seasonal naive
+Jackets,2026-11-07,Backtest,95.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-11-08,Backtest,77.0,23.0,23.0,,,Seasonal naive
+Jackets,2026-11-09,Backtest,53.0,12.0,12.0,,,Seasonal naive
+Jackets,2026-11-10,Backtest,85.0,8.0,8.0,,,Seasonal naive
+Jackets,2026-11-11,Backtest,40.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-11-12,Backtest,62.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-11-13,Backtest,84.0,17.0,17.0,,,Seasonal naive
+Jackets,2026-11-14,Backtest,102.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-11-15,Backtest,85.0,23.0,23.0,,,Seasonal naive
+Jackets,2026-11-16,Backtest,65.0,12.0,12.0,,,Seasonal naive
+Jackets,2026-11-17,Backtest,46.0,8.0,8.0,,,Seasonal naive
+Jackets,2026-11-18,Backtest,78.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-11-19,Backtest,77.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-11-20,Backtest,77.0,17.0,17.0,,,Seasonal naive
+Jackets,2026-11-21,Backtest,97.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-11-22,Backtest,91.0,23.0,23.0,,,Seasonal naive
+Jackets,2026-11-23,Backtest,72.0,12.0,12.0,,,Seasonal naive
+Jackets,2026-11-24,Backtest,65.0,8.0,8.0,,,Seasonal naive
+Jackets,2026-11-25,Backtest,74.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-11-26,Backtest,80.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-11-27,Backtest,55.0,17.0,17.0,,,Seasonal naive
+Jackets,2026-11-28,Backtest,118.0,22.0,22.0,,,Seasonal naive
+Jackets,2026-11-29,Backtest,97.0,23.0,23.0,,,Seasonal naive
+Jackets,2026-11-30,Backtest,84.0,12.0,12.0,,,Seasonal naive
+Jackets,2026-12-01,Future,,,65.0,54.7,75.3,Seasonal naive
+Jackets,2026-12-02,Future,,,74.0,63.7,84.3,Seasonal naive
+Jackets,2026-12-03,Future,,,80.0,69.7,90.3,Seasonal naive
+Jackets,2026-12-04,Future,,,55.0,44.7,65.3,Seasonal naive
+Jackets,2026-12-05,Future,,,118.0,107.7,128.3,Seasonal naive
+Jackets,2026-12-06,Future,,,97.0,86.7,107.3,Seasonal naive
+Jackets,2026-12-07,Future,,,84.0,73.7,94.3,Seasonal naive
+Jackets,2026-12-08,Future,,,65.0,54.7,75.3,Seasonal naive
+Jackets,2026-12-09,Future,,,74.0,63.7,84.3,Seasonal naive
+Jackets,2026-12-10,Future,,,80.0,69.7,90.3,Seasonal naive
+Jackets,2026-12-11,Future,,,55.0,44.7,65.3,Seasonal naive
+Jackets,2026-12-12,Future,,,118.0,107.7,128.3,Seasonal naive
+Jackets,2026-12-13,Future,,,97.0,86.7,107.3,Seasonal naive
+Jackets,2026-12-14,Future,,,84.0,73.7,94.3,Seasonal naive
+Jackets,2026-12-15,Future,,,65.0,54.7,75.3,Seasonal naive
+Jackets,2026-12-16,Future,,,74.0,63.7,84.3,Seasonal naive
+Jackets,2026-12-17,Future,,,80.0,69.7,90.3,Seasonal naive
+Jackets,2026-12-18,Future,,,55.0,44.7,65.3,Seasonal naive
+Jackets,2026-12-19,Future,,,118.0,107.7,128.3,Seasonal naive
+Jackets,2026-12-20,Future,,,97.0,86.7,107.3,Seasonal naive
+Jackets,2026-12-21,Future,,,84.0,73.7,94.3,Seasonal naive
+Jackets,2026-12-22,Future,,,65.0,54.7,75.3,Seasonal naive
+Jackets,2026-12-23,Future,,,74.0,63.7,84.3,Seasonal naive
+Jackets,2026-12-24,Future,,,80.0,69.7,90.3,Seasonal naive
+Jackets,2026-12-25,Future,,,55.0,44.7,65.3,Seasonal naive
+Jackets,2026-12-26,Future,,,118.0,107.7,128.3,Seasonal naive
+Jackets,2026-12-27,Future,,,97.0,86.7,107.3,Seasonal naive
+Jackets,2026-12-28,Future,,,84.0,73.7,94.3,Seasonal naive
+Jackets,2026-12-29,Future,,,65.0,54.7,75.3,Seasonal naive
+Jackets,2026-12-30,Future,,,74.0,63.7,84.3,Seasonal naive
+Jeans,2026-10-06,Backtest,40.0,28.0,42.50271962848385,,,Calendar ridge
+Jeans,2026-10-07,Backtest,43.0,34.0,42.31572434499343,,,Calendar ridge
+Jeans,2026-10-08,Backtest,36.0,35.0,42.00317550608476,,,Calendar ridge
+Jeans,2026-10-09,Backtest,41.0,42.0,42.51455200811421,,,Calendar ridge
+Jeans,2026-10-10,Backtest,70.0,52.0,46.727297602734495,,,Calendar ridge
+Jeans,2026-10-11,Backtest,54.0,65.0,47.654150451390294,,,Calendar ridge
+Jeans,2026-10-12,Backtest,59.0,50.0,43.203822241356846,,,Calendar ridge
+Jeans,2026-10-13,Backtest,51.0,28.0,42.628035685190945,,,Calendar ridge
+Jeans,2026-10-14,Backtest,42.0,34.0,42.43741938489404,,,Calendar ridge
+Jeans,2026-10-15,Backtest,46.0,35.0,42.12124888324434,,,Calendar ridge
+Jeans,2026-10-16,Backtest,48.0,42.0,42.629004148306464,,,Calendar ridge
+Jeans,2026-10-17,Backtest,38.0,52.0,46.83813000331543,,,Calendar ridge
+Jeans,2026-10-18,Backtest,57.0,65.0,47.761365680855064,,,Calendar ridge
+Jeans,2026-10-19,Backtest,54.0,50.0,43.307423938579774,,,Calendar ridge
+Jeans,2026-10-20,Backtest,37.0,28.0,42.72802855834866,,,Calendar ridge
+Jeans,2026-10-21,Backtest,42.0,34.0,42.53380921007228,,,Calendar ridge
+Jeans,2026-10-22,Backtest,61.0,35.0,42.214042502728695,,,Calendar ridge
+Jeans,2026-10-23,Backtest,41.0,42.0,42.71820946855766,,,Calendar ridge
+Jeans,2026-10-24,Backtest,68.0,52.0,46.92375599262965,,,Calendar ridge
+Jeans,2026-10-25,Backtest,69.0,65.0,47.84342236671013,,,Calendar ridge
+Jeans,2026-10-26,Backtest,52.0,50.0,43.385922404667795,,,Calendar ridge
+Jeans,2026-10-27,Backtest,39.0,28.0,42.802980941296234,,,Calendar ridge
+Jeans,2026-10-28,Backtest,50.0,34.0,42.60522869584906,,,Calendar ridge
+Jeans,2026-10-29,Backtest,40.0,35.0,42.28194332274545,,,Calendar ridge
+Jeans,2026-10-30,Backtest,53.0,42.0,42.78260689545495,,,Calendar ridge
+Jeans,2026-10-31,Backtest,58.0,52.0,46.98466633575843,,,Calendar ridge
+Jeans,2026-11-01,Backtest,31.0,65.0,38.967617767078735,,,Calendar ridge
+Jeans,2026-11-02,Backtest,26.0,50.0,34.50666643049083,,,Calendar ridge
+Jeans,2026-11-03,Backtest,36.0,28.0,33.920292981878745,,,Calendar ridge
+Jeans,2026-11-04,Backtest,27.0,34.0,33.719129156075724,,,Calendar ridge
+Jeans,2026-11-05,Backtest,26.0,35.0,33.39245361704248,,,Calendar ridge
+Jeans,2026-11-06,Backtest,32.0,42.0,33.889749441453176,,,Calendar ridge
+Jeans,2026-11-07,Backtest,26.0,52.0,38.08846454765961,,,Calendar ridge
+Jeans,2026-11-08,Backtest,34.0,65.0,39.0013412489537,,,Calendar ridge
+Jeans,2026-11-09,Backtest,41.0,50.0,34.53709536837755,,,Calendar ridge
+Jeans,2026-11-10,Backtest,27.0,28.0,33.94745373695057,,,Calendar ridge
+Jeans,2026-11-11,Backtest,24.0,34.0,33.743049056613884,,,Calendar ridge
+Jeans,2026-11-12,Backtest,36.0,35.0,33.4131609503492,,,Calendar ridge
+Jeans,2026-11-13,Backtest,37.0,42.0,33.90727344548103,,,Calendar ridge
+Jeans,2026-11-14,Backtest,32.0,52.0,38.1028354023595,,,Calendar ridge
+Jeans,2026-11-15,Backtest,29.0,65.0,39.012590067344135,,,Calendar ridge
+Jeans,2026-11-16,Backtest,33.0,50.0,34.54525418733783,,,Calendar ridge
+Jeans,2026-11-17,Backtest,34.0,28.0,33.952555507740534,,,Calendar ridge
+Jeans,2026-11-18,Backtest,33.0,34.0,33.74512763512311,,,Calendar ridge
+Jeans,2026-11-19,Backtest,33.0,35.0,33.4122510870785,,,Calendar ridge
+Jeans,2026-11-20,Backtest,31.0,42.0,33.90341077525921,,,Calendar ridge
+Jeans,2026-11-21,Backtest,30.0,52.0,38.09605643379845,,,Calendar ridge
+Jeans,2026-11-22,Backtest,37.0,65.0,39.00293217203536,,,Calendar ridge
+Jeans,2026-11-23,Backtest,26.0,50.0,34.532755588793556,,,Calendar ridge
+Jeans,2026-11-24,Backtest,23.0,28.0,33.937255270082794,,,Calendar ridge
+Jeans,2026-11-25,Backtest,26.0,34.0,33.72706565152401,,,Calendar ridge
+Jeans,2026-11-26,Backtest,32.0,35.0,33.3914680679552,,,Calendar ridge
+Jeans,2026-11-27,Backtest,24.0,42.0,33.87994823622707,,,Calendar ridge
+Jeans,2026-11-28,Backtest,37.0,52.0,38.0699566833859,,,Calendar ridge
+Jeans,2026-11-29,Backtest,35.0,65.0,38.97423829916406,,,Calendar ridge
+Jeans,2026-11-30,Backtest,24.0,50.0,34.50151145002776,,,Calendar ridge
+Jeans,2026-12-01,Future,,,23.488124597171783,14.002619374931507,32.97362981941206,Calendar ridge
+Jeans,2026-12-02,Future,,,23.29578558432531,13.810280362085033,32.781290806565586,Calendar ridge
+Jeans,2026-12-03,Future,,,23.192140397631164,13.706635175390888,32.67764561987144,Calendar ridge
+Jeans,2026-12-04,Future,,,23.619680606806753,14.134175384566477,33.10518582904703,Calendar ridge
+Jeans,2026-12-05,Future,,,27.975212067847234,18.48970684560696,37.46071729008751,Calendar ridge
+Jeans,2026-12-06,Future,,,28.780225510846414,19.294720288606136,38.26573073308669,Calendar ridge
+Jeans,2026-12-07,Future,,,24.31389236823388,14.828387145993604,33.79939759047416,Calendar ridge
+Jeans,2026-12-08,Future,,,23.460935139521233,13.975429917280957,32.94644036176151,Calendar ridge
+Jeans,2026-12-09,Future,,,23.26459313856669,13.779087916326413,32.750098360806966,Calendar ridge
+Jeans,2026-12-10,Future,,,23.156988794402004,13.671483572161728,32.64249401664228,Calendar ridge
+Jeans,2026-12-11,Future,,,23.580614848322973,14.095109626082698,33.06612007056325,Calendar ridge
+Jeans,2026-12-12,Future,,,27.93227831458628,18.446773092346007,37.417783536826555,Calendar ridge
+Jeans,2026-12-13,Future,,,28.733471067887592,19.247965845647315,38.21897629012787,Calendar ridge
+Jeans,2026-12-14,Future,,,24.26336567126007,14.777860449019792,33.748870893500346,Calendar ridge
+Jeans,2026-12-15,Future,,,23.406685740485955,13.921180518245679,32.89219096272623,Calendar ridge
+Jeans,2026-12-16,Future,,,23.20667169103089,13.721166468790615,32.69217691327117,Calendar ridge
+Jeans,2026-12-17,Future,,,23.095447038544883,13.609941816304607,32.58095226078516,Calendar ridge
+Jeans,2026-12-18,Future,,,23.51550559563119,14.030000373390914,33.00101081787147,Calendar ridge
+Jeans,2026-12-19,Future,,,27.863655432226192,18.378150209985918,37.349160654466466,Calendar ridge
+Jeans,2026-12-20,Future,,,28.66138946276513,19.17588424052485,38.14689468500541,Calendar ridge
+Jeans,2026-12-21,Future,,,24.18788127377286,14.702376051532584,33.67338649601314,Calendar ridge
+Jeans,2026-12-22,Future,,,23.327855487972627,13.842350265732351,32.813360710212905,Calendar ridge
+Jeans,2026-12-23,Future,,,23.124553510922418,13.639048288682142,32.610058733162695,Calendar ridge
+Jeans,2026-12-24,Future,,,23.010099831222902,13.524594608982627,32.49560505346318,Calendar ridge
+Jeans,2026-12-25,Future,,,23.42698921699845,13.941483994758174,32.91249443923873,Calendar ridge
+Jeans,2026-12-26,Future,,,27.772030675994213,18.28652545375394,37.25753589823449,Calendar ridge
+Jeans,2026-12-27,Future,,,28.56671804246436,19.08121282022408,38.05222326470464,Calendar ridge
+Jeans,2026-12-28,Future,,,24.090225804490686,14.60472058225041,33.57573102673096,Calendar ridge
+Jeans,2026-12-29,Future,,,23.22727946782453,13.741774245584255,32.71278469006481,Calendar ridge
+Jeans,2026-12-30,Future,,,23.02112130226186,13.535616080021585,32.50662652450214,Calendar ridge
+Oversized Clothing,2026-10-06,Backtest,39.0,45.0,59.32919602077144,,,Calendar ridge
+Oversized Clothing,2026-10-07,Backtest,72.0,65.0,59.02354386589105,,,Calendar ridge
+Oversized Clothing,2026-10-08,Backtest,73.0,80.0,59.678503466156265,,,Calendar ridge
+Oversized Clothing,2026-10-09,Backtest,62.0,73.0,58.13124962410797,,,Calendar ridge
+Oversized Clothing,2026-10-10,Backtest,83.0,86.0,65.6792229648072,,,Calendar ridge
+Oversized Clothing,2026-10-11,Backtest,72.0,86.0,65.55924247162999,,,Calendar ridge
+Oversized Clothing,2026-10-12,Backtest,79.0,64.0,59.25346812494229,,,Calendar ridge
+Oversized Clothing,2026-10-13,Backtest,69.0,45.0,59.45418529858423,,,Calendar ridge
+Oversized Clothing,2026-10-14,Backtest,72.0,65.0,59.14247420368463,,,Calendar ridge
+Oversized Clothing,2026-10-15,Backtest,80.0,80.0,59.791376269543605,,,Calendar ridge
+Oversized Clothing,2026-10-16,Backtest,84.0,73.0,58.2380680912239,,,Calendar ridge
+Oversized Clothing,2026-10-17,Backtest,80.0,86.0,65.77999208536207,,,Calendar ridge
+Oversized Clothing,2026-10-18,Backtest,61.0,86.0,65.65396902543313,,,Calendar ridge
+Oversized Clothing,2026-10-19,Backtest,62.0,64.0,59.34216067989574,,,Calendar ridge
+Oversized Clothing,2026-10-20,Backtest,73.0,45.0,59.536854208147375,,,Calendar ridge
+Oversized Clothing,2026-10-21,Backtest,76.0,65.0,59.21913160381042,,,Calendar ridge
+Oversized Clothing,2026-10-22,Backtest,45.0,80.0,59.86203607508736,,,Calendar ridge
+Oversized Clothing,2026-10-23,Backtest,64.0,73.0,58.30274599182567,,,Calendar ridge
+Oversized Clothing,2026-10-24,Backtest,91.0,86.0,65.8387055408038,,,Calendar ridge
+Oversized Clothing,2026-10-25,Backtest,88.0,86.0,65.70673726047208,,,Calendar ridge
+Oversized Clothing,2026-10-26,Backtest,71.0,64.0,59.3890046785755,,,Calendar ridge
+Oversized Clothing,2026-10-27,Backtest,65.0,45.0,59.57779670758842,,,Calendar ridge
+Oversized Clothing,2026-10-28,Backtest,66.0,65.0,59.254197087481764,,,Calendar ridge
+Oversized Clothing,2026-10-29,Backtest,64.0,80.0,59.89125076556156,,,Calendar ridge
+Oversized Clothing,2026-10-30,Backtest,62.0,73.0,58.3261378430191,,,Calendar ridge
+Oversized Clothing,2026-10-31,Backtest,74.0,86.0,65.85630422970468,,,Calendar ridge
+Oversized Clothing,2026-11-01,Backtest,36.0,86.0,52.3113246835624,,,Calendar ridge
+Oversized Clothing,2026-11-02,Backtest,39.0,64.0,45.98786342693027,,,Calendar ridge
+Oversized Clothing,2026-11-03,Backtest,43.0,45.0,46.17096157269353,,,Calendar ridge
+Oversized Clothing,2026-11-04,Backtest,46.0,65.0,45.84170454573478,,,Calendar ridge
+Oversized Clothing,2026-11-05,Backtest,49.0,80.0,46.47313896747772,,,Calendar ridge
+Oversized Clothing,2026-11-06,Backtest,50.0,73.0,44.90244660194204,,,Calendar ridge
+Oversized Clothing,2026-11-07,Backtest,55.0,86.0,52.427075010024964,,,Calendar ridge
+Oversized Clothing,2026-11-08,Backtest,55.0,86.0,52.283850083243685,,,Calendar ridge
+Oversized Clothing,2026-11-09,Backtest,35.0,64.0,45.95493868036599,,,Calendar ridge
+Oversized Clothing,2026-11-10,Backtest,46.0,45.0,46.13263302185922,,,Calendar ridge
+Oversized Clothing,2026-11-11,Backtest,39.0,65.0,45.79802013167859,,,Calendar ridge
+Oversized Clothing,2026-11-12,Backtest,50.0,80.0,46.42414821613391,,,Calendar ridge
+Oversized Clothing,2026-11-13,Backtest,46.0,73.0,44.84820060947541,,,Calendar ridge
+Oversized Clothing,2026-11-14,Backtest,42.0,86.0,52.367626427710746,,,Calendar ridge
+Oversized Clothing,2026-11-15,Backtest,58.0,86.0,52.21925310188714,,,Calendar ridge
+Oversized Clothing,2026-11-16,Backtest,41.0,64.0,45.88524901426648,,,Calendar ridge
+Oversized Clothing,2026-11-17,Backtest,52.0,45.0,46.05790789232345,,,Calendar ridge
+Oversized Clothing,2026-11-18,Backtest,42.0,65.0,45.718318250087925,,,Calendar ridge
+Oversized Clothing,2026-11-19,Backtest,38.0,80.0,46.3395297665707,,,Calendar ridge
+Oversized Clothing,2026-11-20,Backtest,41.0,73.0,44.758727230913586,,,Calendar ridge
+Oversized Clothing,2026-11-21,Backtest,50.0,86.0,52.273361195775806,,,Calendar ridge
+Oversized Clothing,2026-11-22,Backtest,63.0,86.0,52.12026051019112,,,Calendar ridge
+Oversized Clothing,2026-11-23,Backtest,44.0,64.0,45.781594955323236,,,Calendar ridge
+Oversized Clothing,2026-11-24,Backtest,35.0,45.0,45.94965963804995,,,Calendar ridge
+Oversized Clothing,2026-11-25,Backtest,43.0,65.0,45.60554443189747,,,Calendar ridge
+Oversized Clothing,2026-11-26,Backtest,37.0,80.0,46.22230035506377,,,Calendar ridge
+Oversized Clothing,2026-11-27,Backtest,52.0,73.0,44.637113515172395,,,Calendar ridge
+Oversized Clothing,2026-11-28,Backtest,64.0,86.0,52.14743576226874,,,Calendar ridge
+Oversized Clothing,2026-11-29,Backtest,48.0,86.0,51.99009722129321,,,Calendar ridge
+Oversized Clothing,2026-11-30,Backtest,38.0,64.0,45.647268927459095,,,Calendar ridge
+Oversized Clothing,2026-12-01,Future,,,33.58579305877244,11.168778815397271,56.0028073021476,Calendar ridge
+Oversized Clothing,2026-12-02,Future,,,33.56254432404934,11.145530080674174,55.979558567424505,Calendar ridge
+Oversized Clothing,2026-12-03,Future,,,33.9491762481845,11.532162004809333,56.366190491559664,Calendar ridge
+Oversized Clothing,2026-12-04,Future,,,32.70083392004215,10.283819676666983,55.11784816341732,Calendar ridge
+Oversized Clothing,2026-12-05,Future,,,40.371321514248294,17.954307270873127,62.78833575762346,Calendar ridge
+Oversized Clothing,2026-12-06,Future,,,39.83180007433964,17.414785830964473,62.2488143177148,Calendar ridge
+Oversized Clothing,2026-12-07,Future,,,33.3843984021708,10.967384158795635,55.801412645545966,Calendar ridge
+Oversized Clothing,2026-12-08,Future,,,33.46254067952609,11.045526436150926,55.879554922901264,Calendar ridge
+Oversized Clothing,2026-12-09,Future,,,33.43369805884878,11.016683815473616,55.850712302223954,Calendar ridge
+Oversized Clothing,2026-12-10,Future,,,33.8148124407845,11.397798197409333,56.23182668415967,Calendar ridge
+Oversized Clothing,2026-12-11,Future,,,32.561030546926965,10.144016303551798,54.978044790302135,Calendar ridge
+Oversized Clothing,2026-12-12,Future,,,40.226158161557194,17.809143918182027,62.64317240493236,Calendar ridge
+Oversized Clothing,2026-12-13,Future,,,39.68135791431608,17.264343670940914,62.098372157691244,Calendar ridge
+Oversized Clothing,2026-12-14,Future,,,33.22876016914226,10.811745925767095,55.645774412517426,Calendar ridge
+Oversized Clothing,2026-12-15,Future,,,33.301790645421654,10.884776402046487,55.718804888796825,Calendar ridge
+Oversized Clothing,2026-12-16,Future,,,33.267922008261706,10.85090776488654,55.68493625163687,Calendar ridge
+Oversized Clothing,2026-12-17,Future,,,33.64409764558718,11.227083402212013,56.061111888962344,Calendar ridge
+Oversized Clothing,2026-12-18,Future,,,32.385465740445774,9.968451497070607,54.802479983820945,Calendar ridge
+Oversized Clothing,2026-12-19,Future,,,40.045833512314886,17.62881926893972,62.46284775569005,Calendar ridge
+Oversized Clothing,2026-12-20,Future,,,39.49636499934947,17.0793507559743,61.91337924272463,Calendar ridge
+Oversized Clothing,2026-12-21,Future,,,33.039191946903074,10.622177703527907,55.45620619027824,Calendar ridge
+Oversized Clothing,2026-12-22,Future,,,33.10774142826866,10.690727184893493,55.52475567164383,Calendar ridge
+Oversized Clothing,2026-12-23,Future,,,33.069487434552144,10.652473191176977,55.48650167792731,Calendar ridge
+Oversized Clothing,2026-12-24,Future,,,33.441374651375874,11.024360408000707,55.858388894751045,Calendar ridge
+Oversized Clothing,2026-12-25,Future,,,32.178552530800154,9.761538287424987,54.595566774175325,Calendar ridge
+Oversized Clothing,2026-12-26,Future,,,39.834829532254545,17.41781528887938,62.25184377562971,Calendar ridge
+Oversized Clothing,2026-12-27,Future,,,39.281370904418765,16.864356661043598,61.69838514779393,Calendar ridge
+Oversized Clothing,2026-12-28,Future,,,32.82030957338559,10.403295330010426,55.237323816760764,Calendar ridge
+Oversized Clothing,2026-12-29,Future,,,32.88507376305214,10.468059519676974,55.30208800642731,Calendar ridge
+Oversized Clothing,2026-12-30,Future,,,32.84313858465305,10.42612434127788,55.26015282802821,Calendar ridge
+Shirts,2026-10-06,Backtest,48.0,36.0,47.090256484731114,,,Calendar ridge
+Shirts,2026-10-07,Backtest,50.0,45.0,47.139351559046055,,,Calendar ridge
+Shirts,2026-10-08,Backtest,54.0,47.0,46.67968928263805,,,Calendar ridge
+Shirts,2026-10-09,Backtest,51.0,64.0,47.7647105281426,,,Calendar ridge
+Shirts,2026-10-10,Backtest,68.0,52.0,54.45635516252556,,,Calendar ridge
+Shirts,2026-10-11,Backtest,82.0,56.0,53.99644390911119,,,Calendar ridge
+Shirts,2026-10-12,Backtest,48.0,62.0,48.23369828746934,,,Calendar ridge
+Shirts,2026-10-13,Backtest,62.0,36.0,47.23345723034373,,,Calendar ridge
+Shirts,2026-10-14,Backtest,58.0,45.0,47.28814713535352,,,Calendar ridge
+Shirts,2026-10-15,Backtest,48.0,47.0,46.83406585259111,,,Calendar ridge
+Shirts,2026-10-16,Backtest,40.0,64.0,47.92465260318618,,,Calendar ridge
+Shirts,2026-10-17,Backtest,55.0,52.0,54.6218456071821,,,Calendar ridge
+Shirts,2026-10-18,Backtest,68.0,56.0,54.1674639460513,,,Calendar ridge
+Shirts,2026-10-19,Backtest,42.0,62.0,48.410227503068306,,,Calendar ridge
+Shirts,2026-10-20,Backtest,62.0,36.0,47.41547358072224,,,Calendar ridge
+Shirts,2026-10-21,Backtest,52.0,45.0,47.47562695290079,,,Calendar ridge
+Shirts,2026-10-22,Backtest,57.0,47.0,47.026983852968534,,,Calendar ridge
+Shirts,2026-10-23,Backtest,51.0,64.0,48.12298189280937,,,Calendar ridge
+Shirts,2026-10-24,Backtest,60.0,52.0,54.82555769117909,,,Calendar ridge
+Shirts,2026-10-25,Backtest,57.0,56.0,54.376528736694695,,,Calendar ridge
+Shirts,2026-10-26,Backtest,67.0,62.0,48.624613328678684,,,Calendar ridge
+Shirts,2026-10-27,Backtest,44.0,36.0,47.63514719504034,,,Calendar ridge
+Shirts,2026-10-28,Backtest,44.0,45.0,47.700553544925576,,,Calendar ridge
+Shirts,2026-10-29,Backtest,64.0,47.0,47.25712705725839,,,Calendar ridge
+Shirts,2026-10-30,Backtest,52.0,64.0,48.358303800243135,,,Calendar ridge
+Shirts,2026-10-31,Backtest,77.0,52.0,55.066018860174076,,,Calendar ridge
+Shirts,2026-11-01,Backtest,42.0,56.0,38.83446184221122,,,Calendar ridge
+Shirts,2026-11-02,Backtest,37.0,62.0,33.087602262341896,,,Calendar ridge
+Shirts,2026-11-03,Backtest,37.0,36.0,32.1031479897077,,,Calendar ridge
+Shirts,2026-11-04,Backtest,35.0,45.0,32.17352075036425,,,Calendar ridge
+Shirts,2026-11-05,Backtest,41.0,47.0,31.73501375359467,,,Calendar ridge
+Shirts,2026-11-06,Backtest,20.0,64.0,32.84106161184686,,,Calendar ridge
+Shirts,2026-11-07,Backtest,33.0,52.0,39.553597969973666,,,Calendar ridge
+Shirts,2026-11-08,Backtest,33.0,56.0,39.11443736910218,,,Calendar ridge
+Shirts,2026-11-09,Backtest,34.0,62.0,33.372295188350336,,,Calendar ridge
+Shirts,2026-11-10,Backtest,27.0,36.0,32.3925042635722,,,Calendar ridge
+Shirts,2026-11-11,Backtest,26.0,45.0,32.467484940863756,,,Calendar ridge
+Shirts,2026-11-12,Backtest,28.0,47.0,32.03352906595144,,,Calendar ridge
+Shirts,2026-11-13,Backtest,43.0,64.0,33.14406990453299,,,Calendar ridge
+Shirts,2026-11-14,Backtest,47.0,52.0,39.86103977191607,,,Calendar ridge
+Shirts,2026-11-15,Backtest,38.0,56.0,39.42625189728106,,,Calendar ridge
+Shirts,2026-11-16,Backtest,36.0,62.0,33.688420365785866,,,Calendar ridge
+Shirts,2026-11-17,Backtest,42.0,36.0,32.712876737694074,,,Calendar ridge
+Shirts,2026-11-18,Backtest,38.0,45.0,32.79204010225824,,,Calendar ridge
+Shirts,2026-11-19,Backtest,39.0,47.0,32.36220106748036,,,Calendar ridge
+Shirts,2026-11-20,Backtest,33.0,64.0,33.47679168081892,,,Calendar ridge
+Shirts,2026-11-21,Backtest,45.0,52.0,40.197743059188106,,,Calendar ridge
+Shirts,2026-11-22,Backtest,40.0,56.0,39.76686725357512,,,Calendar ridge
+Shirts,2026-11-23,Backtest,33.0,62.0,34.03287719149372,,,Calendar ridge
+Shirts,2026-11-24,Backtest,54.0,36.0,33.06110329645487,,,Calendar ridge
+Shirts,2026-11-25,Backtest,36.0,45.0,33.14396354218648,,,Calendar ridge
+Shirts,2026-11-26,Backtest,24.0,47.0,32.71774744272393,,,Calendar ridge
+Shirts,2026-11-27,Backtest,40.0,64.0,33.83588597344087,,,Calendar ridge
+Shirts,2026-11-28,Backtest,34.0,52.0,40.56030920136563,,,Calendar ridge
+Shirts,2026-11-29,Backtest,37.0,56.0,40.13282815010928,,,Calendar ridge
+Shirts,2026-11-30,Backtest,27.0,62.0,34.40215474262314,,,Calendar ridge
+Shirts,2026-12-01,Future,,,23.53689822206377,11.19966062987792,35.87413581424962,Calendar ridge
+Shirts,2026-12-02,Future,,,23.28146299261814,10.94422540043229,35.61870058480399,Calendar ridge
+Shirts,2026-12-03,Future,,,23.026263781512043,10.689026189326194,35.36350137369789,Calendar ridge
+Shirts,2026-12-04,Future,,,23.849067784452437,11.511830192266588,36.18630537663829,Calendar ridge
+Shirts,2026-12-05,Future,,,30.89529558602119,18.55805799383534,43.23253317820704,Calendar ridge
+Shirts,2026-12-06,Future,,,30.453226325087986,18.11598873290214,42.79046391727383,Calendar ridge
+Shirts,2026-12-07,Future,,,24.557050355026874,12.219812762841025,36.894287947212725,Calendar ridge
+Shirts,2026-12-08,Future,,,23.961371175197208,11.624133583011359,36.29860876738306,Calendar ridge
+Shirts,2026-12-09,Future,,,23.707303261238188,11.37006566905234,36.04454085342404,Calendar ridge
+Shirts,2026-12-10,Future,,,23.453377876323742,11.116140284137893,35.79061546850959,Calendar ridge
+Shirts,2026-12-11,Future,,,24.27736183921516,11.940124247029312,36.61459943140101,Calendar ridge
+Shirts,2026-12-12,Future,,,31.324675385325186,18.987437793139335,43.66191297751104,Calendar ridge
+Shirts,2026-12-13,Future,,,30.883597332234228,18.54635974004838,43.220834924420075,Calendar ridge
+Shirts,2026-12-14,Future,,,24.988317740001982,12.651080147816133,37.32555533218783,Calendar ridge
+Shirts,2026-12-15,Future,,,24.39343984273517,12.05620225054932,36.73067743492102,Calendar ridge
+Shirts,2026-12-16,Future,,,24.140077878960618,11.802840286774769,36.47731547114647,Calendar ridge
+Shirts,2026-12-17,Future,,,23.886762902950203,11.549525310764354,36.22400049513605,Calendar ridge
+Shirts,2026-12-18,Future,,,24.71126155283544,12.37402396064959,37.04849914502129,Calendar ridge
+Shirts,2026-12-19,Future,,,31.75899391172488,19.42175631953903,44.09623150391073,Calendar ridge
+Shirts,2026-12-20,Future,,,31.318238673265494,18.981001081079647,43.65547626545134,Calendar ridge
+Shirts,2026-12-21,Future,,,25.423185801990954,13.085948209805105,37.760423394176804,Calendar ridge
+Shirts,2026-12-22,Future,,,24.82843846491759,12.49120087273174,37.16567605710344,Calendar ridge
+Shirts,2026-12-23,Future,,,24.575110861937354,12.237873269751505,36.912348454123205,Calendar ridge
+Shirts,2026-12-24,Future,,,24.321734037154236,11.984496444968388,36.65897162934009,Calendar ridge
+Shirts,2026-12-25,Future,,,25.146074647001782,12.808837054815934,37.48331223918763,Calendar ridge
+Shirts,2026-12-26,Future,,,32.193552821355134,19.856315229169283,44.530790413540984,Calendar ridge
+Shirts,2026-12-27,Future,,,31.752447329078567,19.41520973689272,44.089684921264414,Calendar ridge
+Shirts,2026-12-28,Future,,,25.856948238351478,13.51971064616563,38.19418583053733,Calendar ridge
+Shirts,2026-12-29,Future,,,25.261658848233722,12.924421256047873,37.59889644041957,Calendar ridge
+Shirts,2026-12-30,Future,,,25.00769351901947,12.67045592683362,37.34493111120532,Calendar ridge
+T-shirts,2026-10-06,Backtest,42.0,35.0,46.703680411752785,,,Calendar ridge
+T-shirts,2026-10-07,Backtest,64.0,34.0,45.52225307266134,,,Calendar ridge
+T-shirts,2026-10-08,Backtest,67.0,44.0,46.07231991278003,,,Calendar ridge
+T-shirts,2026-10-09,Backtest,52.0,63.0,47.141063705908806,,,Calendar ridge
+T-shirts,2026-10-10,Backtest,69.0,64.0,53.94131309369588,,,Calendar ridge
+T-shirts,2026-10-11,Backtest,67.0,80.0,52.580417900300574,,,Calendar ridge
+T-shirts,2026-10-12,Backtest,64.0,70.0,47.30250658837214,,,Calendar ridge
+T-shirts,2026-10-13,Backtest,53.0,35.0,46.67884796297187,,,Calendar ridge
+T-shirts,2026-10-14,Backtest,39.0,34.0,45.50220556513747,,,Calendar ridge
+T-shirts,2026-10-15,Backtest,45.0,44.0,46.0570936613329,,,Calendar ridge
+T-shirts,2026-10-16,Backtest,51.0,63.0,47.130693598670874,,,Calendar ridge
+T-shirts,2026-10-17,Backtest,57.0,64.0,53.935832581788446,,,Calendar ridge
+T-shirts,2026-10-18,Backtest,79.0,80.0,52.57985898793497,,,Calendar ridge
+T-shirts,2026-10-19,Backtest,76.0,70.0,47.306899823379226,,,Calendar ridge
+T-shirts,2026-10-20,Backtest,35.0,35.0,46.688222427762426,,,Calendar ridge
+T-shirts,2026-10-21,Backtest,49.0,34.0,45.516588868096235,,,Calendar ridge
+T-shirts,2026-10-22,Backtest,73.0,44.0,46.07651192864884,,,Calendar ridge
+T-shirts,2026-10-23,Backtest,44.0,63.0,47.15517146660599,,,Calendar ridge
+T-shirts,2026-10-24,Backtest,61.0,64.0,53.965393189387484,,,Calendar ridge
+T-shirts,2026-10-25,Backtest,82.0,80.0,52.614523970178254,,,Calendar ridge
+T-shirts,2026-10-26,Backtest,60.0,70.0,47.34668930478051,,,Calendar ridge
+T-shirts,2026-10-27,Backtest,50.0,35.0,46.73315501641373,,,Calendar ridge
+T-shirts,2026-10-28,Backtest,57.0,34.0,45.56668165016137,,,Calendar ridge
+T-shirts,2026-10-29,Backtest,55.0,44.0,46.13178046330738,,,Calendar ridge
+T-shirts,2026-10-30,Backtest,58.0,63.0,47.215629781449024,,,Calendar ridge
+T-shirts,2026-10-31,Backtest,75.0,64.0,54.0310537762667,,,Calendar ridge
+T-shirts,2026-11-01,Backtest,52.0,80.0,38.982777883115915,,,Calendar ridge
+T-shirts,2026-11-02,Backtest,34.0,70.0,33.72016585190869,,,Calendar ridge
+T-shirts,2026-11-03,Backtest,38.0,35.0,33.11186206200962,,,Calendar ridge
+T-shirts,2026-11-04,Backtest,24.0,34.0,31.95062551071351,,,Calendar ridge
+T-shirts,2026-11-05,Backtest,36.0,44.0,32.52096590564652,,,Calendar ridge
+T-shirts,2026-11-06,Backtest,30.0,63.0,33.61006002133756,,,Calendar ridge
+T-shirts,2026-11-07,Backtest,25.0,64.0,40.430730477447,,,Calendar ridge
+T-shirts,2026-11-08,Backtest,49.0,80.0,39.090321055211476,,,Calendar ridge
+T-shirts,2026-11-09,Backtest,35.0,70.0,33.832954155210984,,,Calendar ridge
+T-shirts,2026-11-10,Backtest,31.0,35.0,33.22989250308481,,,Calendar ridge
+T-shirts,2026-11-11,Backtest,40.0,34.0,32.07389354489487,,,Calendar ridge
+T-shirts,2026-11-12,Backtest,29.0,44.0,32.64946543837924,,,Calendar ridge
+T-shirts,2026-11-13,Backtest,36.0,63.0,33.74378340998223,,,Calendar ridge
+T-shirts,2026-11-14,Backtest,33.0,64.0,40.56966853354123,,,Calendar ridge
+T-shirts,2026-11-15,Backtest,42.0,80.0,39.23446304718887,,,Calendar ridge
+T-shirts,2026-11-16,Backtest,33.0,70.0,33.98228781157681,,,Calendar ridge
+T-shirts,2026-11-17,Backtest,31.0,35.0,33.384404016047284,,,Calendar ridge
+T-shirts,2026-11-18,Backtest,31.0,34.0,32.23356757445116,,,Calendar ridge
+T-shirts,2026-11-19,Backtest,20.0,44.0,32.81428511685478,,,Calendar ridge
+T-shirts,2026-11-20,Backtest,38.0,63.0,33.91373034702218,,,Calendar ridge
+T-shirts,2026-11-21,Backtest,39.0,64.0,40.74472282155243,,,Calendar ridge
+T-shirts,2026-11-22,Backtest,46.0,80.0,39.41460326723086,,,Calendar ridge
+T-shirts,2026-11-23,Backtest,40.0,70.0,34.16749103969998,,,Calendar ridge
+T-shirts,2026-11-24,Backtest,42.0,35.0,33.574645830076506,,,Calendar ridge
+T-shirts,2026-11-25,Backtest,31.0,34.0,32.42882206121267,,,Calendar ridge
+T-shirts,2026-11-26,Backtest,46.0,44.0,33.014524879844316,,,Calendar ridge
+T-shirts,2026-11-27,Backtest,40.0,63.0,34.11892651451201,,,Calendar ridge
+T-shirts,2026-11-28,Backtest,49.0,64.0,40.95484505513501,,,Calendar ridge
+T-shirts,2026-11-29,Backtest,46.0,80.0,39.62961977079641,,,Calendar ridge
+T-shirts,2026-11-30,Backtest,26.0,70.0,34.38736856884553,,,Calendar ridge
+T-shirts,2026-12-01,Future,,,23.175835395538236,8.836416057180257,37.515254733896214,Calendar ridge
+T-shirts,2026-12-02,Future,,,22.225756558190035,7.886337219832056,36.56517589654801,Calendar ridge
+T-shirts,2026-12-03,Future,,,23.08856902164969,8.74914968329171,37.42798836000767,Calendar ridge
+T-shirts,2026-12-04,Future,,,23.929684501537857,9.590265163179877,38.269103839895834,Calendar ridge
+T-shirts,2026-12-05,Future,,,30.815818007008364,16.476398668650383,45.155237345366345,Calendar ridge
+T-shirts,2026-12-06,Future,,,30.21040745416609,15.870988115808112,44.54982679252407,Calendar ridge
+T-shirts,2026-12-07,Future,,,24.482124476236415,10.142705137878435,38.82154381459439,Calendar ridge
+T-shirts,2026-12-08,Future,,,23.484113667361243,9.144694329003263,37.82353300571922,Calendar ridge
+T-shirts,2026-12-09,Future,,,22.536593280394776,8.197173942036796,36.87601261875275,Calendar ridge
+T-shirts,2026-12-10,Future,,,23.401906011443323,9.062486673085344,37.7413253498013,Calendar ridge
+T-shirts,2026-12-11,Future,,,24.245462836258127,9.906043497900148,38.584882174616105,Calendar ridge
+T-shirts,2026-12-12,Future,,,31.13397804155979,16.794558703201808,45.47339737991777,Calendar ridge
+T-shirts,2026-12-13,Future,,,30.53088883866987,16.19146950031189,44.87030817702785,Calendar ridge
+T-shirts,2026-12-14,Future,,,24.80486617388896,10.465446835530981,39.14428551224694,Calendar ridge
+T-shirts,2026-12-15,Future,,,23.80905397249593,9.469634634137952,38.14847331085391,Calendar ridge
+T-shirts,2026-12-16,Future,,,22.863669836741686,8.524250498383706,37.20308917509966,Calendar ridge
+T-shirts,2026-12-17,Future,,,23.731055830581404,9.391636492223425,38.07047516893938,Calendar ridge
+T-shirts,2026-12-18,Future,,,24.57662231625452,10.237202977896542,38.9160416546125,Calendar ridge
+T-shirts,2026-12-19,Future,,,31.467082985790658,17.127663647432676,45.80650232414864,Calendar ridge
+T-shirts,2026-12-20,Future,,,30.8658744748172,16.52645513645922,45.20529381317518,Calendar ridge
+T-shirts,2026-12-21,Future,,,25.141667173107763,10.802247834749783,39.48108651146574,Calendar ridge
+T-shirts,2026-12-22,Future,,,24.147604468746067,9.808185130388088,38.487023807104045,Calendar ridge
+T-shirts,2026-12-23,Future,,,23.203903446278694,8.864484107920715,37.54332278463667,Calendar ridge
+T-shirts,2026-12-24,Future,,,24.072905671600523,9.733486333242544,38.4123250099585,Calendar ridge
+T-shirts,2026-12-25,Future,,,24.920021028682093,10.580601690324114,39.25944036704007,Calendar ridge
+T-shirts,2026-12-26,Future,,,31.811962751217056,17.472543412859075,46.15138208957504,Calendar ridge
+T-shirts,2026-12-27,Future,,,31.212167036565408,16.872747698207426,45.55158637492339,Calendar ridge
+T-shirts,2026-12-28,Future,,,25.48930385643157,11.14988451807359,39.828723194789546,Calendar ridge
+T-shirts,2026-12-29,Future,,,24.496516201152076,10.157096862794097,38.835935539510054,Calendar ridge
+T-shirts,2026-12-30,Future,,,23.554020777965967,9.214601439607987,37.893440116323944,Calendar ridge

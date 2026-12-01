@@ -1,0 +1,38 @@
+{
+  "python": {
+    "passed": 22,
+    "log": "python_unittest.log"
+  },
+  "frontend_analytical": {
+    "passed": 14,
+    "evidence": "frontend_results.json"
+  },
+  "postgresql": {
+    "passed": 39,
+    "queries": 32,
+    "engine": "Embedded PostgreSQL via PGlite",
+    "evidence": "postgres_results.json"
+  },
+  "browser": {
+    "passed": 23,
+    "evidence": "browser_results.json"
+  },
+  "etl": {
+    "passed": 15
+  },
+  "excel": {
+    "reconciled_controls": 7,
+    "input_change_recalculation": true
+  },
+  "build": {
+    "typescript_and_vite": "passed",
+    "eslint": "passed"
+  },
+  "unexecuted": [
+    "Microsoft Excel Desktop",
+    "Power BI Desktop",
+    "Docker/networked PostgreSQL",
+    "GitHub-hosted Actions",
+    "Vercel/Render-specific deployments"
+  ]
+}

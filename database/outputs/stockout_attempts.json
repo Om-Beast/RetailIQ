@@ -1,0 +1,352 @@
+[
+  {
+    "sku": "RQ-0505-M-BL",
+    "category": "Hoodies",
+    "stockout_lines": 41,
+    "attempted_lines": 295,
+    "stockout_attempt_rate": "0.13898305084745762712"
+  },
+  {
+    "sku": "RQ-0501-M-BL",
+    "category": "Hoodies",
+    "stockout_lines": 36,
+    "attempted_lines": 277,
+    "stockout_attempt_rate": "0.12996389891696750903"
+  },
+  {
+    "sku": "RQ-0506-L-BL",
+    "category": "Hoodies",
+    "stockout_lines": 33,
+    "attempted_lines": 274,
+    "stockout_attempt_rate": "0.12043795620437956204"
+  },
+  {
+    "sku": "RQ-0606-M-BL",
+    "category": "Jackets",
+    "stockout_lines": 28,
+    "attempted_lines": 245,
+    "stockout_attempt_rate": "0.11428571428571428571"
+  },
+  {
+    "sku": "RQ-0505-S-OL",
+    "category": "Hoodies",
+    "stockout_lines": 12,
+    "attempted_lines": 105,
+    "stockout_attempt_rate": "0.11428571428571428571"
+  },
+  {
+    "sku": "RQ-0507-L-BL",
+    "category": "Hoodies",
+    "stockout_lines": 24,
+    "attempted_lines": 212,
+    "stockout_attempt_rate": "0.11320754716981132075"
+  },
+  {
+    "sku": "RQ-0607-S-NA",
+    "category": "Jackets",
+    "stockout_lines": 15,
+    "attempted_lines": 133,
+    "stockout_attempt_rate": "0.11278195488721804511"
+  },
+  {
+    "sku": "RQ-0503-L-NA",
+    "category": "Hoodies",
+    "stockout_lines": 23,
+    "attempted_lines": 205,
+    "stockout_attempt_rate": "0.11219512195121951220"
+  },
+  {
+    "sku": "RQ-0501-L-BL",
+    "category": "Hoodies",
+    "stockout_lines": 30,
+    "attempted_lines": 303,
+    "stockout_attempt_rate": "0.09900990099009900990"
+  },
+  {
+    "sku": "RQ-0407-S-BL",
+    "category": "Cargo Pants",
+    "stockout_lines": 9,
+    "attempted_lines": 91,
+    "stockout_attempt_rate": "0.09890109890109890110"
+  },
+  {
+    "sku": "RQ-0503-M-BL",
+    "category": "Hoodies",
+    "stockout_lines": 18,
+    "attempted_lines": 184,
+    "stockout_attempt_rate": "0.09782608695652173913"
+  },
+  {
+    "sku": "RQ-0307-L-NA",
+    "category": "Jeans",
+    "stockout_lines": 14,
+    "attempted_lines": 146,
+    "stockout_attempt_rate": "0.09589041095890410959"
+  },
+  {
+    "sku": "RQ-0507-M-BL",
+    "category": "Hoodies",
+    "stockout_lines": 20,
+    "attempted_lines": 209,
+    "stockout_attempt_rate": "0.09569377990430622010"
+  },
+  {
+    "sku": "RQ-0502-L-BL",
+    "category": "Hoodies",
+    "stockout_lines": 25,
+    "attempted_lines": 274,
+    "stockout_attempt_rate": "0.09124087591240875912"
+  },
+  {
+    "sku": "RQ-0307-S-OL",
+    "category": "Jeans",
+    "stockout_lines": 7,
+    "attempted_lines": 77,
+    "stockout_attempt_rate": "0.09090909090909090909"
+  },
+  {
+    "sku": "RQ-0507-S-BL",
+    "category": "Hoodies",
+    "stockout_lines": 18,
+    "attempted_lines": 215,
+    "stockout_attempt_rate": "0.08372093023255813953"
+  },
+  {
+    "sku": "RQ-0603-M-BL",
+    "category": "Jackets",
+    "stockout_lines": 22,
+    "attempted_lines": 263,
+    "stockout_attempt_rate": "0.08365019011406844106"
+  },
+  {
+    "sku": "RQ-0701-M-BL",
+    "category": "Oversized Clothing",
+    "stockout_lines": 39,
+    "attempted_lines": 476,
+    "stockout_attempt_rate": "0.08193277310924369748"
+  },
+  {
+    "sku": "RQ-0502-M-BL",
+    "category": "Hoodies",
+    "stockout_lines": 15,
+    "attempted_lines": 184,
+    "stockout_attempt_rate": "0.08152173913043478261"
+  },
+  {
+    "sku": "RQ-0607-M-OL",
+    "category": "Jackets",
+    "stockout_lines": 9,
+    "attempted_lines": 111,
+    "stockout_attempt_rate": "0.08108108108108108108"
+  },
+  {
+    "sku": "RQ-0506-S-BL",
+    "category": "Hoodies",
+    "stockout_lines": 18,
+    "attempted_lines": 222,
+    "stockout_attempt_rate": "0.08108108108108108108"
+  },
+  {
+    "sku": "RQ-0307-M-BL",
+    "category": "Jeans",
+    "stockout_lines": 12,
+    "attempted_lines": 152,
+    "stockout_attempt_rate": "0.07894736842105263158"
+  },
+  {
+    "sku": "RQ-0602-S-NA",
+    "category": "Jackets",
+    "stockout_lines": 8,
+    "attempted_lines": 102,
+    "stockout_attempt_rate": "0.07843137254901960784"
+  },
+  {
+    "sku": "RQ-0506-M-BL",
+    "category": "Hoodies",
+    "stockout_lines": 17,
+    "attempted_lines": 217,
+    "stockout_attempt_rate": "0.07834101382488479263"
+  },
+  {
+    "sku": "RQ-0601-XS-NA",
+    "category": "Jackets",
+    "stockout_lines": 6,
+    "attempted_lines": 77,
+    "stockout_attempt_rate": "0.07792207792207792208"
+  },
+  {
+    "sku": "RQ-0607-S-BL",
+    "category": "Jackets",
+    "stockout_lines": 12,
+    "attempted_lines": 154,
+    "stockout_attempt_rate": "0.07792207792207792208"
+  },
+  {
+    "sku": "RQ-0501-L-IV",
+    "category": "Hoodies",
+    "stockout_lines": 9,
+    "attempted_lines": 118,
+    "stockout_attempt_rate": "0.07627118644067796610"
+  },
+  {
+    "sku": "RQ-0507-XS-BL",
+    "category": "Hoodies",
+    "stockout_lines": 5,
+    "attempted_lines": 67,
+    "stockout_attempt_rate": "0.07462686567164179104"
+  },
+  {
+    "sku": "RQ-0407-M-IV",
+    "category": "Cargo Pants",
+    "stockout_lines": 4,
+    "attempted_lines": 54,
+    "stockout_attempt_rate": "0.07407407407407407407"
+  },
+  {
+    "sku": "RQ-0307-L-BL",
+    "category": "Jeans",
+    "stockout_lines": 16,
+    "attempted_lines": 220,
+    "stockout_attempt_rate": "0.07272727272727272727"
+  },
+  {
+    "sku": "RQ-0505-S-NA",
+    "category": "Hoodies",
+    "stockout_lines": 11,
+    "attempted_lines": 155,
+    "stockout_attempt_rate": "0.07096774193548387097"
+  },
+  {
+    "sku": "RQ-0501-S-NA",
+    "category": "Hoodies",
+    "stockout_lines": 8,
+    "attempted_lines": 116,
+    "stockout_attempt_rate": "0.06896551724137931034"
+  },
+  {
+    "sku": "RQ-0501-L-NA",
+    "category": "Hoodies",
+    "stockout_lines": 13,
+    "attempted_lines": 190,
+    "stockout_attempt_rate": "0.06842105263157894737"
+  },
+  {
+    "sku": "RQ-0503-S-BL",
+    "category": "Hoodies",
+    "stockout_lines": 12,
+    "attempted_lines": 181,
+    "stockout_attempt_rate": "0.06629834254143646409"
+  },
+  {
+    "sku": "RQ-0507-L-OL",
+    "category": "Hoodies",
+    "stockout_lines": 8,
+    "attempted_lines": 121,
+    "stockout_attempt_rate": "0.06611570247933884298"
+  },
+  {
+    "sku": "RQ-0606-M-OL",
+    "category": "Jackets",
+    "stockout_lines": 10,
+    "attempted_lines": 152,
+    "stockout_attempt_rate": "0.06578947368421052632"
+  },
+  {
+    "sku": "RQ-0403-M-OL",
+    "category": "Cargo Pants",
+    "stockout_lines": 11,
+    "attempted_lines": 169,
+    "stockout_attempt_rate": "0.06508875739644970414"
+  },
+  {
+    "sku": "RQ-0602-M-BL",
+    "category": "Jackets",
+    "stockout_lines": 17,
+    "attempted_lines": 265,
+    "stockout_attempt_rate": "0.06415094339622641509"
+  },
+  {
+    "sku": "RQ-0605-M-NA",
+    "category": "Jackets",
+    "stockout_lines": 15,
+    "attempted_lines": 237,
+    "stockout_attempt_rate": "0.06329113924050632911"
+  },
+  {
+    "sku": "RQ-0401-XS-BL",
+    "category": "Cargo Pants",
+    "stockout_lines": 5,
+    "attempted_lines": 80,
+    "stockout_attempt_rate": "0.06250000000000000000"
+  },
+  {
+    "sku": "RQ-0206-L-NA",
+    "category": "Shirts",
+    "stockout_lines": 13,
+    "attempted_lines": 209,
+    "stockout_attempt_rate": "0.06220095693779904306"
+  },
+  {
+    "sku": "RQ-0407-L-BL",
+    "category": "Cargo Pants",
+    "stockout_lines": 10,
+    "attempted_lines": 161,
+    "stockout_attempt_rate": "0.06211180124223602484"
+  },
+  {
+    "sku": "RQ-0505-L-OL",
+    "category": "Hoodies",
+    "stockout_lines": 8,
+    "attempted_lines": 129,
+    "stockout_attempt_rate": "0.06201550387596899225"
+  },
+  {
+    "sku": "RQ-0606-XL-BL",
+    "category": "Jackets",
+    "stockout_lines": 6,
+    "attempted_lines": 97,
+    "stockout_attempt_rate": "0.06185567010309278351"
+  },
+  {
+    "sku": "RQ-0407-M-BL",
+    "category": "Cargo Pants",
+    "stockout_lines": 5,
+    "attempted_lines": 81,
+    "stockout_attempt_rate": "0.06172839506172839506"
+  },
+  {
+    "sku": "RQ-0307-M-NA",
+    "category": "Jeans",
+    "stockout_lines": 11,
+    "attempted_lines": 180,
+    "stockout_attempt_rate": "0.06111111111111111111"
+  },
+  {
+    "sku": "RQ-0307-S-BL",
+    "category": "Jeans",
+    "stockout_lines": 8,
+    "attempted_lines": 131,
+    "stockout_attempt_rate": "0.06106870229007633588"
+  },
+  {
+    "sku": "RQ-0407-M-NA",
+    "category": "Cargo Pants",
+    "stockout_lines": 6,
+    "attempted_lines": 99,
+    "stockout_attempt_rate": "0.06060606060606060606"
+  },
+  {
+    "sku": "RQ-0602-S-IV",
+    "category": "Jackets",
+    "stockout_lines": 4,
+    "attempted_lines": 66,
+    "stockout_attempt_rate": "0.06060606060606060606"
+  },
+  {
+    "sku": "RQ-0507-XS-OL",
+    "category": "Hoodies",
+    "stockout_lines": 3,
+    "attempted_lines": 50,
+    "stockout_attempt_rate": "0.06000000000000000000"
+  }
+]

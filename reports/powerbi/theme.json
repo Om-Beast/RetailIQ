@@ -1,0 +1,7 @@
+{
+  "name":"RetailIQ Navy & Emerald",
+  "dataColors":["#203E61","#15A386","#7295B8","#C79037","#7D70AD","#CB6572","#87A994","#536D8C"],
+  "background":"#F5F7FA","foreground":"#1E3045","tableAccent":"#203E61",
+  "textClasses":{"title":{"fontFace":"Segoe UI Semibold","fontSize":14,"color":"#1E3045"},"callout":{"fontFace":"Segoe UI Semibold","fontSize":28,"color":"#203E61"},"label":{"fontFace":"Segoe UI","fontSize":11,"color":"#738092"}},
+  "visualStyles":{"*":{"*":{"background":[{"color":{"solid":{"color":"#FFFFFF"}},"transparency":0}],"border":[{"show":true,"color":{"solid":{"color":"#E7EBF0"}},"radius":4}],"visualHeader":[{"show":true}]}}}
+}

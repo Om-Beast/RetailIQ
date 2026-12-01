@@ -1,0 +1,770 @@
+[
+  {
+    "month": "2024-12-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "280587429",
+    "contribution_paise": "134531457",
+    "revenue_share": "0.40334009918028276247",
+    "contribution_margin": "0.47946359350261554305"
+  },
+  {
+    "month": "2024-12-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "191754578",
+    "contribution_paise": "11929157",
+    "revenue_share": "0.27564424673064475400",
+    "contribution_margin": "0.06221054602409544559"
+  },
+  {
+    "month": "2024-12-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "174524965",
+    "contribution_paise": "91238289",
+    "revenue_share": "0.25087694392942806362",
+    "contribution_margin": "0.52278073225798956613"
+  },
+  {
+    "month": "2024-12-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "48792670",
+    "contribution_paise": "-1982139",
+    "revenue_share": "0.07013871015964441991",
+    "contribution_margin": "-0.04062370433919685067"
+  },
+  {
+    "month": "2025-01-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "272985808",
+    "contribution_paise": "132663309",
+    "revenue_share": "0.39803714269209570548",
+    "contribution_margin": "0.48597145020813682739"
+  },
+  {
+    "month": "2025-01-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "200467833",
+    "contribution_paise": "15646703",
+    "revenue_share": "0.29229960353468709372",
+    "contribution_margin": "0.07805094097066435591"
+  },
+  {
+    "month": "2025-01-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "160635085",
+    "contribution_paise": "83233088",
+    "revenue_share": "0.23421997911884826803",
+    "contribution_margin": "0.51815011645805771510"
+  },
+  {
+    "month": "2025-01-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "51741260",
+    "contribution_paise": "-1897508",
+    "revenue_share": "0.07544327465436893277",
+    "contribution_margin": "-0.03667301492078082366"
+  },
+  {
+    "month": "2025-02-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "266231515",
+    "contribution_paise": "128321910",
+    "revenue_share": "0.41977346152092534201",
+    "contribution_margin": "0.48199368883882886667"
+  },
+  {
+    "month": "2025-02-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "171973617",
+    "contribution_paise": "10889239",
+    "revenue_share": "0.27115482740036938246",
+    "contribution_margin": "0.06331924157878240126"
+  },
+  {
+    "month": "2025-02-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "145704345",
+    "contribution_paise": "75150176",
+    "revenue_share": "0.22973545133936953614",
+    "contribution_margin": "0.51577168820874902530"
+  },
+  {
+    "month": "2025-02-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "50317170",
+    "contribution_paise": "-1028206",
+    "revenue_share": "0.07933625973933573939",
+    "contribution_margin": "-0.02043449581922035758"
+  },
+  {
+    "month": "2025-03-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "223991944",
+    "contribution_paise": "104620823",
+    "revenue_share": "0.39935940020450718039",
+    "contribution_margin": "0.46707404352006516806"
+  },
+  {
+    "month": "2025-03-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "155432602",
+    "contribution_paise": "4788805",
+    "revenue_share": "0.27712367506817960906",
+    "contribution_margin": "0.03080952733455494749"
+  },
+  {
+    "month": "2025-03-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "133791870",
+    "contribution_paise": "68464440",
+    "revenue_share": "0.23854001175792017811",
+    "contribution_margin": "0.51172347019291979401"
+  },
+  {
+    "month": "2025-03-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "47661690",
+    "contribution_paise": "-2709972",
+    "revenue_share": "0.08497691296939303243",
+    "contribution_margin": "-0.05685849578560894505"
+  },
+  {
+    "month": "2025-04-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "224269121",
+    "contribution_paise": "104927868",
+    "revenue_share": "0.41158416060920728736",
+    "contribution_margin": "0.46786587262719953319"
+  },
+  {
+    "month": "2025-04-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "142174176",
+    "contribution_paise": "5287700",
+    "revenue_share": "0.26092151531313891445",
+    "contribution_margin": "0.03719170491271213698"
+  },
+  {
+    "month": "2025-04-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "138110075",
+    "contribution_paise": "71002038",
+    "revenue_share": "0.25346297803766602424",
+    "contribution_margin": "0.51409745451227942639"
+  },
+  {
+    "month": "2025-04-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "40339125",
+    "contribution_paise": "-3127431",
+    "revenue_share": "0.07403134603998777396",
+    "contribution_margin": "-0.07752847886512164059"
+  },
+  {
+    "month": "2025-05-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "235334158",
+    "contribution_paise": "109453093",
+    "revenue_share": "0.39443862791973727892",
+    "contribution_margin": "0.46509649908110661946"
+  },
+  {
+    "month": "2025-05-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "168551424",
+    "contribution_paise": "7246622",
+    "revenue_share": "0.28250549338646315877",
+    "contribution_margin": "0.04299353768734697845"
+  },
+  {
+    "month": "2025-05-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "148587010",
+    "contribution_paise": "76180664",
+    "revenue_share": "0.24904355937609483048",
+    "contribution_margin": "0.51270069974488348611"
+  },
+  {
+    "month": "2025-05-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "44158015",
+    "contribution_paise": "-3071582",
+    "revenue_share": "0.07401231931770473183",
+    "contribution_margin": "-0.06955887849578383449"
+  },
+  {
+    "month": "2025-06-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "242608432",
+    "contribution_paise": "114254506",
+    "revenue_share": "0.40842033737946595968",
+    "contribution_margin": "0.47094202397713860168"
+  },
+  {
+    "month": "2025-06-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "169901934",
+    "contribution_paise": "6195949",
+    "revenue_share": "0.28602223193010768247",
+    "contribution_margin": "0.03646779559319201158"
+  },
+  {
+    "month": "2025-06-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "141981125",
+    "contribution_paise": "73352570",
+    "revenue_share": "0.23901881107749844760",
+    "contribution_margin": "0.51663606694199669146"
+  },
+  {
+    "month": "2025-06-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "39525040",
+    "contribution_paise": "-2279780",
+    "revenue_share": "0.06653861961292791025",
+    "contribution_margin": "-0.05767938501770017184"
+  },
+  {
+    "month": "2025-07-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "237943880",
+    "contribution_paise": "112243571",
+    "revenue_share": "0.39649743932884919383",
+    "contribution_margin": "0.47172287431809551059"
+  },
+  {
+    "month": "2025-07-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "176881694",
+    "contribution_paise": "8587588",
+    "revenue_share": "0.29474655425114976050",
+    "contribution_margin": "0.04854989685930981642"
+  },
+  {
+    "month": "2025-07-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "142549690",
+    "contribution_paise": "72826232",
+    "revenue_share": "0.23753746918021703537",
+    "contribution_margin": "0.51088313134879493600"
+  },
+  {
+    "month": "2025-07-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "42739280",
+    "contribution_paise": "-3224283",
+    "revenue_share": "0.07121853723978401030",
+    "contribution_margin": "-0.07544074209953934647"
+  },
+  {
+    "month": "2025-08-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "269148240",
+    "contribution_paise": "126922021",
+    "revenue_share": "0.42347482953705005668",
+    "contribution_margin": "0.47156920290468925229"
+  },
+  {
+    "month": "2025-08-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "172268004",
+    "contribution_paise": "4679422",
+    "revenue_share": "0.27104455012816675789",
+    "contribution_margin": "0.02716361652393673755"
+  },
+  {
+    "month": "2025-08-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "145057705",
+    "contribution_paise": "74394340",
+    "revenue_share": "0.22823217011528923129",
+    "contribution_margin": "0.51286031307333864134"
+  },
+  {
+    "month": "2025-08-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "49096860",
+    "contribution_paise": "-3563598",
+    "revenue_share": "0.07724845021949395413",
+    "contribution_margin": "-0.07258301243704790897"
+  },
+  {
+    "month": "2025-09-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "238309285",
+    "contribution_paise": "111204690",
+    "revenue_share": "0.38281528807342467767",
+    "contribution_margin": "0.46664018986922813352"
+  },
+  {
+    "month": "2025-09-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "177775765",
+    "contribution_paise": "7097518",
+    "revenue_share": "0.28557544743146893434",
+    "contribution_margin": "0.03992399076443293606"
+  },
+  {
+    "month": "2025-09-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "162492120",
+    "contribution_paise": "83561291",
+    "revenue_share": "0.26102410456840358333",
+    "contribution_margin": "0.51424826631592965862"
+  },
+  {
+    "month": "2025-09-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "43940510",
+    "contribution_paise": "-2942114",
+    "revenue_share": "0.07058515992670280465",
+    "contribution_margin": "-0.06695675585012554474"
+  },
+  {
+    "month": "2025-10-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "339915200",
+    "contribution_paise": "137460952",
+    "revenue_share": "0.40781693940935388461",
+    "contribution_margin": "0.40439777921081493267"
+  },
+  {
+    "month": "2025-10-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "222586848",
+    "contribution_paise": "-15827320",
+    "revenue_share": "0.26705097949175283392",
+    "contribution_margin": "-0.07110626769826041115"
+  },
+  {
+    "month": "2025-10-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "206465571",
+    "contribution_paise": "95059041",
+    "revenue_share": "0.24770930296328217310",
+    "contribution_margin": "0.46041110166498413433"
+  },
+  {
+    "month": "2025-10-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "64531844",
+    "contribution_paise": "-11367560",
+    "revenue_share": "0.07742277813561110837",
+    "contribution_margin": "-0.17615427199012010257"
+  },
+  {
+    "month": "2025-11-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "434922400",
+    "contribution_paise": "182096592",
+    "revenue_share": "0.40278887693855744734",
+    "contribution_margin": "0.41868754518047357414"
+  },
+  {
+    "month": "2025-11-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "295949610",
+    "contribution_paise": "-10604302",
+    "revenue_share": "0.27408386195400391082",
+    "contribution_margin": "-0.03583144441379733530"
+  },
+  {
+    "month": "2025-11-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "267308389",
+    "contribution_paise": "123556028",
+    "revenue_share": "0.24755875025421786331",
+    "contribution_margin": "0.46222278493474441612"
+  },
+  {
+    "month": "2025-11-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "81597184",
+    "contribution_paise": "-12204915",
+    "revenue_share": "0.07556851085322077852",
+    "contribution_margin": "-0.14957519857548025187"
+  },
+  {
+    "month": "2025-12-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "364921700",
+    "contribution_paise": "177748241",
+    "revenue_share": "0.39944933868674393110",
+    "contribution_margin": "0.48708597214142102265"
+  },
+  {
+    "month": "2025-12-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "261871268",
+    "contribution_paise": "19165672",
+    "revenue_share": "0.28664862852403430113",
+    "contribution_margin": "0.07318737999160717395"
+  },
+  {
+    "month": "2025-12-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "207821140",
+    "contribution_paise": "107238505",
+    "revenue_share": "0.22748446293581671534",
+    "contribution_margin": "0.51601345753372347010"
+  },
+  {
+    "month": "2025-12-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "78947800",
+    "contribution_paise": "-214452",
+    "revenue_share": "0.08641756985340505244",
+    "contribution_margin": "-0.00271637715047157742"
+  },
+  {
+    "month": "2026-01-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "385764911",
+    "contribution_paise": "185938779",
+    "revenue_share": "0.41124937118723737512",
+    "contribution_margin": "0.48200023822280715417"
+  },
+  {
+    "month": "2026-01-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "258914362",
+    "contribution_paise": "16942531",
+    "revenue_share": "0.27601880193775516178",
+    "contribution_margin": "0.06543681420036482951"
+  },
+  {
+    "month": "2026-01-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "220777675",
+    "contribution_paise": "114306193",
+    "revenue_share": "0.23536272332433640485",
+    "contribution_margin": "0.51774344031841081758"
+  },
+  {
+    "month": "2026-01-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "72574665",
+    "contribution_paise": "-2700418",
+    "revenue_share": "0.07736910355067105825",
+    "contribution_margin": "-0.03720882487022158490"
+  },
+  {
+    "month": "2026-02-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "347623227",
+    "contribution_paise": "167933939",
+    "revenue_share": "0.39645194315046869241",
+    "contribution_margin": "0.48309182458627829262"
+  },
+  {
+    "month": "2026-02-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "248536458",
+    "contribution_paise": "17725830",
+    "revenue_share": "0.28344700257280233421",
+    "contribution_margin": "0.07132084420387128877"
+  },
+  {
+    "month": "2026-02-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "216328960",
+    "contribution_paise": "112664746",
+    "revenue_share": "0.24671549508318676226",
+    "contribution_margin": "0.52080288279479548184"
+  },
+  {
+    "month": "2026-02-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "64347080",
+    "contribution_paise": "-3064984",
+    "revenue_share": "0.07338555919354221111",
+    "contribution_margin": "-0.04763206038253794889"
+  },
+  {
+    "month": "2026-03-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "301012840",
+    "contribution_paise": "139940951",
+    "revenue_share": "0.41503081184163823372",
+    "contribution_margin": "0.46490027136383949602"
+  },
+  {
+    "month": "2026-03-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "206126211",
+    "contribution_paise": "5038617",
+    "revenue_share": "0.28420292201877774101",
+    "contribution_margin": "0.02444432940165964628"
+  },
+  {
+    "month": "2026-03-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "163042810",
+    "contribution_paise": "83568808",
+    "revenue_share": "0.22480034339811541803",
+    "contribution_margin": "0.51255745653549518682"
+  },
+  {
+    "month": "2026-03-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "55096435",
+    "contribution_paise": "-3141002",
+    "revenue_share": "0.07596592274146860724",
+    "contribution_margin": "-0.05700916946804271456"
+  },
+  {
+    "month": "2026-04-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "268570631",
+    "contribution_paise": "125702893",
+    "revenue_share": "0.38928230002650235557",
+    "contribution_margin": "0.46804407664365952210"
+  },
+  {
+    "month": "2026-04-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "182491718",
+    "contribution_paise": "3952717",
+    "revenue_share": "0.26451438660405076234",
+    "contribution_margin": "0.02165970622294212826"
+  },
+  {
+    "month": "2026-04-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "180072450",
+    "contribution_paise": "92983985",
+    "revenue_share": "0.26100775519050459430",
+    "contribution_margin": "0.51636985557757447072"
+  },
+  {
+    "month": "2026-04-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "58777460",
+    "contribution_paise": "-2415018",
+    "revenue_share": "0.08519555817894228779",
+    "contribution_margin": "-0.04108748489642117914"
+  },
+  {
+    "month": "2026-05-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "296725838",
+    "contribution_paise": "138070198",
+    "revenue_share": "0.39308539096378504353",
+    "contribution_margin": "0.46531235341898335122"
+  },
+  {
+    "month": "2026-05-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "225014241",
+    "contribution_paise": "2243823",
+    "revenue_share": "0.29808597556611955733",
+    "contribution_margin": "0.00997191551089426380"
+  },
+  {
+    "month": "2026-05-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "175238205",
+    "contribution_paise": "89822103",
+    "revenue_share": "0.23214553470809276486",
+    "contribution_margin": "0.51257146237032044468"
+  },
+  {
+    "month": "2026-05-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "57885277",
+    "contribution_paise": "-3991756",
+    "revenue_share": "0.07668309876200263427",
+    "contribution_margin": "-0.06895978056734530268"
+  },
+  {
+    "month": "2026-06-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "252106571",
+    "contribution_paise": "117818957",
+    "revenue_share": "0.37593487373193415144",
+    "contribution_margin": "0.46733790607940956842"
+  },
+  {
+    "month": "2026-06-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "231332465",
+    "contribution_paise": "-9657691",
+    "revenue_share": "0.34495705794146903243",
+    "contribution_margin": "-0.04174810050980090494"
+  },
+  {
+    "month": "2026-06-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "143235695",
+    "contribution_paise": "72964402",
+    "revenue_share": "0.21358940665505633280",
+    "contribution_margin": "0.50940097019810599586"
+  },
+  {
+    "month": "2026-06-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "43937624",
+    "contribution_paise": "-6712069",
+    "revenue_share": "0.06551866167154048332",
+    "contribution_margin": "-0.15276358594174323127"
+  },
+  {
+    "month": "2026-07-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "276862619",
+    "contribution_paise": "130553202",
+    "revenue_share": "0.37754640408602201213",
+    "contribution_margin": "0.47154506618316718300"
+  },
+  {
+    "month": "2026-07-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "245442455",
+    "contribution_paise": "-8844740",
+    "revenue_share": "0.33469999175040410147",
+    "contribution_margin": "-0.03603590096098085394"
+  },
+  {
+    "month": "2026-07-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "163953030",
+    "contribution_paise": "84263020",
+    "revenue_share": "0.22357614451197432881",
+    "contribution_margin": "0.51394609785497712363"
+  },
+  {
+    "month": "2026-07-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "47062664",
+    "contribution_paise": "-6758849",
+    "revenue_share": "0.06417745965159955759",
+    "contribution_margin": "-0.14361382092607422308"
+  },
+  {
+    "month": "2026-08-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "276116292",
+    "contribution_paise": "128317348",
+    "revenue_share": "0.37795030951071999983",
+    "contribution_margin": "0.46472211788212772320"
+  },
+  {
+    "month": "2026-08-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "253925690",
+    "contribution_paise": "-10729877",
+    "revenue_share": "0.34757562631698363657",
+    "contribution_margin": "-0.04225597260363848967"
+  },
+  {
+    "month": "2026-08-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "153033420",
+    "contribution_paise": "78309777",
+    "revenue_share": "0.20947343612192216545",
+    "contribution_margin": "0.51171683283298510874"
+  },
+  {
+    "month": "2026-08-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "47487016",
+    "contribution_paise": "-6672522",
+    "revenue_share": "0.06500062805037419814",
+    "contribution_margin": "-0.14051255610586270571"
+  },
+  {
+    "month": "2026-09-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "274554777",
+    "contribution_paise": "129423479",
+    "revenue_share": "0.37667345210830340988",
+    "contribution_margin": "0.47139401621119853981"
+  },
+  {
+    "month": "2026-09-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "251193170",
+    "contribution_paise": "-5993264",
+    "revenue_share": "0.34462266336720091688",
+    "contribution_margin": "-0.02385918375089577475"
+  },
+  {
+    "month": "2026-09-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "154174650",
+    "contribution_paise": "79235909",
+    "revenue_share": "0.21151880246865797681",
+    "contribution_margin": "0.51393603942022894166"
+  },
+  {
+    "month": "2026-09-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "48970760",
+    "contribution_paise": "-6943562",
+    "revenue_share": "0.06718508205583769643",
+    "contribution_margin": "-0.14178995792591334094"
+  },
+  {
+    "month": "2026-10-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "351404240",
+    "contribution_paise": "140708462",
+    "revenue_share": "0.35976694713509641786",
+    "contribution_margin": "0.40041765574598644570"
+  },
+  {
+    "month": "2026-10-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "331299828",
+    "contribution_paise": "-53495820",
+    "revenue_share": "0.33918409096584189195",
+    "contribution_margin": "-0.16147252572675648959"
+  },
+  {
+    "month": "2026-10-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "230866492",
+    "contribution_paise": "105472852",
+    "revenue_share": "0.23636064557055190932",
+    "contribution_margin": "0.45685647616632040305"
+  },
+  {
+    "month": "2026-10-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "63184650",
+    "contribution_paise": "-19910562",
+    "revenue_share": "0.06468831632850978087",
+    "contribution_margin": "-0.31511707352972596984"
+  },
+  {
+    "month": "2026-11-01T00:00:00.000Z",
+    "channel": "DTC Website",
+    "revenue_paise": "483941520",
+    "contribution_paise": "207923084",
+    "revenue_share": "0.37218012693428148726",
+    "contribution_margin": "0.42964506124624314111"
+  },
+  {
+    "month": "2026-11-01T00:00:00.000Z",
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "461427004",
+    "contribution_paise": "-29763984",
+    "revenue_share": "0.35486511039520893260",
+    "contribution_margin": "-0.06450420920748712834"
+  },
+  {
+    "month": "2026-11-01T00:00:00.000Z",
+    "channel": "Retail Stores",
+    "revenue_paise": "274458175",
+    "contribution_paise": "129117531",
+    "revenue_share": "0.21107483897982392982",
+    "contribution_margin": "0.47044519989247906352"
+  },
+  {
+    "month": "2026-11-01T00:00:00.000Z",
+    "channel": "Value Marketplace",
+    "revenue_paise": "80461750",
+    "contribution_paise": "-17414817",
+    "revenue_share": "0.06187992369068565032",
+    "contribution_margin": "-0.21643597112913900083"
+  }
+]

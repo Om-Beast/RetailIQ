@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "check": "Frontend revenue matches Python integer paise",
+      "passed": true
+    },
+    {
+      "check": "Frontend contribution matches Python integer paise",
+      "passed": true
+    },
+    {
+      "check": "Frontend distinct orders match Python",
+      "passed": true
+    },
+    {
+      "check": "Date offsets round trip across full history",
+      "passed": true
+    },
+    {
+      "check": "All-dimension filtered revenue matches independent fixture",
+      "passed": true
+    },
+    {
+      "check": "No-data filter preserves zero metrics and undefined rates",
+      "passed": true
+    },
+    {
+      "check": "Frontend inventory value and ageing match Python",
+      "passed": true
+    },
+    {
+      "check": "Frontend reorder units match Python",
+      "passed": true
+    },
+    {
+      "check": "Historical inventory selects correct month-end",
+      "passed": true
+    },
+    {
+      "check": "Channel filter cannot duplicate or deplete shared inventory",
+      "passed": true
+    },
+    {
+      "check": "Monthly target proration is correct",
+      "passed": true
+    },
+    {
+      "check": "Grouped orders are recomputed instead of summed",
+      "passed": true
+    },
+    {
+      "check": "RFM includes buyers with complete scoring",
+      "passed": true
+    },
+    {
+      "check": "Cohorts keep unobserved future months unavailable",
+      "passed": true
+    }
+  ]
+}

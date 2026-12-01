@@ -1,0 +1,352 @@
+[
+  {
+    "sku": "RQ-0502-XL-OL",
+    "product_id": 679,
+    "warehouse_id": 1,
+    "movement_date": "2025-01-28T00:00:00.000Z",
+    "days_to_next_receipt": 670
+  },
+  {
+    "sku": "RQ-0507-S-OL",
+    "product_id": 767,
+    "warehouse_id": 2,
+    "movement_date": "2025-02-04T00:00:00.000Z",
+    "days_to_next_receipt": 664
+  },
+  {
+    "sku": "RQ-0601-S-OL",
+    "product_id": 807,
+    "warehouse_id": 2,
+    "movement_date": "2025-01-21T00:00:00.000Z",
+    "days_to_next_receipt": 660
+  },
+  {
+    "sku": "RQ-0502-S-OL",
+    "product_id": 667,
+    "warehouse_id": 1,
+    "movement_date": "2025-02-13T00:00:00.000Z",
+    "days_to_next_receipt": 638
+  },
+  {
+    "sku": "RQ-0606-L-IV",
+    "product_id": 916,
+    "warehouse_id": 2,
+    "movement_date": "2025-03-03T00:00:00.000Z",
+    "days_to_next_receipt": 627
+  },
+  {
+    "sku": "RQ-0607-XL-IV",
+    "product_id": 940,
+    "warehouse_id": 3,
+    "movement_date": "2025-03-15T00:00:00.000Z",
+    "days_to_next_receipt": 622
+  },
+  {
+    "sku": "RQ-0605-L-OL",
+    "product_id": 895,
+    "warehouse_id": 3,
+    "movement_date": "2025-03-12T00:00:00.000Z",
+    "days_to_next_receipt": 622
+  },
+  {
+    "sku": "RQ-0607-XS-IV",
+    "product_id": 924,
+    "warehouse_id": 1,
+    "movement_date": "2025-03-15T00:00:00.000Z",
+    "days_to_next_receipt": 622
+  },
+  {
+    "sku": "RQ-0607-XS-OL",
+    "product_id": 923,
+    "warehouse_id": 3,
+    "movement_date": "2025-03-12T00:00:00.000Z",
+    "days_to_next_receipt": 620
+  },
+  {
+    "sku": "RQ-0601-S-IV",
+    "product_id": 808,
+    "warehouse_id": 3,
+    "movement_date": "2025-02-16T00:00:00.000Z",
+    "days_to_next_receipt": 620
+  },
+  {
+    "sku": "RQ-0607-XL-NA",
+    "product_id": 938,
+    "warehouse_id": 3,
+    "movement_date": "2025-03-14T00:00:00.000Z",
+    "days_to_next_receipt": 620
+  },
+  {
+    "sku": "RQ-0607-XL-NA",
+    "product_id": 938,
+    "warehouse_id": 2,
+    "movement_date": "2025-03-09T00:00:00.000Z",
+    "days_to_next_receipt": 616
+  },
+  {
+    "sku": "RQ-0601-XL-OL",
+    "product_id": 819,
+    "warehouse_id": 1,
+    "movement_date": "2025-03-23T00:00:00.000Z",
+    "days_to_next_receipt": 616
+  },
+  {
+    "sku": "RQ-0503-XS-OL",
+    "product_id": 683,
+    "warehouse_id": 1,
+    "movement_date": "2025-03-08T00:00:00.000Z",
+    "days_to_next_receipt": 614
+  },
+  {
+    "sku": "RQ-0507-XL-NA",
+    "product_id": 778,
+    "warehouse_id": 2,
+    "movement_date": "2025-02-25T00:00:00.000Z",
+    "days_to_next_receipt": 611
+  },
+  {
+    "sku": "RQ-0606-XL-BL",
+    "product_id": 917,
+    "warehouse_id": 2,
+    "movement_date": "2025-02-22T00:00:00.000Z",
+    "days_to_next_receipt": 609
+  },
+  {
+    "sku": "RQ-0303-XL-BL",
+    "product_id": 377,
+    "warehouse_id": 2,
+    "movement_date": "2025-04-01T00:00:00.000Z",
+    "days_to_next_receipt": 608
+  },
+  {
+    "sku": "RQ-0305-XS-BL",
+    "product_id": 401,
+    "warehouse_id": 3,
+    "movement_date": "2025-03-05T00:00:00.000Z",
+    "days_to_next_receipt": 607
+  },
+  {
+    "sku": "RQ-0507-XS-OL",
+    "product_id": 763,
+    "warehouse_id": 1,
+    "movement_date": "2025-03-02T00:00:00.000Z",
+    "days_to_next_receipt": 606
+  },
+  {
+    "sku": "RQ-0506-XL-NA",
+    "product_id": 758,
+    "warehouse_id": 3,
+    "movement_date": "2025-03-23T00:00:00.000Z",
+    "days_to_next_receipt": 605
+  },
+  {
+    "sku": "RQ-0506-XS-OL",
+    "product_id": 743,
+    "warehouse_id": 1,
+    "movement_date": "2025-02-27T00:00:00.000Z",
+    "days_to_next_receipt": 605
+  },
+  {
+    "sku": "RQ-0603-S-IV",
+    "product_id": 848,
+    "warehouse_id": 3,
+    "movement_date": "2025-03-07T00:00:00.000Z",
+    "days_to_next_receipt": 602
+  },
+  {
+    "sku": "RQ-0506-XS-BL",
+    "product_id": 741,
+    "warehouse_id": 2,
+    "movement_date": "2025-03-31T00:00:00.000Z",
+    "days_to_next_receipt": 600
+  },
+  {
+    "sku": "RQ-0505-M-OL",
+    "product_id": 731,
+    "warehouse_id": 2,
+    "movement_date": "2025-03-25T00:00:00.000Z",
+    "days_to_next_receipt": 598
+  },
+  {
+    "sku": "RQ-0702-XS-BL",
+    "product_id": 981,
+    "warehouse_id": 3,
+    "movement_date": "2025-02-25T00:00:00.000Z",
+    "days_to_next_receipt": 596
+  },
+  {
+    "sku": "RQ-0402-XL-IV",
+    "product_id": 520,
+    "warehouse_id": 2,
+    "movement_date": "2025-02-10T00:00:00.000Z",
+    "days_to_next_receipt": 595
+  },
+  {
+    "sku": "RQ-0208-XL-IV",
+    "product_id": 320,
+    "warehouse_id": 3,
+    "movement_date": "2025-04-07T00:00:00.000Z",
+    "days_to_next_receipt": 588
+  },
+  {
+    "sku": "RQ-0501-S-IV",
+    "product_id": 648,
+    "warehouse_id": 2,
+    "movement_date": "2025-03-19T00:00:00.000Z",
+    "days_to_next_receipt": 582
+  },
+  {
+    "sku": "RQ-0302-XS-BL",
+    "product_id": 341,
+    "warehouse_id": 3,
+    "movement_date": "2025-04-06T00:00:00.000Z",
+    "days_to_next_receipt": 578
+  },
+  {
+    "sku": "RQ-0603-XS-OL",
+    "product_id": 843,
+    "warehouse_id": 2,
+    "movement_date": "2025-03-23T00:00:00.000Z",
+    "days_to_next_receipt": 577
+  },
+  {
+    "sku": "RQ-0801-XL-NA",
+    "product_id": 1138,
+    "warehouse_id": 3,
+    "movement_date": "2025-02-23T00:00:00.000Z",
+    "days_to_next_receipt": 577
+  },
+  {
+    "sku": "RQ-0403-S-IV",
+    "product_id": 528,
+    "warehouse_id": 3,
+    "movement_date": "2025-04-01T00:00:00.000Z",
+    "days_to_next_receipt": 574
+  },
+  {
+    "sku": "RQ-0802-S-NA",
+    "product_id": 1146,
+    "warehouse_id": 3,
+    "movement_date": "2025-03-03T00:00:00.000Z",
+    "days_to_next_receipt": 568
+  },
+  {
+    "sku": "RQ-0304-L-OL",
+    "product_id": 395,
+    "warehouse_id": 2,
+    "movement_date": "2025-05-05T00:00:00.000Z",
+    "days_to_next_receipt": 568
+  },
+  {
+    "sku": "RQ-0502-L-IV",
+    "product_id": 676,
+    "warehouse_id": 3,
+    "movement_date": "2025-02-09T00:00:00.000Z",
+    "days_to_next_receipt": 560
+  },
+  {
+    "sku": "RQ-0103-XL-IV",
+    "product_id": 60,
+    "warehouse_id": 2,
+    "movement_date": "2025-04-20T00:00:00.000Z",
+    "days_to_next_receipt": 560
+  },
+  {
+    "sku": "RQ-0801-XL-OL",
+    "product_id": 1139,
+    "warehouse_id": 2,
+    "movement_date": "2025-04-10T00:00:00.000Z",
+    "days_to_next_receipt": 559
+  },
+  {
+    "sku": "RQ-0206-XL-OL",
+    "product_id": 279,
+    "warehouse_id": 2,
+    "movement_date": "2025-03-28T00:00:00.000Z",
+    "days_to_next_receipt": 558
+  },
+  {
+    "sku": "RQ-0404-XL-OL",
+    "product_id": 559,
+    "warehouse_id": 3,
+    "movement_date": "2025-05-05T00:00:00.000Z",
+    "days_to_next_receipt": 555
+  },
+  {
+    "sku": "RQ-0601-M-IV",
+    "product_id": 812,
+    "warehouse_id": 2,
+    "movement_date": "2025-02-15T00:00:00.000Z",
+    "days_to_next_receipt": 554
+  },
+  {
+    "sku": "RQ-0402-S-OL",
+    "product_id": 507,
+    "warehouse_id": 2,
+    "movement_date": "2025-03-02T00:00:00.000Z",
+    "days_to_next_receipt": 554
+  },
+  {
+    "sku": "RQ-0604-XS-NA",
+    "product_id": 862,
+    "warehouse_id": 2,
+    "movement_date": "2025-02-25T00:00:00.000Z",
+    "days_to_next_receipt": 554
+  },
+  {
+    "sku": "RQ-0605-S-OL",
+    "product_id": 887,
+    "warehouse_id": 2,
+    "movement_date": "2025-05-16T00:00:00.000Z",
+    "days_to_next_receipt": 553
+  },
+  {
+    "sku": "RQ-0108-XL-IV",
+    "product_id": 160,
+    "warehouse_id": 2,
+    "movement_date": "2025-04-04T00:00:00.000Z",
+    "days_to_next_receipt": 552
+  },
+  {
+    "sku": "RQ-0703-XS-NA",
+    "product_id": 1002,
+    "warehouse_id": 2,
+    "movement_date": "2025-05-06T00:00:00.000Z",
+    "days_to_next_receipt": 552
+  },
+  {
+    "sku": "RQ-0106-XL-OL",
+    "product_id": 119,
+    "warehouse_id": 2,
+    "movement_date": "2025-02-17T00:00:00.000Z",
+    "days_to_next_receipt": 550
+  },
+  {
+    "sku": "RQ-0604-S-OL",
+    "product_id": 867,
+    "warehouse_id": 3,
+    "movement_date": "2025-01-02T00:00:00.000Z",
+    "days_to_next_receipt": 549
+  },
+  {
+    "sku": "RQ-0207-XS-BL",
+    "product_id": 281,
+    "warehouse_id": 2,
+    "movement_date": "2025-05-02T00:00:00.000Z",
+    "days_to_next_receipt": 549
+  },
+  {
+    "sku": "RQ-0504-S-OL",
+    "product_id": 707,
+    "warehouse_id": 3,
+    "movement_date": "2025-03-10T00:00:00.000Z",
+    "days_to_next_receipt": 548
+  },
+  {
+    "sku": "RQ-0504-XS-IV",
+    "product_id": 704,
+    "warehouse_id": 1,
+    "movement_date": "2025-06-01T00:00:00.000Z",
+    "days_to_next_receipt": 547
+  }
+]

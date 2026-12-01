@@ -1,0 +1,26 @@
+[
+  {
+    "region": "North",
+    "revenue_paise": "5242190286",
+    "contribution_paise": "1555021680",
+    "orders": 25203
+  },
+  {
+    "region": "South",
+    "revenue_paise": "5199678100",
+    "contribution_paise": "1516396727",
+    "orders": 26285
+  },
+  {
+    "region": "West",
+    "revenue_paise": "4843369494",
+    "contribution_paise": "1406394802",
+    "orders": 24518
+  },
+  {
+    "region": "East",
+    "revenue_paise": "2837292134",
+    "contribution_paise": "822094940",
+    "orders": 14328
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "sku": "RQ-0101-L-OL",
+    "source_warehouse": 3,
+    "destination_warehouse": 2,
+    "source_stock": 13,
+    "destination_cover": "0.00000000000000000000",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0101-XL-BL",
+    "source_warehouse": 1,
+    "destination_warehouse": 2,
+    "source_stock": 14,
+    "destination_cover": "0.00000000000000000000",
+    "suggested_units": "2"
+  },
+  {
+    "sku": "RQ-0306-S-BL",
+    "source_warehouse": 2,
+    "destination_warehouse": 3,
+    "source_stock": 16,
+    "destination_cover": "0.00000000000000000000",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0406-S-IV",
+    "source_warehouse": 3,
+    "destination_warehouse": 1,
+    "source_stock": 13,
+    "destination_cover": "0.00000000000000000000",
+    "suggested_units": "2"
+  },
+  {
+    "sku": "RQ-0504-M-OL",
+    "source_warehouse": 2,
+    "destination_warehouse": 1,
+    "source_stock": 15,
+    "destination_cover": "0.00000000000000000000",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0602-L-BL",
+    "source_warehouse": 2,
+    "destination_warehouse": 1,
+    "source_stock": 14,
+    "destination_cover": "0.00000000000000000000",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0603-S-OL",
+    "source_warehouse": 2,
+    "destination_warehouse": 1,
+    "source_stock": 13,
+    "destination_cover": "0.00000000000000000000",
+    "suggested_units": "4"
+  },
+  {
+    "sku": "RQ-0604-L-OL",
+    "source_warehouse": 3,
+    "destination_warehouse": 1,
+    "source_stock": 15,
+    "destination_cover": "0.00000000000000000000",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0606-L-IV",
+    "source_warehouse": 2,
+    "destination_warehouse": 1,
+    "source_stock": 13,
+    "destination_cover": "0.00000000000000000000",
+    "suggested_units": "2"
+  },
+  {
+    "sku": "RQ-0803-S-BL",
+    "source_warehouse": 3,
+    "destination_warehouse": 2,
+    "source_stock": 13,
+    "destination_cover": "0.00000000000000000000",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0806-XS-BL",
+    "source_warehouse": 2,
+    "destination_warehouse": 1,
+    "source_stock": 13,
+    "destination_cover": "0.00000000000000000000",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0607-L-BL",
+    "source_warehouse": 3,
+    "destination_warehouse": 1,
+    "source_stock": 14,
+    "destination_cover": "3.10344827586206896554",
+    "suggested_units": "5"
+  },
+  {
+    "sku": "RQ-0705-M-IV",
+    "source_warehouse": 1,
+    "destination_warehouse": 2,
+    "source_stock": 13,
+    "destination_cover": "5.62499999999999999993",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0705-M-IV",
+    "source_warehouse": 3,
+    "destination_warehouse": 2,
+    "source_stock": 15,
+    "destination_cover": "5.62499999999999999993",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0102-L-NA",
+    "source_warehouse": 2,
+    "destination_warehouse": 1,
+    "source_stock": 14,
+    "destination_cover": "6.92307692307692307714",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0803-M-NA",
+    "source_warehouse": 3,
+    "destination_warehouse": 1,
+    "source_stock": 15,
+    "destination_cover": "7.19999999999999999994",
+    "suggested_units": "4"
+  },
+  {
+    "sku": "RQ-0701-L-OL",
+    "source_warehouse": 1,
+    "destination_warehouse": 3,
+    "source_stock": 14,
+    "destination_cover": "8.18181818181818181833",
+    "suggested_units": "2"
+  },
+  {
+    "sku": "RQ-0307-M-BL",
+    "source_warehouse": 2,
+    "destination_warehouse": 1,
+    "source_stock": 13,
+    "destination_cover": "9.00000000000000000009",
+    "suggested_units": "2"
+  },
+  {
+    "sku": "RQ-0705-S-BL",
+    "source_warehouse": 3,
+    "destination_warehouse": 1,
+    "source_stock": 16,
+    "destination_cover": "10.00000000000000000000",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0405-S-OL",
+    "source_warehouse": 2,
+    "destination_warehouse": 3,
+    "source_stock": 16,
+    "destination_cover": "11.24999999999999999986",
+    "suggested_units": "2"
+  },
+  {
+    "sku": "RQ-0203-L-NA",
+    "source_warehouse": 1,
+    "destination_warehouse": 3,
+    "source_stock": 14,
+    "destination_cover": "11.73913043478260869545",
+    "suggested_units": "4"
+  },
+  {
+    "sku": "RQ-0602-L-BL",
+    "source_warehouse": 2,
+    "destination_warehouse": 3,
+    "source_stock": 14,
+    "destination_cover": "11.99999999999999999976",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0807-L-NA",
+    "source_warehouse": 2,
+    "destination_warehouse": 1,
+    "source_stock": 14,
+    "destination_cover": "12.85714285714285714249",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0807-L-NA",
+    "source_warehouse": 3,
+    "destination_warehouse": 1,
+    "source_stock": 15,
+    "destination_cover": "12.85714285714285714249",
+    "suggested_units": "3"
+  },
+  {
+    "sku": "RQ-0203-S-NA",
+    "source_warehouse": 2,
+    "destination_warehouse": 1,
+    "source_stock": 14,
+    "destination_cover": "13.84615384615384615427",
+    "suggested_units": "3"
+  }
+]

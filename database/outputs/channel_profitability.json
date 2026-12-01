@@ -1,0 +1,30 @@
+[
+  {
+    "channel": "DTC Website",
+    "revenue_paise": "7145852578",
+    "contribution_paise": "3288780325",
+    "contribution_margin": "0.46023624040680566080",
+    "unit_return_rate": "0.09562708565072302558"
+  },
+  {
+    "channel": "Fashion Marketplace",
+    "revenue_paise": "5403292955",
+    "contribution_paise": "2500895",
+    "contribution_margin": "0.00046284645693433441",
+    "unit_return_rate": "0.21105809261512841863"
+  },
+  {
+    "channel": "Retail Stores",
+    "revenue_paise": "4250210652",
+    "contribution_paise": "2137966028",
+    "contribution_margin": "0.50302589755026570387",
+    "unit_return_rate": "0.06539382443483939177"
+  },
+  {
+    "channel": "Value Marketplace",
+    "revenue_paise": "1323173829",
+    "contribution_paise": "-129339099",
+    "contribution_margin": "-0.09774913633059772376",
+    "unit_return_rate": "0.17898284313725490196"
+  }
+]

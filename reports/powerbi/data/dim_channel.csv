@@ -1,0 +1,5 @@
+channel_id,channel,fee_rate,shipping_paise,base_return_rate
+1,DTC Website,0.025,5900,0.08
+2,Fashion Marketplace,0.24,7900,0.21
+3,Retail Stores,0.035,1200,0.045
+4,Value Marketplace,0.29,6500,0.17

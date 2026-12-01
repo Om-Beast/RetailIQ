@@ -1,0 +1,1376 @@
+[
+  {
+    "sku": "RQ-0608-S-BL",
+    "warehouse_id": 2,
+    "dead_units": "64",
+    "cost_exposed_paise": "9401600"
+  },
+  {
+    "sku": "RQ-0608-S-NA",
+    "warehouse_id": 3,
+    "dead_units": "63",
+    "cost_exposed_paise": "9135000"
+  },
+  {
+    "sku": "RQ-0608-XS-OL",
+    "warehouse_id": 2,
+    "dead_units": "62",
+    "cost_exposed_paise": "9014800"
+  },
+  {
+    "sku": "RQ-0608-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "61",
+    "cost_exposed_paise": "8869400"
+  },
+  {
+    "sku": "RQ-0608-XL-OL",
+    "warehouse_id": 3,
+    "dead_units": "63",
+    "cost_exposed_paise": "8851500"
+  },
+  {
+    "sku": "RQ-0608-XL-IV",
+    "warehouse_id": 1,
+    "dead_units": "59",
+    "cost_exposed_paise": "8767400"
+  },
+  {
+    "sku": "RQ-0608-XL-IV",
+    "warehouse_id": 3,
+    "dead_units": "57",
+    "cost_exposed_paise": "8470200"
+  },
+  {
+    "sku": "RQ-0608-XL-NA",
+    "warehouse_id": 2,
+    "dead_units": "57",
+    "cost_exposed_paise": "8361900"
+  },
+  {
+    "sku": "RQ-0608-L-NA",
+    "warehouse_id": 1,
+    "dead_units": "57",
+    "cost_exposed_paise": "8356200"
+  },
+  {
+    "sku": "RQ-0608-M-IV",
+    "warehouse_id": 3,
+    "dead_units": "58",
+    "cost_exposed_paise": "8178000"
+  },
+  {
+    "sku": "RQ-0608-XS-NA",
+    "warehouse_id": 3,
+    "dead_units": "64",
+    "cost_exposed_paise": "8051200"
+  },
+  {
+    "sku": "RQ-0608-XL-BL",
+    "warehouse_id": 3,
+    "dead_units": "55",
+    "cost_exposed_paise": "7782500"
+  },
+  {
+    "sku": "RQ-0608-L-OL",
+    "warehouse_id": 1,
+    "dead_units": "52",
+    "cost_exposed_paise": "7763600"
+  },
+  {
+    "sku": "RQ-0608-XL-OL",
+    "warehouse_id": 2,
+    "dead_units": "55",
+    "cost_exposed_paise": "7727500"
+  },
+  {
+    "sku": "RQ-0608-XS-BL",
+    "warehouse_id": 1,
+    "dead_units": "51",
+    "cost_exposed_paise": "7685700"
+  },
+  {
+    "sku": "RQ-0608-M-NA",
+    "warehouse_id": 3,
+    "dead_units": "63",
+    "cost_exposed_paise": "7616700"
+  },
+  {
+    "sku": "RQ-0608-M-OL",
+    "warehouse_id": 3,
+    "dead_units": "55",
+    "cost_exposed_paise": "7293000"
+  },
+  {
+    "sku": "RQ-0608-XS-IV",
+    "warehouse_id": 2,
+    "dead_units": "52",
+    "cost_exposed_paise": "7118800"
+  },
+  {
+    "sku": "RQ-0608-S-NA",
+    "warehouse_id": 1,
+    "dead_units": "48",
+    "cost_exposed_paise": "6960000"
+  },
+  {
+    "sku": "RQ-0608-XS-BL",
+    "warehouse_id": 3,
+    "dead_units": "45",
+    "cost_exposed_paise": "6781500"
+  },
+  {
+    "sku": "RQ-0608-S-BL",
+    "warehouse_id": 3,
+    "dead_units": "46",
+    "cost_exposed_paise": "6757400"
+  },
+  {
+    "sku": "RQ-0608-XL-NA",
+    "warehouse_id": 1,
+    "dead_units": "46",
+    "cost_exposed_paise": "6748200"
+  },
+  {
+    "sku": "RQ-0608-L-OL",
+    "warehouse_id": 2,
+    "dead_units": "45",
+    "cost_exposed_paise": "6718500"
+  },
+  {
+    "sku": "RQ-0608-XS-IV",
+    "warehouse_id": 3,
+    "dead_units": "49",
+    "cost_exposed_paise": "6708100"
+  },
+  {
+    "sku": "RQ-0608-XL-BL",
+    "warehouse_id": 1,
+    "dead_units": "47",
+    "cost_exposed_paise": "6650500"
+  },
+  {
+    "sku": "RQ-0608-XL-OL",
+    "warehouse_id": 1,
+    "dead_units": "47",
+    "cost_exposed_paise": "6603500"
+  },
+  {
+    "sku": "RQ-0608-XL-BL",
+    "warehouse_id": 2,
+    "dead_units": "46",
+    "cost_exposed_paise": "6509000"
+  },
+  {
+    "sku": "RQ-0608-S-OL",
+    "warehouse_id": 2,
+    "dead_units": "44",
+    "cost_exposed_paise": "6498800"
+  },
+  {
+    "sku": "RQ-0608-M-IV",
+    "warehouse_id": 2,
+    "dead_units": "46",
+    "cost_exposed_paise": "6486000"
+  },
+  {
+    "sku": "RQ-0508-XL-NA",
+    "warehouse_id": 2,
+    "dead_units": "59",
+    "cost_exposed_paise": "6318900"
+  },
+  {
+    "sku": "RQ-0508-XS-IV",
+    "warehouse_id": 1,
+    "dead_units": "63",
+    "cost_exposed_paise": "5909400"
+  },
+  {
+    "sku": "RQ-0508-M-IV",
+    "warehouse_id": 1,
+    "dead_units": "58",
+    "cost_exposed_paise": "5863800"
+  },
+  {
+    "sku": "RQ-0508-XS-NA",
+    "warehouse_id": 1,
+    "dead_units": "61",
+    "cost_exposed_paise": "5831600"
+  },
+  {
+    "sku": "RQ-0508-XS-NA",
+    "warehouse_id": 2,
+    "dead_units": "61",
+    "cost_exposed_paise": "5831600"
+  },
+  {
+    "sku": "RQ-0308-M-IV",
+    "warehouse_id": 3,
+    "dead_units": "59",
+    "cost_exposed_paise": "5811500"
+  },
+  {
+    "sku": "RQ-0608-XS-BL",
+    "warehouse_id": 2,
+    "dead_units": "38",
+    "cost_exposed_paise": "5726600"
+  },
+  {
+    "sku": "RQ-0608-XL-NA",
+    "warehouse_id": 3,
+    "dead_units": "39",
+    "cost_exposed_paise": "5721300"
+  },
+  {
+    "sku": "RQ-0508-S-BL",
+    "warehouse_id": 3,
+    "dead_units": "57",
+    "cost_exposed_paise": "5705700"
+  },
+  {
+    "sku": "RQ-0608-XS-NA",
+    "warehouse_id": 2,
+    "dead_units": "45",
+    "cost_exposed_paise": "5661000"
+  },
+  {
+    "sku": "RQ-0508-M-OL",
+    "warehouse_id": 1,
+    "dead_units": "57",
+    "cost_exposed_paise": "5660100"
+  },
+  {
+    "sku": "RQ-0508-XS-NA",
+    "warehouse_id": 3,
+    "dead_units": "59",
+    "cost_exposed_paise": "5640400"
+  },
+  {
+    "sku": "RQ-0508-XL-OL",
+    "warehouse_id": 1,
+    "dead_units": "56",
+    "cost_exposed_paise": "5549600"
+  },
+  {
+    "sku": "RQ-0308-XS-IV",
+    "warehouse_id": 2,
+    "dead_units": "64",
+    "cost_exposed_paise": "5548800"
+  },
+  {
+    "sku": "RQ-0608-S-IV",
+    "warehouse_id": 3,
+    "dead_units": "38",
+    "cost_exposed_paise": "5422600"
+  },
+  {
+    "sku": "RQ-0308-XS-OL",
+    "warehouse_id": 2,
+    "dead_units": "63",
+    "cost_exposed_paise": "5399100"
+  },
+  {
+    "sku": "RQ-0608-M-BL",
+    "warehouse_id": 1,
+    "dead_units": "45",
+    "cost_exposed_paise": "5355000"
+  },
+  {
+    "sku": "RQ-0308-XS-NA",
+    "warehouse_id": 2,
+    "dead_units": "59",
+    "cost_exposed_paise": "5351300"
+  },
+  {
+    "sku": "RQ-0308-XS-IV",
+    "warehouse_id": 1,
+    "dead_units": "61",
+    "cost_exposed_paise": "5288700"
+  },
+  {
+    "sku": "RQ-0608-M-OL",
+    "warehouse_id": 2,
+    "dead_units": "39",
+    "cost_exposed_paise": "5171400"
+  },
+  {
+    "sku": "RQ-0508-S-NA",
+    "warehouse_id": 2,
+    "dead_units": "56",
+    "cost_exposed_paise": "5163200"
+  },
+  {
+    "sku": "RQ-0508-M-IV",
+    "warehouse_id": 3,
+    "dead_units": "51",
+    "cost_exposed_paise": "5156100"
+  },
+  {
+    "sku": "RQ-0508-XL-IV",
+    "warehouse_id": 3,
+    "dead_units": "62",
+    "cost_exposed_paise": "5096400"
+  },
+  {
+    "sku": "RQ-0308-XS-NA",
+    "warehouse_id": 3,
+    "dead_units": "56",
+    "cost_exposed_paise": "5079200"
+  },
+  {
+    "sku": "RQ-0308-XL-BL",
+    "warehouse_id": 2,
+    "dead_units": "52",
+    "cost_exposed_paise": "5044000"
+  },
+  {
+    "sku": "RQ-0308-XL-IV",
+    "warehouse_id": 2,
+    "dead_units": "53",
+    "cost_exposed_paise": "5040300"
+  },
+  {
+    "sku": "RQ-0508-S-OL",
+    "warehouse_id": 1,
+    "dead_units": "51",
+    "cost_exposed_paise": "5028600"
+  },
+  {
+    "sku": "RQ-0308-M-OL",
+    "warehouse_id": 3,
+    "dead_units": "59",
+    "cost_exposed_paise": "4961900"
+  },
+  {
+    "sku": "RQ-0508-XL-IV",
+    "warehouse_id": 1,
+    "dead_units": "60",
+    "cost_exposed_paise": "4932000"
+  },
+  {
+    "sku": "RQ-0508-L-IV",
+    "warehouse_id": 2,
+    "dead_units": "50",
+    "cost_exposed_paise": "4905000"
+  },
+  {
+    "sku": "RQ-0308-L-OL",
+    "warehouse_id": 3,
+    "dead_units": "56",
+    "cost_exposed_paise": "4888800"
+  },
+  {
+    "sku": "RQ-0508-M-OL",
+    "warehouse_id": 3,
+    "dead_units": "49",
+    "cost_exposed_paise": "4865700"
+  },
+  {
+    "sku": "RQ-0308-M-BL",
+    "warehouse_id": 3,
+    "dead_units": "59",
+    "cost_exposed_paise": "4861600"
+  },
+  {
+    "sku": "RQ-0508-XS-OL",
+    "warehouse_id": 1,
+    "dead_units": "49",
+    "cost_exposed_paise": "4860800"
+  },
+  {
+    "sku": "RQ-0508-S-OL",
+    "warehouse_id": 3,
+    "dead_units": "49",
+    "cost_exposed_paise": "4831400"
+  },
+  {
+    "sku": "RQ-0508-S-NA",
+    "warehouse_id": 3,
+    "dead_units": "52",
+    "cost_exposed_paise": "4794400"
+  },
+  {
+    "sku": "RQ-0608-XS-IV",
+    "warehouse_id": 1,
+    "dead_units": "35",
+    "cost_exposed_paise": "4791500"
+  },
+  {
+    "sku": "RQ-0608-M-NA",
+    "warehouse_id": 1,
+    "dead_units": "39",
+    "cost_exposed_paise": "4715100"
+  },
+  {
+    "sku": "RQ-0508-S-IV",
+    "warehouse_id": 2,
+    "dead_units": "58",
+    "cost_exposed_paise": "4698000"
+  },
+  {
+    "sku": "RQ-0308-XL-OL",
+    "warehouse_id": 3,
+    "dead_units": "62",
+    "cost_exposed_paise": "4668600"
+  },
+  {
+    "sku": "RQ-0608-L-BL",
+    "warehouse_id": 1,
+    "dead_units": "38",
+    "cost_exposed_paise": "4639800"
+  },
+  {
+    "sku": "RQ-0508-M-NA",
+    "warehouse_id": 2,
+    "dead_units": "50",
+    "cost_exposed_paise": "4560000"
+  },
+  {
+    "sku": "RQ-0308-S-NA",
+    "warehouse_id": 3,
+    "dead_units": "57",
+    "cost_exposed_paise": "4537200"
+  },
+  {
+    "sku": "RQ-0508-XL-BL",
+    "warehouse_id": 3,
+    "dead_units": "45",
+    "cost_exposed_paise": "4491000"
+  },
+  {
+    "sku": "RQ-0508-M-BL",
+    "warehouse_id": 2,
+    "dead_units": "49",
+    "cost_exposed_paise": "4483500"
+  },
+  {
+    "sku": "RQ-0508-XS-OL",
+    "warehouse_id": 2,
+    "dead_units": "45",
+    "cost_exposed_paise": "4464000"
+  },
+  {
+    "sku": "RQ-0308-XS-IV",
+    "warehouse_id": 3,
+    "dead_units": "51",
+    "cost_exposed_paise": "4421700"
+  },
+  {
+    "sku": "RQ-0308-XL-OL",
+    "warehouse_id": 2,
+    "dead_units": "57",
+    "cost_exposed_paise": "4292100"
+  },
+  {
+    "sku": "RQ-0508-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "43",
+    "cost_exposed_paise": "4265600"
+  },
+  {
+    "sku": "RQ-0308-XL-NA",
+    "warehouse_id": 3,
+    "dead_units": "56",
+    "cost_exposed_paise": "4216800"
+  },
+  {
+    "sku": "RQ-0308-XL-IV",
+    "warehouse_id": 3,
+    "dead_units": "44",
+    "cost_exposed_paise": "4184400"
+  },
+  {
+    "sku": "RQ-0608-L-BL",
+    "warehouse_id": 3,
+    "dead_units": "34",
+    "cost_exposed_paise": "4151400"
+  },
+  {
+    "sku": "RQ-0508-XS-IV",
+    "warehouse_id": 3,
+    "dead_units": "44",
+    "cost_exposed_paise": "4127200"
+  },
+  {
+    "sku": "RQ-0508-L-IV",
+    "warehouse_id": 3,
+    "dead_units": "42",
+    "cost_exposed_paise": "4120200"
+  },
+  {
+    "sku": "RQ-0308-S-IV",
+    "warehouse_id": 3,
+    "dead_units": "52",
+    "cost_exposed_paise": "4030000"
+  },
+  {
+    "sku": "RQ-0508-M-NA",
+    "warehouse_id": 1,
+    "dead_units": "44",
+    "cost_exposed_paise": "4012800"
+  },
+  {
+    "sku": "RQ-0508-S-BL",
+    "warehouse_id": 2,
+    "dead_units": "40",
+    "cost_exposed_paise": "4004000"
+  },
+  {
+    "sku": "RQ-0308-M-OL",
+    "warehouse_id": 2,
+    "dead_units": "47",
+    "cost_exposed_paise": "3952700"
+  },
+  {
+    "sku": "RQ-0508-XL-IV",
+    "warehouse_id": 2,
+    "dead_units": "48",
+    "cost_exposed_paise": "3945600"
+  },
+  {
+    "sku": "RQ-0308-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "46",
+    "cost_exposed_paise": "3942200"
+  },
+  {
+    "sku": "RQ-0508-XS-BL",
+    "warehouse_id": 2,
+    "dead_units": "48",
+    "cost_exposed_paise": "3936000"
+  },
+  {
+    "sku": "RQ-0508-XS-BL",
+    "warehouse_id": 3,
+    "dead_units": "48",
+    "cost_exposed_paise": "3936000"
+  },
+  {
+    "sku": "RQ-0508-M-IV",
+    "warehouse_id": 2,
+    "dead_units": "38",
+    "cost_exposed_paise": "3841800"
+  },
+  {
+    "sku": "RQ-0308-L-IV",
+    "warehouse_id": 2,
+    "dead_units": "50",
+    "cost_exposed_paise": "3785000"
+  },
+  {
+    "sku": "RQ-0508-XS-BL",
+    "warehouse_id": 1,
+    "dead_units": "46",
+    "cost_exposed_paise": "3772000"
+  },
+  {
+    "sku": "RQ-0508-M-BL",
+    "warehouse_id": 3,
+    "dead_units": "41",
+    "cost_exposed_paise": "3751500"
+  },
+  {
+    "sku": "RQ-0508-L-OL",
+    "warehouse_id": 1,
+    "dead_units": "41",
+    "cost_exposed_paise": "3718700"
+  },
+  {
+    "sku": "RQ-0308-M-NA",
+    "warehouse_id": 3,
+    "dead_units": "42",
+    "cost_exposed_paise": "3712800"
+  },
+  {
+    "sku": "RQ-0508-XL-OL",
+    "warehouse_id": 2,
+    "dead_units": "37",
+    "cost_exposed_paise": "3666700"
+  },
+  {
+    "sku": "RQ-0508-S-IV",
+    "warehouse_id": 1,
+    "dead_units": "45",
+    "cost_exposed_paise": "3645000"
+  },
+  {
+    "sku": "RQ-0308-S-IV",
+    "warehouse_id": 2,
+    "dead_units": "46",
+    "cost_exposed_paise": "3565000"
+  },
+  {
+    "sku": "RQ-0508-M-NA",
+    "warehouse_id": 3,
+    "dead_units": "39",
+    "cost_exposed_paise": "3556800"
+  },
+  {
+    "sku": "RQ-0508-L-OL",
+    "warehouse_id": 2,
+    "dead_units": "39",
+    "cost_exposed_paise": "3537300"
+  },
+  {
+    "sku": "RQ-0308-XS-OL",
+    "warehouse_id": 1,
+    "dead_units": "41",
+    "cost_exposed_paise": "3513700"
+  },
+  {
+    "sku": "RQ-0308-M-IV",
+    "warehouse_id": 2,
+    "dead_units": "35",
+    "cost_exposed_paise": "3447500"
+  },
+  {
+    "sku": "RQ-0508-L-BL",
+    "warehouse_id": 1,
+    "dead_units": "34",
+    "cost_exposed_paise": "3386400"
+  },
+  {
+    "sku": "RQ-0308-L-IV",
+    "warehouse_id": 1,
+    "dead_units": "44",
+    "cost_exposed_paise": "3330800"
+  },
+  {
+    "sku": "RQ-0308-L-OL",
+    "warehouse_id": 1,
+    "dead_units": "38",
+    "cost_exposed_paise": "3317400"
+  },
+  {
+    "sku": "RQ-0308-XS-BL",
+    "warehouse_id": 3,
+    "dead_units": "39",
+    "cost_exposed_paise": "3283800"
+  },
+  {
+    "sku": "RQ-0508-L-NA",
+    "warehouse_id": 2,
+    "dead_units": "37",
+    "cost_exposed_paise": "3178300"
+  },
+  {
+    "sku": "RQ-0308-S-OL",
+    "warehouse_id": 1,
+    "dead_units": "34",
+    "cost_exposed_paise": "3117800"
+  },
+  {
+    "sku": "RQ-0308-M-OL",
+    "warehouse_id": 1,
+    "dead_units": "37",
+    "cost_exposed_paise": "3111700"
+  },
+  {
+    "sku": "RQ-0308-S-NA",
+    "warehouse_id": 2,
+    "dead_units": "39",
+    "cost_exposed_paise": "3104400"
+  },
+  {
+    "sku": "RQ-0808-XL-NA",
+    "warehouse_id": 3,
+    "dead_units": "62",
+    "cost_exposed_paise": "2126600"
+  },
+  {
+    "sku": "RQ-0808-XS-IV",
+    "warehouse_id": 3,
+    "dead_units": "60",
+    "cost_exposed_paise": "2094000"
+  },
+  {
+    "sku": "RQ-0808-M-OL",
+    "warehouse_id": 3,
+    "dead_units": "58",
+    "cost_exposed_paise": "2030000"
+  },
+  {
+    "sku": "RQ-0808-XL-BL",
+    "warehouse_id": 2,
+    "dead_units": "53",
+    "cost_exposed_paise": "2019300"
+  },
+  {
+    "sku": "RQ-0808-S-IV",
+    "warehouse_id": 2,
+    "dead_units": "61",
+    "cost_exposed_paise": "2006900"
+  },
+  {
+    "sku": "RQ-0808-XS-IV",
+    "warehouse_id": 2,
+    "dead_units": "57",
+    "cost_exposed_paise": "1989300"
+  },
+  {
+    "sku": "RQ-0808-XL-OL",
+    "warehouse_id": 3,
+    "dead_units": "60",
+    "cost_exposed_paise": "1968000"
+  },
+  {
+    "sku": "RQ-0808-L-IV",
+    "warehouse_id": 2,
+    "dead_units": "56",
+    "cost_exposed_paise": "1937600"
+  },
+  {
+    "sku": "RQ-0808-XL-OL",
+    "warehouse_id": 2,
+    "dead_units": "59",
+    "cost_exposed_paise": "1935200"
+  },
+  {
+    "sku": "RQ-0808-S-NA",
+    "warehouse_id": 1,
+    "dead_units": "50",
+    "cost_exposed_paise": "1920000"
+  },
+  {
+    "sku": "RQ-0808-S-NA",
+    "warehouse_id": 3,
+    "dead_units": "49",
+    "cost_exposed_paise": "1881600"
+  },
+  {
+    "sku": "RQ-0808-L-IV",
+    "warehouse_id": 3,
+    "dead_units": "53",
+    "cost_exposed_paise": "1833800"
+  },
+  {
+    "sku": "RQ-0808-XL-NA",
+    "warehouse_id": 2,
+    "dead_units": "53",
+    "cost_exposed_paise": "1817900"
+  },
+  {
+    "sku": "RQ-0808-XL-BL",
+    "warehouse_id": 1,
+    "dead_units": "47",
+    "cost_exposed_paise": "1790700"
+  },
+  {
+    "sku": "RQ-0808-S-IV",
+    "warehouse_id": 3,
+    "dead_units": "53",
+    "cost_exposed_paise": "1743700"
+  },
+  {
+    "sku": "RQ-0808-XL-IV",
+    "warehouse_id": 3,
+    "dead_units": "57",
+    "cost_exposed_paise": "1710000"
+  },
+  {
+    "sku": "RQ-0808-XS-NA",
+    "warehouse_id": 3,
+    "dead_units": "57",
+    "cost_exposed_paise": "1675800"
+  },
+  {
+    "sku": "RQ-0808-XL-IV",
+    "warehouse_id": 1,
+    "dead_units": "55",
+    "cost_exposed_paise": "1650000"
+  },
+  {
+    "sku": "RQ-0808-XS-BL",
+    "warehouse_id": 1,
+    "dead_units": "53",
+    "cost_exposed_paise": "1643000"
+  },
+  {
+    "sku": "RQ-0808-S-OL",
+    "warehouse_id": 3,
+    "dead_units": "55",
+    "cost_exposed_paise": "1633500"
+  },
+  {
+    "sku": "RQ-0808-S-IV",
+    "warehouse_id": 1,
+    "dead_units": "49",
+    "cost_exposed_paise": "1612100"
+  },
+  {
+    "sku": "RQ-0808-M-OL",
+    "warehouse_id": 1,
+    "dead_units": "46",
+    "cost_exposed_paise": "1610000"
+  },
+  {
+    "sku": "RQ-0808-L-NA",
+    "warehouse_id": 3,
+    "dead_units": "48",
+    "cost_exposed_paise": "1574400"
+  },
+  {
+    "sku": "RQ-0808-S-OL",
+    "warehouse_id": 1,
+    "dead_units": "51",
+    "cost_exposed_paise": "1514700"
+  },
+  {
+    "sku": "RQ-0605-XS-NA",
+    "warehouse_id": 2,
+    "dead_units": "11",
+    "cost_exposed_paise": "1489400"
+  },
+  {
+    "sku": "RQ-0808-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "49",
+    "cost_exposed_paise": "1465100"
+  },
+  {
+    "sku": "RQ-0808-S-OL",
+    "warehouse_id": 2,
+    "dead_units": "49",
+    "cost_exposed_paise": "1455300"
+  },
+  {
+    "sku": "RQ-0604-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "10",
+    "cost_exposed_paise": "1380000"
+  },
+  {
+    "sku": "RQ-0808-L-OL",
+    "warehouse_id": 3,
+    "dead_units": "39",
+    "cost_exposed_paise": "1349400"
+  },
+  {
+    "sku": "RQ-0808-XS-OL",
+    "warehouse_id": 2,
+    "dead_units": "45",
+    "cost_exposed_paise": "1345500"
+  },
+  {
+    "sku": "RQ-0808-XL-OL",
+    "warehouse_id": 1,
+    "dead_units": "41",
+    "cost_exposed_paise": "1344800"
+  },
+  {
+    "sku": "RQ-0605-XL-IV",
+    "warehouse_id": 3,
+    "dead_units": "11",
+    "cost_exposed_paise": "1337600"
+  },
+  {
+    "sku": "RQ-0808-XS-BL",
+    "warehouse_id": 2,
+    "dead_units": "43",
+    "cost_exposed_paise": "1333000"
+  },
+  {
+    "sku": "RQ-0808-M-NA",
+    "warehouse_id": 3,
+    "dead_units": "41",
+    "cost_exposed_paise": "1316100"
+  },
+  {
+    "sku": "RQ-0808-M-IV",
+    "warehouse_id": 3,
+    "dead_units": "44",
+    "cost_exposed_paise": "1311200"
+  },
+  {
+    "sku": "RQ-0808-XS-IV",
+    "warehouse_id": 1,
+    "dead_units": "37",
+    "cost_exposed_paise": "1291300"
+  },
+  {
+    "sku": "RQ-0603-XL-IV",
+    "warehouse_id": 3,
+    "dead_units": "10",
+    "cost_exposed_paise": "1291000"
+  },
+  {
+    "sku": "RQ-0606-XS-IV",
+    "warehouse_id": 2,
+    "dead_units": "10",
+    "cost_exposed_paise": "1234000"
+  },
+  {
+    "sku": "RQ-0808-M-OL",
+    "warehouse_id": 2,
+    "dead_units": "35",
+    "cost_exposed_paise": "1225000"
+  },
+  {
+    "sku": "RQ-0808-L-NA",
+    "warehouse_id": 2,
+    "dead_units": "37",
+    "cost_exposed_paise": "1213600"
+  },
+  {
+    "sku": "RQ-0808-XL-NA",
+    "warehouse_id": 1,
+    "dead_units": "35",
+    "cost_exposed_paise": "1200500"
+  },
+  {
+    "sku": "RQ-0305-XS-IV",
+    "warehouse_id": 3,
+    "dead_units": "13",
+    "cost_exposed_paise": "1185600"
+  },
+  {
+    "sku": "RQ-0808-XL-IV",
+    "warehouse_id": 2,
+    "dead_units": "39",
+    "cost_exposed_paise": "1170000"
+  },
+  {
+    "sku": "RQ-0808-S-BL",
+    "warehouse_id": 2,
+    "dead_units": "38",
+    "cost_exposed_paise": "1155200"
+  },
+  {
+    "sku": "RQ-0808-L-NA",
+    "warehouse_id": 1,
+    "dead_units": "35",
+    "cost_exposed_paise": "1148000"
+  },
+  {
+    "sku": "RQ-0502-XL-NA",
+    "warehouse_id": 2,
+    "dead_units": "12",
+    "cost_exposed_paise": "1117200"
+  },
+  {
+    "sku": "RQ-0306-XS-IV",
+    "warehouse_id": 2,
+    "dead_units": "13",
+    "cost_exposed_paise": "1055600"
+  },
+  {
+    "sku": "RQ-0303-XL-OL",
+    "warehouse_id": 3,
+    "dead_units": "14",
+    "cost_exposed_paise": "1050000"
+  },
+  {
+    "sku": "RQ-0808-XS-NA",
+    "warehouse_id": 2,
+    "dead_units": "35",
+    "cost_exposed_paise": "1029000"
+  },
+  {
+    "sku": "RQ-0601-XS-NA",
+    "warehouse_id": 3,
+    "dead_units": "9",
+    "cost_exposed_paise": "1017000"
+  },
+  {
+    "sku": "RQ-0301-XS-OL",
+    "warehouse_id": 2,
+    "dead_units": "14",
+    "cost_exposed_paise": "966000"
+  },
+  {
+    "sku": "RQ-0603-S-IV",
+    "warehouse_id": 2,
+    "dead_units": "7",
+    "cost_exposed_paise": "945700"
+  },
+  {
+    "sku": "RQ-0503-XL-OL",
+    "warehouse_id": 2,
+    "dead_units": "11",
+    "cost_exposed_paise": "925100"
+  },
+  {
+    "sku": "RQ-0505-XS-IV",
+    "warehouse_id": 2,
+    "dead_units": "12",
+    "cost_exposed_paise": "916800"
+  },
+  {
+    "sku": "RQ-0304-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "10",
+    "cost_exposed_paise": "881000"
+  },
+  {
+    "sku": "RQ-0303-XS-IV",
+    "warehouse_id": 3,
+    "dead_units": "12",
+    "cost_exposed_paise": "800400"
+  },
+  {
+    "sku": "RQ-0605-XL-IV",
+    "warehouse_id": 2,
+    "dead_units": "6",
+    "cost_exposed_paise": "729600"
+  },
+  {
+    "sku": "RQ-0205-XL-OL",
+    "warehouse_id": 2,
+    "dead_units": "12",
+    "cost_exposed_paise": "718800"
+  },
+  {
+    "sku": "RQ-0305-XS-OL",
+    "warehouse_id": 2,
+    "dead_units": "8",
+    "cost_exposed_paise": "700000"
+  },
+  {
+    "sku": "RQ-0607-XL-IV",
+    "warehouse_id": 2,
+    "dead_units": "6",
+    "cost_exposed_paise": "690600"
+  },
+  {
+    "sku": "RQ-0303-XL-IV",
+    "warehouse_id": 3,
+    "dead_units": "10",
+    "cost_exposed_paise": "687000"
+  },
+  {
+    "sku": "RQ-0503-XL-IV",
+    "warehouse_id": 2,
+    "dead_units": "7",
+    "cost_exposed_paise": "627900"
+  },
+  {
+    "sku": "RQ-0505-XS-NA",
+    "warehouse_id": 2,
+    "dead_units": "7",
+    "cost_exposed_paise": "599200"
+  },
+  {
+    "sku": "RQ-0606-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "4",
+    "cost_exposed_paise": "596800"
+  },
+  {
+    "sku": "RQ-0202-XL-IV",
+    "warehouse_id": 3,
+    "dead_units": "10",
+    "cost_exposed_paise": "532000"
+  },
+  {
+    "sku": "RQ-0205-XL-IV",
+    "warehouse_id": 3,
+    "dead_units": "10",
+    "cost_exposed_paise": "520000"
+  },
+  {
+    "sku": "RQ-0302-XS-OL",
+    "warehouse_id": 2,
+    "dead_units": "8",
+    "cost_exposed_paise": "511200"
+  },
+  {
+    "sku": "RQ-0405-XS-IV",
+    "warehouse_id": 1,
+    "dead_units": "8",
+    "cost_exposed_paise": "508000"
+  },
+  {
+    "sku": "RQ-0105-XS-OL",
+    "warehouse_id": 2,
+    "dead_units": "11",
+    "cost_exposed_paise": "499400"
+  },
+  {
+    "sku": "RQ-0707-XL-OL",
+    "warehouse_id": 2,
+    "dead_units": "9",
+    "cost_exposed_paise": "485100"
+  },
+  {
+    "sku": "RQ-0301-XL-NA",
+    "warehouse_id": 3,
+    "dead_units": "7",
+    "cost_exposed_paise": "483700"
+  },
+  {
+    "sku": "RQ-0407-XL-IV",
+    "warehouse_id": 3,
+    "dead_units": "7",
+    "cost_exposed_paise": "483000"
+  },
+  {
+    "sku": "RQ-0207-XS-IV",
+    "warehouse_id": 2,
+    "dead_units": "9",
+    "cost_exposed_paise": "473400"
+  },
+  {
+    "sku": "RQ-0203-XS-OL",
+    "warehouse_id": 1,
+    "dead_units": "9",
+    "cost_exposed_paise": "470700"
+  },
+  {
+    "sku": "RQ-0403-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "7",
+    "cost_exposed_paise": "439600"
+  },
+  {
+    "sku": "RQ-0403-XL-IV",
+    "warehouse_id": 2,
+    "dead_units": "7",
+    "cost_exposed_paise": "430500"
+  },
+  {
+    "sku": "RQ-0103-XL-OL",
+    "warehouse_id": 2,
+    "dead_units": "13",
+    "cost_exposed_paise": "430300"
+  },
+  {
+    "sku": "RQ-0203-XS-IV",
+    "warehouse_id": 2,
+    "dead_units": "7",
+    "cost_exposed_paise": "415100"
+  },
+  {
+    "sku": "RQ-0501-XL-NA",
+    "warehouse_id": 3,
+    "dead_units": "6",
+    "cost_exposed_paise": "409200"
+  },
+  {
+    "sku": "RQ-0602-L-OL",
+    "warehouse_id": 1,
+    "dead_units": "3",
+    "cost_exposed_paise": "405900"
+  },
+  {
+    "sku": "RQ-0402-XL-IV",
+    "warehouse_id": 3,
+    "dead_units": "6",
+    "cost_exposed_paise": "376800"
+  },
+  {
+    "sku": "RQ-0108-S-OL",
+    "warehouse_id": 2,
+    "dead_units": "9",
+    "cost_exposed_paise": "369900"
+  },
+  {
+    "sku": "RQ-0106-S-IV",
+    "warehouse_id": 3,
+    "dead_units": "9",
+    "cost_exposed_paise": "362700"
+  },
+  {
+    "sku": "RQ-0806-S-IV",
+    "warehouse_id": 3,
+    "dead_units": "12",
+    "cost_exposed_paise": "324000"
+  },
+  {
+    "sku": "RQ-0205-S-OL",
+    "warehouse_id": 2,
+    "dead_units": "6",
+    "cost_exposed_paise": "316200"
+  },
+  {
+    "sku": "RQ-0804-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "13",
+    "cost_exposed_paise": "301600"
+  },
+  {
+    "sku": "RQ-0504-XS-IV",
+    "warehouse_id": 2,
+    "dead_units": "3",
+    "cost_exposed_paise": "293100"
+  },
+  {
+    "sku": "RQ-0206-XS-NA",
+    "warehouse_id": 2,
+    "dead_units": "5",
+    "cost_exposed_paise": "293000"
+  },
+  {
+    "sku": "RQ-0307-XS-IV",
+    "warehouse_id": 3,
+    "dead_units": "3",
+    "cost_exposed_paise": "281700"
+  },
+  {
+    "sku": "RQ-0105-S-NA",
+    "warehouse_id": 3,
+    "dead_units": "7",
+    "cost_exposed_paise": "279300"
+  },
+  {
+    "sku": "RQ-0504-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "3",
+    "cost_exposed_paise": "267000"
+  },
+  {
+    "sku": "RQ-0507-XS-NA",
+    "warehouse_id": 2,
+    "dead_units": "3",
+    "cost_exposed_paise": "262800"
+  },
+  {
+    "sku": "RQ-0207-XL-OL",
+    "warehouse_id": 1,
+    "dead_units": "5",
+    "cost_exposed_paise": "261000"
+  },
+  {
+    "sku": "RQ-0402-XS-OL",
+    "warehouse_id": 1,
+    "dead_units": "4",
+    "cost_exposed_paise": "260400"
+  },
+  {
+    "sku": "RQ-0506-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "3",
+    "cost_exposed_paise": "253800"
+  },
+  {
+    "sku": "RQ-0105-XL-NA",
+    "warehouse_id": 3,
+    "dead_units": "6",
+    "cost_exposed_paise": "238200"
+  },
+  {
+    "sku": "RQ-0105-XL-OL",
+    "warehouse_id": 3,
+    "dead_units": "6",
+    "cost_exposed_paise": "231000"
+  },
+  {
+    "sku": "RQ-0505-XS-IV",
+    "warehouse_id": 3,
+    "dead_units": "3",
+    "cost_exposed_paise": "229200"
+  },
+  {
+    "sku": "RQ-0804-XL-OL",
+    "warehouse_id": 3,
+    "dead_units": "8",
+    "cost_exposed_paise": "224000"
+  },
+  {
+    "sku": "RQ-0201-XL-IV",
+    "warehouse_id": 1,
+    "dead_units": "4",
+    "cost_exposed_paise": "217200"
+  },
+  {
+    "sku": "RQ-0802-XS-BL",
+    "warehouse_id": 3,
+    "dead_units": "9",
+    "cost_exposed_paise": "216000"
+  },
+  {
+    "sku": "RQ-0805-XL-IV",
+    "warehouse_id": 3,
+    "dead_units": "8",
+    "cost_exposed_paise": "215200"
+  },
+  {
+    "sku": "RQ-0803-M-IV",
+    "warehouse_id": 3,
+    "dead_units": "10",
+    "cost_exposed_paise": "212000"
+  },
+  {
+    "sku": "RQ-0108-XS-IV",
+    "warehouse_id": 2,
+    "dead_units": "4",
+    "cost_exposed_paise": "200400"
+  },
+  {
+    "sku": "RQ-0807-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "5",
+    "cost_exposed_paise": "169500"
+  },
+  {
+    "sku": "RQ-0802-XL-IV",
+    "warehouse_id": 3,
+    "dead_units": "8",
+    "cost_exposed_paise": "168000"
+  },
+  {
+    "sku": "RQ-0702-XL-OL",
+    "warehouse_id": 2,
+    "dead_units": "4",
+    "cost_exposed_paise": "160000"
+  },
+  {
+    "sku": "RQ-0803-XS-IV",
+    "warehouse_id": 2,
+    "dead_units": "6",
+    "cost_exposed_paise": "148800"
+  },
+  {
+    "sku": "RQ-0404-XL-IV",
+    "warehouse_id": 1,
+    "dead_units": "2",
+    "cost_exposed_paise": "132000"
+  },
+  {
+    "sku": "RQ-0301-XS-IV",
+    "warehouse_id": 3,
+    "dead_units": "2",
+    "cost_exposed_paise": "122800"
+  },
+  {
+    "sku": "RQ-0805-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "4",
+    "cost_exposed_paise": "122400"
+  },
+  {
+    "sku": "RQ-0802-XS-OL",
+    "warehouse_id": 3,
+    "dead_units": "5",
+    "cost_exposed_paise": "117000"
+  },
+  {
+    "sku": "RQ-0204-XS-IV",
+    "warehouse_id": 3,
+    "dead_units": "2",
+    "cost_exposed_paise": "111400"
+  },
+  {
+    "sku": "RQ-0207-XS-IV",
+    "warehouse_id": 3,
+    "dead_units": "2",
+    "cost_exposed_paise": "105200"
+  },
+  {
+    "sku": "RQ-0803-XS-OL",
+    "warehouse_id": 2,
+    "dead_units": "4",
+    "cost_exposed_paise": "93600"
+  },
+  {
+    "sku": "RQ-0305-XL-OL",
+    "warehouse_id": 3,
+    "dead_units": "1",
+    "cost_exposed_paise": "81400"
+  },
+  {
+    "sku": "RQ-0208-XL-OL",
+    "warehouse_id": 3,
+    "dead_units": "1",
+    "cost_exposed_paise": "57400"
+  }
+]

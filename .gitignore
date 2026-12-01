@@ -1,0 +1,18 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.env
+data/retailiq.sqlite*
+data/.pglite/
+.pytest_cache/
+dist/
+.openai/local*
+tmp/
+
+# Reproducible working data; the compact demo and finished reports are committed.
+data/raw/
+data/processed/
+data/report_inputs.json
+.openai/
+RetailIQ_Source.zip

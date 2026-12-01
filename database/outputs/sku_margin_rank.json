@@ -1,0 +1,302 @@
+[
+  {
+    "sku": "RQ-0601-M-BL",
+    "category": "Jackets",
+    "profit_paise": "30109362",
+    "category_rank": 1
+  },
+  {
+    "sku": "RQ-0605-L-BL",
+    "category": "Jackets",
+    "profit_paise": "30000380",
+    "category_rank": 2
+  },
+  {
+    "sku": "RQ-0603-M-BL",
+    "category": "Jackets",
+    "profit_paise": "29841092",
+    "category_rank": 3
+  },
+  {
+    "sku": "RQ-0602-L-BL",
+    "category": "Jackets",
+    "profit_paise": "29507564",
+    "category_rank": 4
+  },
+  {
+    "sku": "RQ-0605-M-NA",
+    "category": "Jackets",
+    "profit_paise": "27136027",
+    "category_rank": 5
+  },
+  {
+    "sku": "RQ-0602-M-BL",
+    "category": "Jackets",
+    "profit_paise": "27131815",
+    "category_rank": 6
+  },
+  {
+    "sku": "RQ-0603-M-NA",
+    "category": "Jackets",
+    "profit_paise": "25849874",
+    "category_rank": 7
+  },
+  {
+    "sku": "RQ-0606-M-BL",
+    "category": "Jackets",
+    "profit_paise": "25274580",
+    "category_rank": 8
+  },
+  {
+    "sku": "RQ-0306-L-BL",
+    "category": "Jeans",
+    "profit_paise": "24818972",
+    "category_rank": 1
+  },
+  {
+    "sku": "RQ-0601-L-BL",
+    "category": "Jackets",
+    "profit_paise": "24180815",
+    "category_rank": 9
+  },
+  {
+    "sku": "RQ-0403-L-BL",
+    "category": "Cargo Pants",
+    "profit_paise": "24112110",
+    "category_rank": 1
+  },
+  {
+    "sku": "RQ-0207-M-BL",
+    "category": "Shirts",
+    "profit_paise": "24032193",
+    "category_rank": 1
+  },
+  {
+    "sku": "RQ-0604-L-NA",
+    "category": "Jackets",
+    "profit_paise": "23605859",
+    "category_rank": 10
+  },
+  {
+    "sku": "RQ-0604-M-BL",
+    "category": "Jackets",
+    "profit_paise": "23566134",
+    "category_rank": 11
+  },
+  {
+    "sku": "RQ-0601-S-BL",
+    "category": "Jackets",
+    "profit_paise": "23143957",
+    "category_rank": 12
+  },
+  {
+    "sku": "RQ-0505-M-BL",
+    "category": "Hoodies",
+    "profit_paise": "23020271",
+    "category_rank": 1
+  },
+  {
+    "sku": "RQ-0304-M-BL",
+    "category": "Jeans",
+    "profit_paise": "22739985",
+    "category_rank": 2
+  },
+  {
+    "sku": "RQ-0501-L-BL",
+    "category": "Hoodies",
+    "profit_paise": "22676643",
+    "category_rank": 2
+  },
+  {
+    "sku": "RQ-0707-M-BL",
+    "category": "Oversized Clothing",
+    "profit_paise": "22637773",
+    "category_rank": 1
+  },
+  {
+    "sku": "RQ-0601-M-NA",
+    "category": "Jackets",
+    "profit_paise": "22513348",
+    "category_rank": 13
+  },
+  {
+    "sku": "RQ-0601-L-OL",
+    "category": "Jackets",
+    "profit_paise": "22426964",
+    "category_rank": 14
+  },
+  {
+    "sku": "RQ-0305-M-NA",
+    "category": "Jeans",
+    "profit_paise": "22261971",
+    "category_rank": 3
+  },
+  {
+    "sku": "RQ-0605-S-BL",
+    "category": "Jackets",
+    "profit_paise": "22050440",
+    "category_rank": 15
+  },
+  {
+    "sku": "RQ-0603-S-BL",
+    "category": "Jackets",
+    "profit_paise": "21972784",
+    "category_rank": 16
+  },
+  {
+    "sku": "RQ-0603-L-BL",
+    "category": "Jackets",
+    "profit_paise": "21896052",
+    "category_rank": 17
+  },
+  {
+    "sku": "RQ-0207-L-BL",
+    "category": "Shirts",
+    "profit_paise": "21802258",
+    "category_rank": 2
+  },
+  {
+    "sku": "RQ-0303-M-BL",
+    "category": "Jeans",
+    "profit_paise": "21683793",
+    "category_rank": 4
+  },
+  {
+    "sku": "RQ-0602-S-BL",
+    "category": "Jackets",
+    "profit_paise": "21606997",
+    "category_rank": 18
+  },
+  {
+    "sku": "RQ-0607-M-BL",
+    "category": "Jackets",
+    "profit_paise": "21596431",
+    "category_rank": 19
+  },
+  {
+    "sku": "RQ-0406-M-BL",
+    "category": "Cargo Pants",
+    "profit_paise": "21590413",
+    "category_rank": 2
+  },
+  {
+    "sku": "RQ-0604-M-NA",
+    "category": "Jackets",
+    "profit_paise": "21548884",
+    "category_rank": 20
+  },
+  {
+    "sku": "RQ-0605-M-OL",
+    "category": "Jackets",
+    "profit_paise": "21539710",
+    "category_rank": 21
+  },
+  {
+    "sku": "RQ-0602-L-NA",
+    "category": "Jackets",
+    "profit_paise": "21438569",
+    "category_rank": 22
+  },
+  {
+    "sku": "RQ-0606-M-NA",
+    "category": "Jackets",
+    "profit_paise": "21429390",
+    "category_rank": 23
+  },
+  {
+    "sku": "RQ-0606-L-BL",
+    "category": "Jackets",
+    "profit_paise": "21383723",
+    "category_rank": 24
+  },
+  {
+    "sku": "RQ-0606-L-NA",
+    "category": "Jackets",
+    "profit_paise": "21277365",
+    "category_rank": 25
+  },
+  {
+    "sku": "RQ-0506-L-NA",
+    "category": "Hoodies",
+    "profit_paise": "21158228",
+    "category_rank": 3
+  },
+  {
+    "sku": "RQ-0406-L-BL",
+    "category": "Cargo Pants",
+    "profit_paise": "21050243",
+    "category_rank": 3
+  },
+  {
+    "sku": "RQ-0506-L-BL",
+    "category": "Hoodies",
+    "profit_paise": "20997727",
+    "category_rank": 4
+  },
+  {
+    "sku": "RQ-0606-S-BL",
+    "category": "Jackets",
+    "profit_paise": "20811423",
+    "category_rank": 26
+  },
+  {
+    "sku": "RQ-0708-S-BL",
+    "category": "Oversized Clothing",
+    "profit_paise": "20756812",
+    "category_rank": 2
+  },
+  {
+    "sku": "RQ-0405-M-BL",
+    "category": "Cargo Pants",
+    "profit_paise": "20514759",
+    "category_rank": 4
+  },
+  {
+    "sku": "RQ-0603-M-OL",
+    "category": "Jackets",
+    "profit_paise": "20394953",
+    "category_rank": 27
+  },
+  {
+    "sku": "RQ-0605-S-NA",
+    "category": "Jackets",
+    "profit_paise": "20274337",
+    "category_rank": 28
+  },
+  {
+    "sku": "RQ-0605-L-NA",
+    "category": "Jackets",
+    "profit_paise": "20092737",
+    "category_rank": 29
+  },
+  {
+    "sku": "RQ-0505-L-BL",
+    "category": "Hoodies",
+    "profit_paise": "20051556",
+    "category_rank": 5
+  },
+  {
+    "sku": "RQ-0607-M-NA",
+    "category": "Jackets",
+    "profit_paise": "19896756",
+    "category_rank": 30
+  },
+  {
+    "sku": "RQ-0302-M-NA",
+    "category": "Jeans",
+    "profit_paise": "19839149",
+    "category_rank": 5
+  },
+  {
+    "sku": "RQ-0505-M-NA",
+    "category": "Hoodies",
+    "profit_paise": "19804043",
+    "category_rank": 6
+  },
+  {
+    "sku": "RQ-0701-M-BL",
+    "category": "Oversized Clothing",
+    "profit_paise": "19768572",
+    "category_rank": 3
+  }
+]

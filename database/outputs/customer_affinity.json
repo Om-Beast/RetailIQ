@@ -1,0 +1,502 @@
+[
+  {
+    "customer_id": 11803,
+    "category": "Jackets",
+    "revenue_paise": "11526749"
+  },
+  {
+    "customer_id": 70,
+    "category": "Jackets",
+    "revenue_paise": "8940842"
+  },
+  {
+    "customer_id": 11569,
+    "category": "Jeans",
+    "revenue_paise": "8074574"
+  },
+  {
+    "customer_id": 400,
+    "category": "Cargo Pants",
+    "revenue_paise": "7547137"
+  },
+  {
+    "customer_id": 2023,
+    "category": "Jackets",
+    "revenue_paise": "7322962"
+  },
+  {
+    "customer_id": 2273,
+    "category": "Jackets",
+    "revenue_paise": "6011925"
+  },
+  {
+    "customer_id": 10475,
+    "category": "Jackets",
+    "revenue_paise": "5468456"
+  },
+  {
+    "customer_id": 11753,
+    "category": "Jackets",
+    "revenue_paise": "5136514"
+  },
+  {
+    "customer_id": 4332,
+    "category": "Jackets",
+    "revenue_paise": "5123072"
+  },
+  {
+    "customer_id": 6638,
+    "category": "Jackets",
+    "revenue_paise": "4738957"
+  },
+  {
+    "customer_id": 8624,
+    "category": "Jackets",
+    "revenue_paise": "4701504"
+  },
+  {
+    "customer_id": 10841,
+    "category": "Jackets",
+    "revenue_paise": "4668115"
+  },
+  {
+    "customer_id": 8005,
+    "category": "Jackets",
+    "revenue_paise": "4474968"
+  },
+  {
+    "customer_id": 1955,
+    "category": "Jackets",
+    "revenue_paise": "4463623"
+  },
+  {
+    "customer_id": 5741,
+    "category": "Jeans",
+    "revenue_paise": "4190431"
+  },
+  {
+    "customer_id": 11564,
+    "category": "Jackets",
+    "revenue_paise": "4141766"
+  },
+  {
+    "customer_id": 11619,
+    "category": "Jackets",
+    "revenue_paise": "4064721"
+  },
+  {
+    "customer_id": 4294,
+    "category": "Jackets",
+    "revenue_paise": "3854136"
+  },
+  {
+    "customer_id": 1391,
+    "category": "Cargo Pants",
+    "revenue_paise": "3817396"
+  },
+  {
+    "customer_id": 505,
+    "category": "Jackets",
+    "revenue_paise": "3805933"
+  },
+  {
+    "customer_id": 9131,
+    "category": "Jeans",
+    "revenue_paise": "3735588"
+  },
+  {
+    "customer_id": 7796,
+    "category": "Jackets",
+    "revenue_paise": "3693089"
+  },
+  {
+    "customer_id": 3367,
+    "category": "Hoodies",
+    "revenue_paise": "3658018"
+  },
+  {
+    "customer_id": 3657,
+    "category": "Jackets",
+    "revenue_paise": "3634919"
+  },
+  {
+    "customer_id": 2757,
+    "category": "Jackets",
+    "revenue_paise": "3484385"
+  },
+  {
+    "customer_id": 2367,
+    "category": "Jeans",
+    "revenue_paise": "3448413"
+  },
+  {
+    "customer_id": 2228,
+    "category": "Jackets",
+    "revenue_paise": "3416310"
+  },
+  {
+    "customer_id": 3801,
+    "category": "Jackets",
+    "revenue_paise": "3394866"
+  },
+  {
+    "customer_id": 6509,
+    "category": "Jackets",
+    "revenue_paise": "3393506"
+  },
+  {
+    "customer_id": 163,
+    "category": "Jackets",
+    "revenue_paise": "3360881"
+  },
+  {
+    "customer_id": 5858,
+    "category": "Jackets",
+    "revenue_paise": "3358324"
+  },
+  {
+    "customer_id": 8744,
+    "category": "Jackets",
+    "revenue_paise": "3345429"
+  },
+  {
+    "customer_id": 4617,
+    "category": "Cargo Pants",
+    "revenue_paise": "3331420"
+  },
+  {
+    "customer_id": 10040,
+    "category": "Cargo Pants",
+    "revenue_paise": "3323056"
+  },
+  {
+    "customer_id": 7198,
+    "category": "Jackets",
+    "revenue_paise": "3311088"
+  },
+  {
+    "customer_id": 2692,
+    "category": "Jackets",
+    "revenue_paise": "3198385"
+  },
+  {
+    "customer_id": 11848,
+    "category": "Shirts",
+    "revenue_paise": "3192570"
+  },
+  {
+    "customer_id": 10184,
+    "category": "Hoodies",
+    "revenue_paise": "3170307"
+  },
+  {
+    "customer_id": 2220,
+    "category": "Cargo Pants",
+    "revenue_paise": "3160982"
+  },
+  {
+    "customer_id": 11461,
+    "category": "Jackets",
+    "revenue_paise": "3105114"
+  },
+  {
+    "customer_id": 6844,
+    "category": "Jackets",
+    "revenue_paise": "3103708"
+  },
+  {
+    "customer_id": 8135,
+    "category": "Jackets",
+    "revenue_paise": "3103511"
+  },
+  {
+    "customer_id": 1545,
+    "category": "Jeans",
+    "revenue_paise": "3099489"
+  },
+  {
+    "customer_id": 1712,
+    "category": "Cargo Pants",
+    "revenue_paise": "3036915"
+  },
+  {
+    "customer_id": 1343,
+    "category": "Jackets",
+    "revenue_paise": "3027778"
+  },
+  {
+    "customer_id": 539,
+    "category": "Jackets",
+    "revenue_paise": "3018433"
+  },
+  {
+    "customer_id": 1840,
+    "category": "Jackets",
+    "revenue_paise": "2984244"
+  },
+  {
+    "customer_id": 9859,
+    "category": "Jackets",
+    "revenue_paise": "2944274"
+  },
+  {
+    "customer_id": 124,
+    "category": "Jackets",
+    "revenue_paise": "2937576"
+  },
+  {
+    "customer_id": 10468,
+    "category": "Cargo Pants",
+    "revenue_paise": "2931246"
+  },
+  {
+    "customer_id": 11036,
+    "category": "Jackets",
+    "revenue_paise": "2864586"
+  },
+  {
+    "customer_id": 6728,
+    "category": "Jackets",
+    "revenue_paise": "2820206"
+  },
+  {
+    "customer_id": 1505,
+    "category": "Jeans",
+    "revenue_paise": "2806711"
+  },
+  {
+    "customer_id": 8094,
+    "category": "Cargo Pants",
+    "revenue_paise": "2804771"
+  },
+  {
+    "customer_id": 2401,
+    "category": "Jackets",
+    "revenue_paise": "2799018"
+  },
+  {
+    "customer_id": 6469,
+    "category": "Jackets",
+    "revenue_paise": "2796998"
+  },
+  {
+    "customer_id": 10245,
+    "category": "Jackets",
+    "revenue_paise": "2794060"
+  },
+  {
+    "customer_id": 11202,
+    "category": "Jackets",
+    "revenue_paise": "2787118"
+  },
+  {
+    "customer_id": 8134,
+    "category": "Jackets",
+    "revenue_paise": "2777521"
+  },
+  {
+    "customer_id": 8,
+    "category": "Oversized Clothing",
+    "revenue_paise": "2767562"
+  },
+  {
+    "customer_id": 11468,
+    "category": "Jackets",
+    "revenue_paise": "2766727"
+  },
+  {
+    "customer_id": 2143,
+    "category": "Jackets",
+    "revenue_paise": "2758178"
+  },
+  {
+    "customer_id": 2096,
+    "category": "Jackets",
+    "revenue_paise": "2755574"
+  },
+  {
+    "customer_id": 793,
+    "category": "Jackets",
+    "revenue_paise": "2745581"
+  },
+  {
+    "customer_id": 7077,
+    "category": "Jackets",
+    "revenue_paise": "2739620"
+  },
+  {
+    "customer_id": 7979,
+    "category": "Hoodies",
+    "revenue_paise": "2730186"
+  },
+  {
+    "customer_id": 1976,
+    "category": "Jackets",
+    "revenue_paise": "2710684"
+  },
+  {
+    "customer_id": 3232,
+    "category": "Jackets",
+    "revenue_paise": "2706786"
+  },
+  {
+    "customer_id": 4323,
+    "category": "Jackets",
+    "revenue_paise": "2701747"
+  },
+  {
+    "customer_id": 3285,
+    "category": "Jeans",
+    "revenue_paise": "2685070"
+  },
+  {
+    "customer_id": 5407,
+    "category": "Oversized Clothing",
+    "revenue_paise": "2683280"
+  },
+  {
+    "customer_id": 5544,
+    "category": "Jackets",
+    "revenue_paise": "2671491"
+  },
+  {
+    "customer_id": 7965,
+    "category": "Cargo Pants",
+    "revenue_paise": "2648661"
+  },
+  {
+    "customer_id": 10358,
+    "category": "Jackets",
+    "revenue_paise": "2643056"
+  },
+  {
+    "customer_id": 10058,
+    "category": "Jackets",
+    "revenue_paise": "2635016"
+  },
+  {
+    "customer_id": 9262,
+    "category": "Jackets",
+    "revenue_paise": "2631713"
+  },
+  {
+    "customer_id": 2400,
+    "category": "Jackets",
+    "revenue_paise": "2599081"
+  },
+  {
+    "customer_id": 2731,
+    "category": "Cargo Pants",
+    "revenue_paise": "2593859"
+  },
+  {
+    "customer_id": 10336,
+    "category": "Oversized Clothing",
+    "revenue_paise": "2575304"
+  },
+  {
+    "customer_id": 8978,
+    "category": "Cargo Pants",
+    "revenue_paise": "2567342"
+  },
+  {
+    "customer_id": 7536,
+    "category": "Jackets",
+    "revenue_paise": "2550239"
+  },
+  {
+    "customer_id": 8348,
+    "category": "Jackets",
+    "revenue_paise": "2543869"
+  },
+  {
+    "customer_id": 10490,
+    "category": "Cargo Pants",
+    "revenue_paise": "2539942"
+  },
+  {
+    "customer_id": 10088,
+    "category": "Jackets",
+    "revenue_paise": "2531155"
+  },
+  {
+    "customer_id": 4614,
+    "category": "Jackets",
+    "revenue_paise": "2497067"
+  },
+  {
+    "customer_id": 1884,
+    "category": "Shirts",
+    "revenue_paise": "2480245"
+  },
+  {
+    "customer_id": 6959,
+    "category": "Jackets",
+    "revenue_paise": "2477867"
+  },
+  {
+    "customer_id": 7903,
+    "category": "Shirts",
+    "revenue_paise": "2458397"
+  },
+  {
+    "customer_id": 6485,
+    "category": "Jackets",
+    "revenue_paise": "2451076"
+  },
+  {
+    "customer_id": 9172,
+    "category": "Jeans",
+    "revenue_paise": "2441408"
+  },
+  {
+    "customer_id": 4190,
+    "category": "Hoodies",
+    "revenue_paise": "2402380"
+  },
+  {
+    "customer_id": 9143,
+    "category": "Jeans",
+    "revenue_paise": "2397418"
+  },
+  {
+    "customer_id": 514,
+    "category": "Jackets",
+    "revenue_paise": "2390052"
+  },
+  {
+    "customer_id": 1379,
+    "category": "Jackets",
+    "revenue_paise": "2361197"
+  },
+  {
+    "customer_id": 2133,
+    "category": "Jackets",
+    "revenue_paise": "2359100"
+  },
+  {
+    "customer_id": 7709,
+    "category": "Jackets",
+    "revenue_paise": "2353547"
+  },
+  {
+    "customer_id": 411,
+    "category": "Jackets",
+    "revenue_paise": "2352538"
+  },
+  {
+    "customer_id": 4155,
+    "category": "Jackets",
+    "revenue_paise": "2350456"
+  },
+  {
+    "customer_id": 4870,
+    "category": "Jackets",
+    "revenue_paise": "2347657"
+  },
+  {
+    "customer_id": 5885,
+    "category": "Hoodies",
+    "revenue_paise": "2342867"
+  }
+]

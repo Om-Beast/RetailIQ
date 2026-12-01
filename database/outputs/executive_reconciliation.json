@@ -1,0 +1,12 @@
+[
+  {
+    "gross_paise": "26281208300",
+    "discount_paise": "5349311963",
+    "refunds_paise": "2809366323",
+    "revenue_paise": "18122530014",
+    "cogs_paise": "9368279300",
+    "gross_profit_paise": "8754250714",
+    "contribution_paise": "5299908149",
+    "orders": 90334
+  }
+]

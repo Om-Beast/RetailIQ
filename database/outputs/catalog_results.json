@@ -1,0 +1,1324 @@
+[
+  {
+    "number": 1,
+    "slug": "executive_reconciliation",
+    "file": "01_executive_reconciliation.sql",
+    "question": "How much gross sales becomes contribution?",
+    "interpretation": "Read the bridge in paise. Orders are distinct fulfilled orders; an attempted order is not revenue.",
+    "action": "Review the largest cost deductions before expanding discounts.",
+    "row_count": 1,
+    "elapsed_ms": 224,
+    "sample": [
+      {
+        "gross_paise": "26281208300",
+        "discount_paise": "5349311963",
+        "refunds_paise": "2809366323",
+        "revenue_paise": "18122530014",
+        "cogs_paise": "9368279300",
+        "gross_profit_paise": "8754250714",
+        "contribution_paise": "5299908149",
+        "orders": 90334
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "slug": "monthly_mom",
+    "file": "02_monthly_mom.sql",
+    "question": "Which months grew or declined?",
+    "interpretation": "The first month has no previous observation. Growth is a ratio of aggregate currency amounts.",
+    "action": "Investigate channel mix and promotion intensity in declining months.",
+    "row_count": 24,
+    "elapsed_ms": 149,
+    "sample": [
+      {
+        "month": "2024-12-01T00:00:00.000Z",
+        "revenue_paise": "695659642",
+        "previous_paise": null,
+        "mom": null
+      },
+      {
+        "month": "2025-01-01T00:00:00.000Z",
+        "revenue_paise": "685829986",
+        "previous_paise": "695659642",
+        "mom": "-0.01412997880937873927"
+      },
+      {
+        "month": "2025-02-01T00:00:00.000Z",
+        "revenue_paise": "634226647",
+        "previous_paise": "685829986",
+        "mom": "-0.07524217379436658227"
+      },
+      {
+        "month": "2025-03-01T00:00:00.000Z",
+        "revenue_paise": "560878106",
+        "previous_paise": "634226647",
+        "mom": "-0.11565036150239206206"
+      },
+      {
+        "month": "2025-04-01T00:00:00.000Z",
+        "revenue_paise": "544892497",
+        "previous_paise": "560878106",
+        "mom": "-0.02850103940409469290"
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "slug": "monthly_yoy",
+    "file": "03_monthly_yoy.sql",
+    "question": "How does monthly revenue compare with the same month last year?",
+    "interpretation": "The simulation includes every month. The first 12 observations have no prior-year baseline.",
+    "action": "Use annual seasonality before attributing a change to a campaign.",
+    "row_count": 24,
+    "elapsed_ms": 142,
+    "sample": [
+      {
+        "month": "2024-12-01T00:00:00.000Z",
+        "revenue_paise": "695659642",
+        "yoy": null
+      },
+      {
+        "month": "2025-01-01T00:00:00.000Z",
+        "revenue_paise": "685829986",
+        "yoy": null
+      },
+      {
+        "month": "2025-02-01T00:00:00.000Z",
+        "revenue_paise": "634226647",
+        "yoy": null
+      },
+      {
+        "month": "2025-03-01T00:00:00.000Z",
+        "revenue_paise": "560878106",
+        "yoy": null
+      },
+      {
+        "month": "2025-04-01T00:00:00.000Z",
+        "revenue_paise": "544892497",
+        "yoy": null
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "slug": "channel_profitability",
+    "file": "04_channel_profitability.sql",
+    "question": "Does the highest-revenue channel also have the highest margin?",
+    "interpretation": "Contribution includes fees, shipping and return processing. Fixed overhead is excluded.",
+    "action": "Use contribution and service quality when allocating incremental channel spend.",
+    "row_count": 4,
+    "elapsed_ms": 165,
+    "sample": [
+      {
+        "channel": "DTC Website",
+        "revenue_paise": "7145852578",
+        "contribution_paise": "3288780325",
+        "contribution_margin": "0.46023624040680566080",
+        "unit_return_rate": "0.09562708565072302558"
+      },
+      {
+        "channel": "Fashion Marketplace",
+        "revenue_paise": "5403292955",
+        "contribution_paise": "2500895",
+        "contribution_margin": "0.00046284645693433441",
+        "unit_return_rate": "0.21105809261512841863"
+      },
+      {
+        "channel": "Retail Stores",
+        "revenue_paise": "4250210652",
+        "contribution_paise": "2137966028",
+        "contribution_margin": "0.50302589755026570387",
+        "unit_return_rate": "0.06539382443483939177"
+      },
+      {
+        "channel": "Value Marketplace",
+        "revenue_paise": "1323173829",
+        "contribution_paise": "-129339099",
+        "contribution_margin": "-0.09774913633059772376",
+        "unit_return_rate": "0.17898284313725490196"
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "slug": "category_ranking",
+    "file": "05_category_ranking.sql",
+    "question": "Which categories contribute the most revenue?",
+    "interpretation": "Ranking is based on the same returned-order revenue definition used in the dashboard.",
+    "action": "Prioritise commercially significant categories for range reviews.",
+    "row_count": 8,
+    "elapsed_ms": 175,
+    "sample": [
+      {
+        "category": "Jackets",
+        "revenue_paise": "3657530299",
+        "profit_paise": "1773146899",
+        "revenue_rank": 1
+      },
+      {
+        "category": "Cargo Pants",
+        "revenue_paise": "2532844249",
+        "profit_paise": "1218547849",
+        "revenue_rank": 2
+      },
+      {
+        "category": "Hoodies",
+        "revenue_paise": "2460977737",
+        "profit_paise": "1193101937",
+        "revenue_rank": 3
+      },
+      {
+        "category": "Jeans",
+        "revenue_paise": "2374175043",
+        "profit_paise": "1117591643",
+        "revenue_rank": 4
+      },
+      {
+        "category": "Oversized Clothing",
+        "revenue_paise": "2305975615",
+        "profit_paise": "1126376815",
+        "revenue_rank": 5
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "slug": "sku_margin_rank",
+    "file": "06_sku_margin_rank.sql",
+    "question": "Which SKUs produce the highest gross profit?",
+    "interpretation": "Dense rank preserves ties within each category. These are SKU, not style, results.",
+    "action": "Check availability on the strongest profit-generating sizes and colours.",
+    "row_count": 50,
+    "elapsed_ms": 190,
+    "sample": [
+      {
+        "sku": "RQ-0601-M-BL",
+        "category": "Jackets",
+        "profit_paise": "30109362",
+        "category_rank": 1
+      },
+      {
+        "sku": "RQ-0605-L-BL",
+        "category": "Jackets",
+        "profit_paise": "30000380",
+        "category_rank": 2
+      },
+      {
+        "sku": "RQ-0603-M-BL",
+        "category": "Jackets",
+        "profit_paise": "29841092",
+        "category_rank": 3
+      },
+      {
+        "sku": "RQ-0602-L-BL",
+        "category": "Jackets",
+        "profit_paise": "29507564",
+        "category_rank": 4
+      },
+      {
+        "sku": "RQ-0605-M-NA",
+        "category": "Jackets",
+        "profit_paise": "27136027",
+        "category_rank": 5
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "slug": "abc_pareto",
+    "file": "07_abc_pareto.sql",
+    "question": "Which SKUs account for the first 80% of revenue?",
+    "interpretation": "The SKU crossing a threshold stays in the preceding class. Ties use product ID for deterministic results.",
+    "action": "Protect availability of A items while reviewing the economics of C inventory.",
+    "row_count": 1277,
+    "elapsed_ms": 135,
+    "sample": [
+      {
+        "sku": "RQ-0601-M-BL",
+        "product_id": 809,
+        "revenue_paise": "70590462",
+        "share_before": "0.0000000000000000000000000000",
+        "abc": "A"
+      },
+      {
+        "sku": "RQ-0605-L-BL",
+        "product_id": 893,
+        "revenue_paise": "70441980",
+        "share_before": "0.00389517699490454821",
+        "abc": "A"
+      },
+      {
+        "sku": "RQ-0602-M-BL",
+        "product_id": 829,
+        "revenue_paise": "61086715",
+        "share_before": "0.00778216076293154153",
+        "abc": "A"
+      },
+      {
+        "sku": "RQ-0606-M-BL",
+        "product_id": 909,
+        "revenue_paise": "58546980",
+        "share_before": "0.01115292163091241108",
+        "abc": "A"
+      },
+      {
+        "sku": "RQ-0603-M-BL",
+        "product_id": 849,
+        "revenue_paise": "57356292",
+        "share_before": "0.01438354009062920236",
+        "abc": "A"
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "slug": "customer_rfm",
+    "file": "08_customer_rfm.sql",
+    "question": "Which customers have the strongest recent purchase history?",
+    "interpretation": "SQL NTILE uses customer-ID tie breaks; Python uses average-rank quintiles. Exact tied scores can differ, and neither score is predictive CLV.",
+    "action": "Use segment-specific retention messages, not indiscriminate discounts.",
+    "row_count": 11845,
+    "elapsed_ms": 389,
+    "sample": [
+      {
+        "customer_id": 11803,
+        "recency_days": 0,
+        "frequency": 241,
+        "monetary_paise": "51223155",
+        "r_score": 5,
+        "f_score": 5,
+        "m_score": 5
+      },
+      {
+        "customer_id": 400,
+        "recency_days": 1,
+        "frequency": 258,
+        "monetary_paise": "50693331",
+        "r_score": 5,
+        "f_score": 5,
+        "m_score": 5
+      },
+      {
+        "customer_id": 11569,
+        "recency_days": 0,
+        "frequency": 211,
+        "monetary_paise": "40793062",
+        "r_score": 5,
+        "f_score": 5,
+        "m_score": 5
+      },
+      {
+        "customer_id": 70,
+        "recency_days": 0,
+        "frequency": 180,
+        "monetary_paise": "38836987",
+        "r_score": 5,
+        "f_score": 5,
+        "m_score": 5
+      },
+      {
+        "customer_id": 11753,
+        "recency_days": 3,
+        "frequency": 132,
+        "monetary_paise": "28787512",
+        "r_score": 5,
+        "f_score": 5,
+        "m_score": 5
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "slug": "repeat_purchase",
+    "file": "09_repeat_purchase.sql",
+    "question": "What share of purchasing customers bought more than once?",
+    "interpretation": "A multi-line order is counted once. The denominator contains actual buyers.",
+    "action": "Track the second-purchase experience for new customers.",
+    "row_count": 1,
+    "elapsed_ms": 149,
+    "sample": [
+      {
+        "customers": 11845,
+        "repeat_customers": 11260,
+        "repeat_rate": "0.95061207260447446180"
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "slug": "cohort_retention",
+    "file": "10_cohort_retention.sql",
+    "question": "Do acquired customer cohorts continue purchasing?",
+    "interpretation": "Only observed periods appear. Future months are unavailable, not zero retention.",
+    "action": "Compare cohorts at equal maturity before judging retention.",
+    "row_count": 300,
+    "elapsed_ms": 371,
+    "sample": [
+      {
+        "cohort": "2024-12-01T00:00:00.000Z",
+        "month": "2024-12-01T00:00:00.000Z",
+        "cohort_size": 2273,
+        "active_customers": 2273,
+        "retention": "1.00000000000000000000"
+      },
+      {
+        "cohort": "2024-12-01T00:00:00.000Z",
+        "month": "2025-01-01T00:00:00.000Z",
+        "cohort_size": 2273,
+        "active_customers": 649,
+        "retention": "0.28552573691157061153"
+      },
+      {
+        "cohort": "2024-12-01T00:00:00.000Z",
+        "month": "2025-02-01T00:00:00.000Z",
+        "cohort_size": 2273,
+        "active_customers": 605,
+        "retention": "0.26616805983282006159"
+      },
+      {
+        "cohort": "2024-12-01T00:00:00.000Z",
+        "month": "2025-03-01T00:00:00.000Z",
+        "cohort_size": 2273,
+        "active_customers": 652,
+        "retention": "0.28684557853057633084"
+      },
+      {
+        "cohort": "2024-12-01T00:00:00.000Z",
+        "month": "2025-04-01T00:00:00.000Z",
+        "cohort_size": 2273,
+        "active_customers": 611,
+        "retention": "0.26880774307083150022"
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "slug": "latest_inventory",
+    "file": "11_latest_inventory.sql",
+    "question": "Where is the current inventory capital held?",
+    "interpretation": "Inventory is a point-in-time balance. Never sum month-end balances into a stock quantity.",
+    "action": "Review capital allocation between warehouses before placing new orders.",
+    "row_count": 3,
+    "elapsed_ms": 5,
+    "sample": [
+      {
+        "warehouse": "Mumbai FC",
+        "units": "13843",
+        "value_paise": "977551300"
+      },
+      {
+        "warehouse": "Bengaluru FC",
+        "units": "13631",
+        "value_paise": "968481600"
+      },
+      {
+        "warehouse": "Delhi FC",
+        "units": "13162",
+        "value_paise": "914037700"
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "slug": "fifo_ageing",
+    "file": "12_fifo_ageing.sql",
+    "question": "How old are the units still held at the cutoff?",
+    "interpretation": "Age comes from remaining receipt layers. Resalable returns preserve original receipt dates.",
+    "action": "Review older layers for transfers and controlled clearance.",
+    "row_count": 5,
+    "elapsed_ms": 5,
+    "sample": [
+      {
+        "age_bucket": "0-30",
+        "units": "9359",
+        "value_paise": "595277700"
+      },
+      {
+        "age_bucket": "31-60",
+        "units": "5286",
+        "value_paise": "299651300"
+      },
+      {
+        "age_bucket": "61-90",
+        "units": "3063",
+        "value_paise": "171657400"
+      },
+      {
+        "age_bucket": "91-180",
+        "units": "5042",
+        "value_paise": "304829400"
+      },
+      {
+        "age_bucket": "180+",
+        "units": "17886",
+        "value_paise": "1488654800"
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "slug": "dead_stock",
+    "file": "13_dead_stock.sql",
+    "question": "Which old stock has no recent fulfilled demand?",
+    "interpretation": "The LEFT JOIN retains SKUs with no demand records. Cost exposure is not a promised cash recovery.",
+    "action": "Pause procurement and review clearances for these positions.",
+    "row_count": 229,
+    "elapsed_ms": 31,
+    "sample": [
+      {
+        "sku": "RQ-0608-S-BL",
+        "warehouse_id": 2,
+        "dead_units": "64",
+        "cost_exposed_paise": "9401600"
+      },
+      {
+        "sku": "RQ-0608-S-NA",
+        "warehouse_id": 3,
+        "dead_units": "63",
+        "cost_exposed_paise": "9135000"
+      },
+      {
+        "sku": "RQ-0608-XS-OL",
+        "warehouse_id": 2,
+        "dead_units": "62",
+        "cost_exposed_paise": "9014800"
+      },
+      {
+        "sku": "RQ-0608-XS-OL",
+        "warehouse_id": 3,
+        "dead_units": "61",
+        "cost_exposed_paise": "8869400"
+      },
+      {
+        "sku": "RQ-0608-XL-OL",
+        "warehouse_id": 3,
+        "dead_units": "63",
+        "cost_exposed_paise": "8851500"
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "slug": "reorder_plan",
+    "file": "14_reorder_plan.sql",
+    "question": "Which stock positions should enter a replenishment review?",
+    "interpretation": "All 90 calendar days enter the denominator. Supply position includes outstanding purchase orders.",
+    "action": "Review inbound receipt dates and lost sales before approving orders.",
+    "row_count": 3840,
+    "elapsed_ms": 154,
+    "sample": [
+      {
+        "sku": "RQ-0205-M-NA",
+        "warehouse_id": 2,
+        "on_hand_qty": 6,
+        "on_order_qty": 0,
+        "lead_time_days": 13,
+        "moq": 12,
+        "mean_demand": "0.24444444444444444444",
+        "safety": 5,
+        "reorder_qty": 12
+      },
+      {
+        "sku": "RQ-0507-M-BL",
+        "warehouse_id": 1,
+        "on_hand_qty": 1,
+        "on_order_qty": 12,
+        "lead_time_days": 20,
+        "moq": 12,
+        "mean_demand": "0.30000000000000000000",
+        "safety": 6,
+        "reorder_qty": 12
+      },
+      {
+        "sku": "RQ-0304-S-OL",
+        "warehouse_id": 2,
+        "on_hand_qty": 4,
+        "on_order_qty": 0,
+        "lead_time_days": 12,
+        "moq": 12,
+        "mean_demand": "0.07777777777777777778",
+        "safety": 3,
+        "reorder_qty": 12
+      },
+      {
+        "sku": "RQ-0801-M-BL",
+        "warehouse_id": 2,
+        "on_hand_qty": 7,
+        "on_order_qty": 0,
+        "lead_time_days": 14,
+        "moq": 12,
+        "mean_demand": "0.25555555555555555556",
+        "safety": 5,
+        "reorder_qty": 12
+      },
+      {
+        "sku": "RQ-0507-M-BL",
+        "warehouse_id": 3,
+        "on_hand_qty": 4,
+        "on_order_qty": 0,
+        "lead_time_days": 20,
+        "moq": 12,
+        "mean_demand": "0.13333333333333333333",
+        "safety": 5,
+        "reorder_qty": 12
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "slug": "inventory_reconciliation",
+    "file": "15_inventory_reconciliation.sql",
+    "question": "Do stock movements reconcile for every SKU and warehouse?",
+    "interpretation": "Every variance should be exactly zero units. Opening stock is an explicit movement.",
+    "action": "Block publication if any position fails reconciliation.",
+    "row_count": 3840,
+    "elapsed_ms": 157,
+    "sample": [
+      {
+        "product_id": 1,
+        "warehouse_id": 1,
+        "on_hand_qty": 13,
+        "movement_balance": "13",
+        "variance": "0"
+      },
+      {
+        "product_id": 1,
+        "warehouse_id": 2,
+        "on_hand_qty": 13,
+        "movement_balance": "13",
+        "variance": "0"
+      },
+      {
+        "product_id": 1,
+        "warehouse_id": 3,
+        "on_hand_qty": 3,
+        "movement_balance": "3",
+        "variance": "0"
+      },
+      {
+        "product_id": 2,
+        "warehouse_id": 1,
+        "on_hand_qty": 10,
+        "movement_balance": "10",
+        "variance": "0"
+      },
+      {
+        "product_id": 2,
+        "warehouse_id": 2,
+        "on_hand_qty": 3,
+        "movement_balance": "3",
+        "variance": "0"
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "slug": "return_reasons",
+    "file": "16_return_reasons.sql",
+    "question": "Which return reasons account for the most units and refunds?",
+    "interpretation": "Reasons are categorical simulation outcomes. Refunds reflect actual partial-return quantities.",
+    "action": "Inspect fit-related reasons alongside size-level demand and returns.",
+    "row_count": 4,
+    "elapsed_ms": 14,
+    "sample": [
+      {
+        "reason": "Size / fit",
+        "returned_units": "13128",
+        "refund_paise": "1560663293"
+      },
+      {
+        "reason": "Changed mind",
+        "returned_units": "6086",
+        "refund_paise": "725724678"
+      },
+      {
+        "reason": "Quality issue",
+        "returned_units": "3346",
+        "refund_paise": "390657420"
+      },
+      {
+        "reason": "Wrong item",
+        "returned_units": "1147",
+        "refund_paise": "132320932"
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "slug": "return_fact_reconciliation",
+    "file": "17_return_fact_reconciliation.sql",
+    "question": "Do enriched sales refunds equal the independent return fact?",
+    "interpretation": "Return facts are aggregated to their sales-line grain before joining. Expected mismatches are zero.",
+    "action": "Fail the reporting run on a return reconciliation mismatch.",
+    "row_count": 1,
+    "elapsed_ms": 120,
+    "sample": [
+      {
+        "mismatched_lines": 0
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "slug": "discount_profitability",
+    "file": "18_discount_profitability.sql",
+    "question": "How does contribution vary with discount depth?",
+    "interpretation": "Band comparisons mix products and channels. They do not prove a causal discount effect.",
+    "action": "Review deeply discounted, low-contribution ranges before the next campaign.",
+    "row_count": 4,
+    "elapsed_ms": 149,
+    "sample": [
+      {
+        "discount_band": "<15%",
+        "revenue_paise": "8806781243",
+        "contribution_margin": "0.48886780450258993676",
+        "fulfilled_lines": 60532
+      },
+      {
+        "discount_band": "15-29%",
+        "revenue_paise": "5652290672",
+        "contribution_margin": "0.22493141998129709774",
+        "fulfilled_lines": 47365
+      },
+      {
+        "discount_band": "30-44%",
+        "revenue_paise": "3519811699",
+        "contribution_margin": "-0.06804229046344788571",
+        "fulfilled_lines": 38680
+      },
+      {
+        "discount_band": "45%+",
+        "revenue_paise": "143646400",
+        "contribution_margin": "-0.25984207749028169171",
+        "fulfilled_lines": 1808
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "slug": "regional_sales",
+    "file": "19_regional_sales.sql",
+    "question": "Which customer regions contribute the most?",
+    "interpretation": "Region belongs to the customer; warehouse is a different operational dimension.",
+    "action": "Compare local availability and category preferences before planning supply.",
+    "row_count": 4,
+    "elapsed_ms": 424,
+    "sample": [
+      {
+        "region": "North",
+        "revenue_paise": "5242190286",
+        "contribution_paise": "1555021680",
+        "orders": 25203
+      },
+      {
+        "region": "South",
+        "revenue_paise": "5199678100",
+        "contribution_paise": "1516396727",
+        "orders": 26285
+      },
+      {
+        "region": "West",
+        "revenue_paise": "4843369494",
+        "contribution_paise": "1406394802",
+        "orders": 24518
+      },
+      {
+        "region": "East",
+        "revenue_paise": "2837292134",
+        "contribution_paise": "822094940",
+        "orders": 14328
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "slug": "running_revenue",
+    "file": "20_running_revenue.sql",
+    "question": "What is cumulative realised revenue through the period?",
+    "interpretation": "Daily totals are aggregated before the running window is applied.",
+    "action": "Compare pace against the seasonally appropriate sales plan.",
+    "row_count": 730,
+    "elapsed_ms": 103,
+    "sample": [
+      {
+        "order_date": "2024-12-01T00:00:00.000Z",
+        "revenue_paise": "21496458",
+        "running_revenue_paise": "21496458"
+      },
+      {
+        "order_date": "2024-12-02T00:00:00.000Z",
+        "revenue_paise": "21207710",
+        "running_revenue_paise": "42704168"
+      },
+      {
+        "order_date": "2024-12-03T00:00:00.000Z",
+        "revenue_paise": "25724166",
+        "running_revenue_paise": "68428334"
+      },
+      {
+        "order_date": "2024-12-04T00:00:00.000Z",
+        "revenue_paise": "24767290",
+        "running_revenue_paise": "93195624"
+      },
+      {
+        "order_date": "2024-12-05T00:00:00.000Z",
+        "revenue_paise": "22833533",
+        "running_revenue_paise": "116029157"
+      }
+    ]
+  },
+  {
+    "number": 21,
+    "slug": "receipt_gaps",
+    "file": "21_receipt_gaps.sql",
+    "question": "Where are the largest gaps between receipts?",
+    "interpretation": "LEAD measures the next observed receipt, not an assumed supplier commitment.",
+    "action": "Investigate receipt gaps on SKUs that also have stockout attempts.",
+    "row_count": 50,
+    "elapsed_ms": 122,
+    "sample": [
+      {
+        "sku": "RQ-0502-XL-OL",
+        "product_id": 679,
+        "warehouse_id": 1,
+        "movement_date": "2025-01-28T00:00:00.000Z",
+        "days_to_next_receipt": 670
+      },
+      {
+        "sku": "RQ-0507-S-OL",
+        "product_id": 767,
+        "warehouse_id": 2,
+        "movement_date": "2025-02-04T00:00:00.000Z",
+        "days_to_next_receipt": 664
+      },
+      {
+        "sku": "RQ-0601-S-OL",
+        "product_id": 807,
+        "warehouse_id": 2,
+        "movement_date": "2025-01-21T00:00:00.000Z",
+        "days_to_next_receipt": 660
+      },
+      {
+        "sku": "RQ-0502-S-OL",
+        "product_id": 667,
+        "warehouse_id": 1,
+        "movement_date": "2025-02-13T00:00:00.000Z",
+        "days_to_next_receipt": 638
+      },
+      {
+        "sku": "RQ-0606-L-IV",
+        "product_id": 916,
+        "warehouse_id": 2,
+        "movement_date": "2025-03-03T00:00:00.000Z",
+        "days_to_next_receipt": 627
+      }
+    ]
+  },
+  {
+    "number": 22,
+    "slug": "supplier_leadtime",
+    "file": "22_supplier_leadtime.sql",
+    "question": "Which suppliers frequently miss expected dates?",
+    "interpretation": "Outstanding POs are excluded from realised lead-time averages.",
+    "action": "Update supplier conversations and lead-time assumptions using observed delays.",
+    "row_count": 16,
+    "elapsed_ms": 25,
+    "sample": [
+      {
+        "supplier": "Supplier 01",
+        "received_pos": 898,
+        "actual_lead_days": "18.4131403118040089",
+        "average_delay_days": "2.4131403118040089",
+        "late_share": "0.61915367483296213808"
+      },
+      {
+        "supplier": "Supplier 13",
+        "received_pos": 1078,
+        "actual_lead_days": "12.1864564007421150",
+        "average_delay_days": "2.1864564007421150",
+        "late_share": "0.60296846011131725417"
+      },
+      {
+        "supplier": "Supplier 03",
+        "received_pos": 929,
+        "actual_lead_days": "14.1087190527448870",
+        "average_delay_days": "1.1087190527448870",
+        "late_share": "0.58234660925726587729"
+      },
+      {
+        "supplier": "Supplier 06",
+        "received_pos": 615,
+        "actual_lead_days": "13.0650406504065041",
+        "average_delay_days": "1.0650406504065041",
+        "late_share": "0.58211382113821138211"
+      },
+      {
+        "supplier": "Supplier 05",
+        "received_pos": 786,
+        "actual_lead_days": "22.0585241730279898",
+        "average_delay_days": "1.0585241730279898",
+        "late_share": "0.58142493638676844784"
+      }
+    ]
+  },
+  {
+    "number": 23,
+    "slug": "largest_line_per_order",
+    "file": "23_largest_line_per_order.sql",
+    "question": "Which line contributes the most revenue to each order?",
+    "interpretation": "ROW_NUMBER returns exactly one deterministic line per order.",
+    "action": "Use the dominant basket item to inspect purchase and return behaviour.",
+    "row_count": 50,
+    "elapsed_ms": 206,
+    "sample": [
+      {
+        "order_id": 85106,
+        "line_id": 143393,
+        "product_id": 918,
+        "net_revenue_paise": 925965,
+        "position": 1
+      },
+      {
+        "order_id": 33697,
+        "line_id": 56781,
+        "product_id": 951,
+        "net_revenue_paise": 924324,
+        "position": 1
+      },
+      {
+        "order_id": 59622,
+        "line_id": 100396,
+        "product_id": 885,
+        "net_revenue_paise": 911715,
+        "position": 1
+      },
+      {
+        "order_id": 60889,
+        "line_id": 102485,
+        "product_id": 930,
+        "net_revenue_paise": 910524,
+        "position": 1
+      },
+      {
+        "order_id": 20933,
+        "line_id": 35325,
+        "product_id": 865,
+        "net_revenue_paise": 897465,
+        "position": 1
+      }
+    ]
+  },
+  {
+    "number": 24,
+    "slug": "target_variance",
+    "file": "24_target_variance.sql",
+    "question": "Which month, channel and category combinations miss plan?",
+    "interpretation": "Facts are aggregated independently to the target grain before joining, avoiding multiplied targets.",
+    "action": "Prioritise material negative variances and inspect availability versus demand.",
+    "row_count": 2304,
+    "elapsed_ms": 407,
+    "sample": [
+      {
+        "month_start": "2026-11-01T00:00:00.000Z",
+        "channel": "DTC Website",
+        "category": "T-shirts",
+        "warehouse_id": 1,
+        "target_revenue_paise": 27847742,
+        "actual_paise": "9586000",
+        "variance_paise": "-18261742",
+        "achievement": "0.34422898632140444277"
+      },
+      {
+        "month_start": "2025-11-01T00:00:00.000Z",
+        "channel": "DTC Website",
+        "category": "T-shirts",
+        "warehouse_id": 1,
+        "target_revenue_paise": 23270031,
+        "actual_paise": "9158560",
+        "variance_paise": "-14111471",
+        "achievement": "0.39357747310263574638"
+      },
+      {
+        "month_start": "2026-11-01T00:00:00.000Z",
+        "channel": "Fashion Marketplace",
+        "category": "T-shirts",
+        "warehouse_id": 1,
+        "target_revenue_paise": 24084533,
+        "actual_paise": "10762654",
+        "variance_paise": "-13321879",
+        "achievement": "0.44686994761326698757"
+      },
+      {
+        "month_start": "2026-11-01T00:00:00.000Z",
+        "channel": "DTC Website",
+        "category": "T-shirts",
+        "warehouse_id": 2,
+        "target_revenue_paise": 21582000,
+        "actual_paise": "8407200",
+        "variance_paise": "-13174800",
+        "achievement": "0.38954684459271615235"
+      },
+      {
+        "month_start": "2026-11-01T00:00:00.000Z",
+        "channel": "DTC Website",
+        "category": "T-shirts",
+        "warehouse_id": 3,
+        "target_revenue_paise": 20189613,
+        "actual_paise": "7460320",
+        "variance_paise": "-12729293",
+        "achievement": "0.36951277867485622434"
+      }
+    ]
+  },
+  {
+    "number": 25,
+    "slug": "transfer_candidates",
+    "file": "25_transfer_candidates.sql",
+    "question": "Where could stock transfers reduce an imbalance?",
+    "interpretation": "Transfers are advisory candidates. The query does not model transport cost, service time or reserved commitments.",
+    "action": "Validate transit time and inbound POs before authorising any transfer.",
+    "row_count": 25,
+    "elapsed_ms": 32,
+    "sample": [
+      {
+        "sku": "RQ-0101-L-OL",
+        "source_warehouse": 3,
+        "destination_warehouse": 2,
+        "source_stock": 13,
+        "destination_cover": "0.00000000000000000000",
+        "suggested_units": "3"
+      },
+      {
+        "sku": "RQ-0101-XL-BL",
+        "source_warehouse": 1,
+        "destination_warehouse": 2,
+        "source_stock": 14,
+        "destination_cover": "0.00000000000000000000",
+        "suggested_units": "2"
+      },
+      {
+        "sku": "RQ-0306-S-BL",
+        "source_warehouse": 2,
+        "destination_warehouse": 3,
+        "source_stock": 16,
+        "destination_cover": "0.00000000000000000000",
+        "suggested_units": "3"
+      },
+      {
+        "sku": "RQ-0406-S-IV",
+        "source_warehouse": 3,
+        "destination_warehouse": 1,
+        "source_stock": 13,
+        "destination_cover": "0.00000000000000000000",
+        "suggested_units": "2"
+      },
+      {
+        "sku": "RQ-0504-M-OL",
+        "source_warehouse": 2,
+        "destination_warehouse": 1,
+        "source_stock": 15,
+        "destination_cover": "0.00000000000000000000",
+        "suggested_units": "3"
+      }
+    ]
+  },
+  {
+    "number": 26,
+    "slug": "promotion_review",
+    "file": "26_promotion_review.sql",
+    "question": "Which promotion rules coincide with weak contribution?",
+    "interpretation": "Campaign exposure is observational. Discounts and channel mix move together by design.",
+    "action": "Consider a controlled test before making a broad causal claim.",
+    "row_count": 4,
+    "elapsed_ms": 174,
+    "sample": [
+      {
+        "promotion": "Marketplace growth campaign",
+        "discounts_paise": "1624663760",
+        "revenue_paise": "2162555458",
+        "contribution_margin": "-0.08643527328213378933"
+      },
+      {
+        "promotion": "Weekend event",
+        "discounts_paise": "1047994560",
+        "revenue_paise": "4046572602",
+        "contribution_margin": "0.32786290263129696344"
+      },
+      {
+        "promotion": "Festive campaign",
+        "discounts_paise": "1125784591",
+        "revenue_paise": "3253947473",
+        "contribution_margin": "0.32925867854044489673"
+      },
+      {
+        "promotion": "Everyday pricing",
+        "discounts_paise": "1550869052",
+        "revenue_paise": "8659454481",
+        "contribution_margin": "0.35668733449399836391"
+      }
+    ]
+  },
+  {
+    "number": 27,
+    "slug": "customer_affinity",
+    "file": "27_customer_affinity.sql",
+    "question": "What is each customer's highest-spend category?",
+    "interpretation": "Affinity is historical spending preference, not a prediction.",
+    "action": "Use relevant category content while avoiding unsupported personalisation claims.",
+    "row_count": 100,
+    "elapsed_ms": 293,
+    "sample": [
+      {
+        "customer_id": 11803,
+        "category": "Jackets",
+        "revenue_paise": "11526749"
+      },
+      {
+        "customer_id": 70,
+        "category": "Jackets",
+        "revenue_paise": "8940842"
+      },
+      {
+        "customer_id": 11569,
+        "category": "Jeans",
+        "revenue_paise": "8074574"
+      },
+      {
+        "customer_id": 400,
+        "category": "Cargo Pants",
+        "revenue_paise": "7547137"
+      },
+      {
+        "customer_id": 2023,
+        "category": "Jackets",
+        "revenue_paise": "7322962"
+      }
+    ]
+  },
+  {
+    "number": 28,
+    "slug": "inventory_sellthrough",
+    "file": "28_inventory_sellthrough.sql",
+    "question": "How much available stock was shipped during the full simulation?",
+    "interpretation": "Gross unit sell-through = shipments / (opening + receipts + resalable returns). Returned units can re-enter supply; net sell-through would use retained units.",
+    "action": "Compare like categories and time windows when reviewing stock productivity.",
+    "row_count": 8,
+    "elapsed_ms": 121,
+    "sample": [
+      {
+        "category": "Oversized Clothing",
+        "shipped_units": "27964",
+        "available_units": "31937",
+        "gross_sellthrough": "0.87559883520681341391"
+      },
+      {
+        "category": "T-shirts",
+        "shipped_units": "24117",
+        "available_units": "28146",
+        "gross_sellthrough": "0.85685354934981880196"
+      },
+      {
+        "category": "Shirts",
+        "shipped_units": "24668",
+        "available_units": "28884",
+        "gross_sellthrough": "0.85403683700318515441"
+      },
+      {
+        "category": "Cargo Pants",
+        "shipped_units": "20434",
+        "available_units": "24486",
+        "gross_sellthrough": "0.83451768357428734787"
+      },
+      {
+        "category": "Accessories",
+        "shipped_units": "19664",
+        "available_units": "26046",
+        "gross_sellthrough": "0.75497197266374875221"
+      }
+    ]
+  },
+  {
+    "number": 29,
+    "slug": "sampled_gmroi",
+    "file": "29_sampled_gmroi.sql",
+    "question": "Which categories earn the most gross profit per inventory rupee?",
+    "interpretation": "The average uses sampled opening and month-end balances, not a daily time-weighted inventory mean. Ratios cover the full 730-day period.",
+    "action": "Review low stock productivity alongside seasonality, availability and ageing.",
+    "row_count": 8,
+    "elapsed_ms": 235,
+    "sample": [
+      {
+        "category": "Oversized Clothing",
+        "profit_paise": "1126376815",
+        "cogs_paise": "1179598800",
+        "average_sampled_inventory_paise": "187464144.00000000",
+        "period_gmroi": "6.0084920292810768",
+        "period_turnover": "6.2923969076454429"
+      },
+      {
+        "category": "T-shirts",
+        "profit_paise": "816585791",
+        "cogs_paise": "839999000",
+        "average_sampled_inventory_paise": "152830972.00000000",
+        "period_gmroi": "5.3430648272000783",
+        "period_turnover": "5.4962615823708823"
+      },
+      {
+        "category": "Shirts",
+        "profit_paise": "1068614879",
+        "cogs_paise": "1165047300",
+        "average_sampled_inventory_paise": "222595388.00000000",
+        "period_gmroi": "4.8007053901763679",
+        "period_turnover": "5.2339238043871780"
+      },
+      {
+        "category": "Cargo Pants",
+        "profit_paise": "1218547849",
+        "cogs_paise": "1314296400",
+        "average_sampled_inventory_paise": "257830448.00000000",
+        "period_gmroi": "4.7261596078055141",
+        "period_turnover": "5.0975220738863239"
+      },
+      {
+        "category": "Accessories",
+        "profit_paise": "440284901",
+        "cogs_paise": "460495200",
+        "average_sampled_inventory_paise": "185705808.00000000",
+        "period_gmroi": "2.3708730800708182",
+        "period_turnover": "2.4797027349839268"
+      }
+    ]
+  },
+  {
+    "number": 30,
+    "slug": "stockout_attempts",
+    "file": "30_stockout_attempts.sql",
+    "question": "Which SKUs lose the largest share of order attempts?",
+    "interpretation": "This rate measures attempted order lines in the simulator; it is not a demand-loss estimate for a real company.",
+    "action": "Prioritise supply reviews for sustained demand with repeated availability failures.",
+    "row_count": 50,
+    "elapsed_ms": 167,
+    "sample": [
+      {
+        "sku": "RQ-0505-M-BL",
+        "category": "Hoodies",
+        "stockout_lines": 41,
+        "attempted_lines": 295,
+        "stockout_attempt_rate": "0.13898305084745762712"
+      },
+      {
+        "sku": "RQ-0501-M-BL",
+        "category": "Hoodies",
+        "stockout_lines": 36,
+        "attempted_lines": 277,
+        "stockout_attempt_rate": "0.12996389891696750903"
+      },
+      {
+        "sku": "RQ-0506-L-BL",
+        "category": "Hoodies",
+        "stockout_lines": 33,
+        "attempted_lines": 274,
+        "stockout_attempt_rate": "0.12043795620437956204"
+      },
+      {
+        "sku": "RQ-0606-M-BL",
+        "category": "Jackets",
+        "stockout_lines": 28,
+        "attempted_lines": 245,
+        "stockout_attempt_rate": "0.11428571428571428571"
+      },
+      {
+        "sku": "RQ-0505-S-OL",
+        "category": "Hoodies",
+        "stockout_lines": 12,
+        "attempted_lines": 105,
+        "stockout_attempt_rate": "0.11428571428571428571"
+      }
+    ]
+  },
+  {
+    "number": 31,
+    "slug": "mature_returns",
+    "file": "31_mature_returns.sql",
+    "question": "How do return rates change when recent, immature orders are excluded?",
+    "interpretation": "The simulator allows up to 25 days to return. Excluding newer orders reduces right-censoring.",
+    "action": "Use a mature cohort to compare channel or product return rates.",
+    "row_count": 4,
+    "elapsed_ms": 97,
+    "sample": [
+      {
+        "channel": "Fashion Marketplace",
+        "mature_unit_return_rate": "0.21903930728819070110",
+        "shipped_units": "58437"
+      },
+      {
+        "channel": "Value Marketplace",
+        "mature_unit_return_rate": "0.18393030009680542110",
+        "shipped_units": "15495"
+      },
+      {
+        "channel": "DTC Website",
+        "mature_unit_return_rate": "0.09869731240750552683",
+        "shipped_units": "54733"
+      },
+      {
+        "channel": "Retail Stores",
+        "mature_unit_return_rate": "0.06717781402936378467",
+        "shipped_units": "30650"
+      }
+    ]
+  },
+  {
+    "number": 32,
+    "slug": "monthly_mix_shift",
+    "file": "32_monthly_mix_shift.sql",
+    "question": "Is channel mix associated with changes in contribution?",
+    "interpretation": "A greater share in a lower-contribution channel can dilute blended margin even if sales rise.",
+    "action": "Separate mix, fees, returns and discount hypotheses before changing spend.",
+    "row_count": 96,
+    "elapsed_ms": 257,
+    "sample": [
+      {
+        "month": "2024-12-01T00:00:00.000Z",
+        "channel": "DTC Website",
+        "revenue_paise": "280587429",
+        "contribution_paise": "134531457",
+        "revenue_share": "0.40334009918028276247",
+        "contribution_margin": "0.47946359350261554305"
+      },
+      {
+        "month": "2024-12-01T00:00:00.000Z",
+        "channel": "Fashion Marketplace",
+        "revenue_paise": "191754578",
+        "contribution_paise": "11929157",
+        "revenue_share": "0.27564424673064475400",
+        "contribution_margin": "0.06221054602409544559"
+      },
+      {
+        "month": "2024-12-01T00:00:00.000Z",
+        "channel": "Retail Stores",
+        "revenue_paise": "174524965",
+        "contribution_paise": "91238289",
+        "revenue_share": "0.25087694392942806362",
+        "contribution_margin": "0.52278073225798956613"
+      },
+      {
+        "month": "2024-12-01T00:00:00.000Z",
+        "channel": "Value Marketplace",
+        "revenue_paise": "48792670",
+        "contribution_paise": "-1982139",
+        "revenue_share": "0.07013871015964441991",
+        "contribution_margin": "-0.04062370433919685067"
+      },
+      {
+        "month": "2025-01-01T00:00:00.000Z",
+        "channel": "DTC Website",
+        "revenue_paise": "272985808",
+        "contribution_paise": "132663309",
+        "revenue_share": "0.39803714269209570548",
+        "contribution_margin": "0.48597145020813682739"
+      }
+    ]
+  }
+]

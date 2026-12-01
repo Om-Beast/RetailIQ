@@ -1,0 +1,3652 @@
+[
+  {
+    "order_date": "2024-12-01T00:00:00.000Z",
+    "revenue_paise": "21496458",
+    "running_revenue_paise": "21496458"
+  },
+  {
+    "order_date": "2024-12-02T00:00:00.000Z",
+    "revenue_paise": "21207710",
+    "running_revenue_paise": "42704168"
+  },
+  {
+    "order_date": "2024-12-03T00:00:00.000Z",
+    "revenue_paise": "25724166",
+    "running_revenue_paise": "68428334"
+  },
+  {
+    "order_date": "2024-12-04T00:00:00.000Z",
+    "revenue_paise": "24767290",
+    "running_revenue_paise": "93195624"
+  },
+  {
+    "order_date": "2024-12-05T00:00:00.000Z",
+    "revenue_paise": "22833533",
+    "running_revenue_paise": "116029157"
+  },
+  {
+    "order_date": "2024-12-06T00:00:00.000Z",
+    "revenue_paise": "20967417",
+    "running_revenue_paise": "136996574"
+  },
+  {
+    "order_date": "2024-12-07T00:00:00.000Z",
+    "revenue_paise": "29475975",
+    "running_revenue_paise": "166472549"
+  },
+  {
+    "order_date": "2024-12-08T00:00:00.000Z",
+    "revenue_paise": "25367221",
+    "running_revenue_paise": "191839770"
+  },
+  {
+    "order_date": "2024-12-09T00:00:00.000Z",
+    "revenue_paise": "24392961",
+    "running_revenue_paise": "216232731"
+  },
+  {
+    "order_date": "2024-12-10T00:00:00.000Z",
+    "revenue_paise": "19973715",
+    "running_revenue_paise": "236206446"
+  },
+  {
+    "order_date": "2024-12-11T00:00:00.000Z",
+    "revenue_paise": "25691206",
+    "running_revenue_paise": "261897652"
+  },
+  {
+    "order_date": "2024-12-12T00:00:00.000Z",
+    "revenue_paise": "19866484",
+    "running_revenue_paise": "281764136"
+  },
+  {
+    "order_date": "2024-12-13T00:00:00.000Z",
+    "revenue_paise": "17797489",
+    "running_revenue_paise": "299561625"
+  },
+  {
+    "order_date": "2024-12-14T00:00:00.000Z",
+    "revenue_paise": "23764631",
+    "running_revenue_paise": "323326256"
+  },
+  {
+    "order_date": "2024-12-15T00:00:00.000Z",
+    "revenue_paise": "28366648",
+    "running_revenue_paise": "351692904"
+  },
+  {
+    "order_date": "2024-12-16T00:00:00.000Z",
+    "revenue_paise": "22234052",
+    "running_revenue_paise": "373926956"
+  },
+  {
+    "order_date": "2024-12-17T00:00:00.000Z",
+    "revenue_paise": "20369110",
+    "running_revenue_paise": "394296066"
+  },
+  {
+    "order_date": "2024-12-18T00:00:00.000Z",
+    "revenue_paise": "14456956",
+    "running_revenue_paise": "408753022"
+  },
+  {
+    "order_date": "2024-12-19T00:00:00.000Z",
+    "revenue_paise": "25910509",
+    "running_revenue_paise": "434663531"
+  },
+  {
+    "order_date": "2024-12-20T00:00:00.000Z",
+    "revenue_paise": "25370599",
+    "running_revenue_paise": "460034130"
+  },
+  {
+    "order_date": "2024-12-21T00:00:00.000Z",
+    "revenue_paise": "26027790",
+    "running_revenue_paise": "486061920"
+  },
+  {
+    "order_date": "2024-12-22T00:00:00.000Z",
+    "revenue_paise": "25185179",
+    "running_revenue_paise": "511247099"
+  },
+  {
+    "order_date": "2024-12-23T00:00:00.000Z",
+    "revenue_paise": "21243214",
+    "running_revenue_paise": "532490313"
+  },
+  {
+    "order_date": "2024-12-24T00:00:00.000Z",
+    "revenue_paise": "19849447",
+    "running_revenue_paise": "552339760"
+  },
+  {
+    "order_date": "2024-12-25T00:00:00.000Z",
+    "revenue_paise": "20179321",
+    "running_revenue_paise": "572519081"
+  },
+  {
+    "order_date": "2024-12-26T00:00:00.000Z",
+    "revenue_paise": "18906509",
+    "running_revenue_paise": "591425590"
+  },
+  {
+    "order_date": "2024-12-27T00:00:00.000Z",
+    "revenue_paise": "19690810",
+    "running_revenue_paise": "611116400"
+  },
+  {
+    "order_date": "2024-12-28T00:00:00.000Z",
+    "revenue_paise": "28143067",
+    "running_revenue_paise": "639259467"
+  },
+  {
+    "order_date": "2024-12-29T00:00:00.000Z",
+    "revenue_paise": "23205530",
+    "running_revenue_paise": "662464997"
+  },
+  {
+    "order_date": "2024-12-30T00:00:00.000Z",
+    "revenue_paise": "18714270",
+    "running_revenue_paise": "681179267"
+  },
+  {
+    "order_date": "2024-12-31T00:00:00.000Z",
+    "revenue_paise": "14480375",
+    "running_revenue_paise": "695659642"
+  },
+  {
+    "order_date": "2025-01-01T00:00:00.000Z",
+    "revenue_paise": "20779464",
+    "running_revenue_paise": "716439106"
+  },
+  {
+    "order_date": "2025-01-02T00:00:00.000Z",
+    "revenue_paise": "21701075",
+    "running_revenue_paise": "738140181"
+  },
+  {
+    "order_date": "2025-01-03T00:00:00.000Z",
+    "revenue_paise": "21273888",
+    "running_revenue_paise": "759414069"
+  },
+  {
+    "order_date": "2025-01-04T00:00:00.000Z",
+    "revenue_paise": "25255209",
+    "running_revenue_paise": "784669278"
+  },
+  {
+    "order_date": "2025-01-05T00:00:00.000Z",
+    "revenue_paise": "20752118",
+    "running_revenue_paise": "805421396"
+  },
+  {
+    "order_date": "2025-01-06T00:00:00.000Z",
+    "revenue_paise": "18730775",
+    "running_revenue_paise": "824152171"
+  },
+  {
+    "order_date": "2025-01-07T00:00:00.000Z",
+    "revenue_paise": "25479251",
+    "running_revenue_paise": "849631422"
+  },
+  {
+    "order_date": "2025-01-08T00:00:00.000Z",
+    "revenue_paise": "19505719",
+    "running_revenue_paise": "869137141"
+  },
+  {
+    "order_date": "2025-01-09T00:00:00.000Z",
+    "revenue_paise": "23738379",
+    "running_revenue_paise": "892875520"
+  },
+  {
+    "order_date": "2025-01-10T00:00:00.000Z",
+    "revenue_paise": "21144517",
+    "running_revenue_paise": "914020037"
+  },
+  {
+    "order_date": "2025-01-11T00:00:00.000Z",
+    "revenue_paise": "25692811",
+    "running_revenue_paise": "939712848"
+  },
+  {
+    "order_date": "2025-01-12T00:00:00.000Z",
+    "revenue_paise": "24174927",
+    "running_revenue_paise": "963887775"
+  },
+  {
+    "order_date": "2025-01-13T00:00:00.000Z",
+    "revenue_paise": "17523270",
+    "running_revenue_paise": "981411045"
+  },
+  {
+    "order_date": "2025-01-14T00:00:00.000Z",
+    "revenue_paise": "24104723",
+    "running_revenue_paise": "1005515768"
+  },
+  {
+    "order_date": "2025-01-15T00:00:00.000Z",
+    "revenue_paise": "15364643",
+    "running_revenue_paise": "1020880411"
+  },
+  {
+    "order_date": "2025-01-16T00:00:00.000Z",
+    "revenue_paise": "20425597",
+    "running_revenue_paise": "1041306008"
+  },
+  {
+    "order_date": "2025-01-17T00:00:00.000Z",
+    "revenue_paise": "25055042",
+    "running_revenue_paise": "1066361050"
+  },
+  {
+    "order_date": "2025-01-18T00:00:00.000Z",
+    "revenue_paise": "26959851",
+    "running_revenue_paise": "1093320901"
+  },
+  {
+    "order_date": "2025-01-19T00:00:00.000Z",
+    "revenue_paise": "20906213",
+    "running_revenue_paise": "1114227114"
+  },
+  {
+    "order_date": "2025-01-20T00:00:00.000Z",
+    "revenue_paise": "22433208",
+    "running_revenue_paise": "1136660322"
+  },
+  {
+    "order_date": "2025-01-21T00:00:00.000Z",
+    "revenue_paise": "18637072",
+    "running_revenue_paise": "1155297394"
+  },
+  {
+    "order_date": "2025-01-22T00:00:00.000Z",
+    "revenue_paise": "22708270",
+    "running_revenue_paise": "1178005664"
+  },
+  {
+    "order_date": "2025-01-23T00:00:00.000Z",
+    "revenue_paise": "20460943",
+    "running_revenue_paise": "1198466607"
+  },
+  {
+    "order_date": "2025-01-24T00:00:00.000Z",
+    "revenue_paise": "21349948",
+    "running_revenue_paise": "1219816555"
+  },
+  {
+    "order_date": "2025-01-25T00:00:00.000Z",
+    "revenue_paise": "27774589",
+    "running_revenue_paise": "1247591144"
+  },
+  {
+    "order_date": "2025-01-26T00:00:00.000Z",
+    "revenue_paise": "23009169",
+    "running_revenue_paise": "1270600313"
+  },
+  {
+    "order_date": "2025-01-27T00:00:00.000Z",
+    "revenue_paise": "24058407",
+    "running_revenue_paise": "1294658720"
+  },
+  {
+    "order_date": "2025-01-28T00:00:00.000Z",
+    "revenue_paise": "23684200",
+    "running_revenue_paise": "1318342920"
+  },
+  {
+    "order_date": "2025-01-29T00:00:00.000Z",
+    "revenue_paise": "20691371",
+    "running_revenue_paise": "1339034291"
+  },
+  {
+    "order_date": "2025-01-30T00:00:00.000Z",
+    "revenue_paise": "19885783",
+    "running_revenue_paise": "1358920074"
+  },
+  {
+    "order_date": "2025-01-31T00:00:00.000Z",
+    "revenue_paise": "22569554",
+    "running_revenue_paise": "1381489628"
+  },
+  {
+    "order_date": "2025-02-01T00:00:00.000Z",
+    "revenue_paise": "32586058",
+    "running_revenue_paise": "1414075686"
+  },
+  {
+    "order_date": "2025-02-02T00:00:00.000Z",
+    "revenue_paise": "24988785",
+    "running_revenue_paise": "1439064471"
+  },
+  {
+    "order_date": "2025-02-03T00:00:00.000Z",
+    "revenue_paise": "18003876",
+    "running_revenue_paise": "1457068347"
+  },
+  {
+    "order_date": "2025-02-04T00:00:00.000Z",
+    "revenue_paise": "20045812",
+    "running_revenue_paise": "1477114159"
+  },
+  {
+    "order_date": "2025-02-05T00:00:00.000Z",
+    "revenue_paise": "17598764",
+    "running_revenue_paise": "1494712923"
+  },
+  {
+    "order_date": "2025-02-06T00:00:00.000Z",
+    "revenue_paise": "19002643",
+    "running_revenue_paise": "1513715566"
+  },
+  {
+    "order_date": "2025-02-07T00:00:00.000Z",
+    "revenue_paise": "21458341",
+    "running_revenue_paise": "1535173907"
+  },
+  {
+    "order_date": "2025-02-08T00:00:00.000Z",
+    "revenue_paise": "24052311",
+    "running_revenue_paise": "1559226218"
+  },
+  {
+    "order_date": "2025-02-09T00:00:00.000Z",
+    "revenue_paise": "26619565",
+    "running_revenue_paise": "1585845783"
+  },
+  {
+    "order_date": "2025-02-10T00:00:00.000Z",
+    "revenue_paise": "25030678",
+    "running_revenue_paise": "1610876461"
+  },
+  {
+    "order_date": "2025-02-11T00:00:00.000Z",
+    "revenue_paise": "20684055",
+    "running_revenue_paise": "1631560516"
+  },
+  {
+    "order_date": "2025-02-12T00:00:00.000Z",
+    "revenue_paise": "20919241",
+    "running_revenue_paise": "1652479757"
+  },
+  {
+    "order_date": "2025-02-13T00:00:00.000Z",
+    "revenue_paise": "21365056",
+    "running_revenue_paise": "1673844813"
+  },
+  {
+    "order_date": "2025-02-14T00:00:00.000Z",
+    "revenue_paise": "20672537",
+    "running_revenue_paise": "1694517350"
+  },
+  {
+    "order_date": "2025-02-15T00:00:00.000Z",
+    "revenue_paise": "24159763",
+    "running_revenue_paise": "1718677113"
+  },
+  {
+    "order_date": "2025-02-16T00:00:00.000Z",
+    "revenue_paise": "25325580",
+    "running_revenue_paise": "1744002693"
+  },
+  {
+    "order_date": "2025-02-17T00:00:00.000Z",
+    "revenue_paise": "22662337",
+    "running_revenue_paise": "1766665030"
+  },
+  {
+    "order_date": "2025-02-18T00:00:00.000Z",
+    "revenue_paise": "25858586",
+    "running_revenue_paise": "1792523616"
+  },
+  {
+    "order_date": "2025-02-19T00:00:00.000Z",
+    "revenue_paise": "20688305",
+    "running_revenue_paise": "1813211921"
+  },
+  {
+    "order_date": "2025-02-20T00:00:00.000Z",
+    "revenue_paise": "19394474",
+    "running_revenue_paise": "1832606395"
+  },
+  {
+    "order_date": "2025-02-21T00:00:00.000Z",
+    "revenue_paise": "22377932",
+    "running_revenue_paise": "1854984327"
+  },
+  {
+    "order_date": "2025-02-22T00:00:00.000Z",
+    "revenue_paise": "26982932",
+    "running_revenue_paise": "1881967259"
+  },
+  {
+    "order_date": "2025-02-23T00:00:00.000Z",
+    "revenue_paise": "33939684",
+    "running_revenue_paise": "1915906943"
+  },
+  {
+    "order_date": "2025-02-24T00:00:00.000Z",
+    "revenue_paise": "19325175",
+    "running_revenue_paise": "1935232118"
+  },
+  {
+    "order_date": "2025-02-25T00:00:00.000Z",
+    "revenue_paise": "17447647",
+    "running_revenue_paise": "1952679765"
+  },
+  {
+    "order_date": "2025-02-26T00:00:00.000Z",
+    "revenue_paise": "23645265",
+    "running_revenue_paise": "1976325030"
+  },
+  {
+    "order_date": "2025-02-27T00:00:00.000Z",
+    "revenue_paise": "20278956",
+    "running_revenue_paise": "1996603986"
+  },
+  {
+    "order_date": "2025-02-28T00:00:00.000Z",
+    "revenue_paise": "19112289",
+    "running_revenue_paise": "2015716275"
+  },
+  {
+    "order_date": "2025-03-01T00:00:00.000Z",
+    "revenue_paise": "18322070",
+    "running_revenue_paise": "2034038345"
+  },
+  {
+    "order_date": "2025-03-02T00:00:00.000Z",
+    "revenue_paise": "18908425",
+    "running_revenue_paise": "2052946770"
+  },
+  {
+    "order_date": "2025-03-03T00:00:00.000Z",
+    "revenue_paise": "18855679",
+    "running_revenue_paise": "2071802449"
+  },
+  {
+    "order_date": "2025-03-04T00:00:00.000Z",
+    "revenue_paise": "14585868",
+    "running_revenue_paise": "2086388317"
+  },
+  {
+    "order_date": "2025-03-05T00:00:00.000Z",
+    "revenue_paise": "18242360",
+    "running_revenue_paise": "2104630677"
+  },
+  {
+    "order_date": "2025-03-06T00:00:00.000Z",
+    "revenue_paise": "16308827",
+    "running_revenue_paise": "2120939504"
+  },
+  {
+    "order_date": "2025-03-07T00:00:00.000Z",
+    "revenue_paise": "16429273",
+    "running_revenue_paise": "2137368777"
+  },
+  {
+    "order_date": "2025-03-08T00:00:00.000Z",
+    "revenue_paise": "20436945",
+    "running_revenue_paise": "2157805722"
+  },
+  {
+    "order_date": "2025-03-09T00:00:00.000Z",
+    "revenue_paise": "20515095",
+    "running_revenue_paise": "2178320817"
+  },
+  {
+    "order_date": "2025-03-10T00:00:00.000Z",
+    "revenue_paise": "19564561",
+    "running_revenue_paise": "2197885378"
+  },
+  {
+    "order_date": "2025-03-11T00:00:00.000Z",
+    "revenue_paise": "17953396",
+    "running_revenue_paise": "2215838774"
+  },
+  {
+    "order_date": "2025-03-12T00:00:00.000Z",
+    "revenue_paise": "19111630",
+    "running_revenue_paise": "2234950404"
+  },
+  {
+    "order_date": "2025-03-13T00:00:00.000Z",
+    "revenue_paise": "18742467",
+    "running_revenue_paise": "2253692871"
+  },
+  {
+    "order_date": "2025-03-14T00:00:00.000Z",
+    "revenue_paise": "16279304",
+    "running_revenue_paise": "2269972175"
+  },
+  {
+    "order_date": "2025-03-15T00:00:00.000Z",
+    "revenue_paise": "20908320",
+    "running_revenue_paise": "2290880495"
+  },
+  {
+    "order_date": "2025-03-16T00:00:00.000Z",
+    "revenue_paise": "18288751",
+    "running_revenue_paise": "2309169246"
+  },
+  {
+    "order_date": "2025-03-17T00:00:00.000Z",
+    "revenue_paise": "20310820",
+    "running_revenue_paise": "2329480066"
+  },
+  {
+    "order_date": "2025-03-18T00:00:00.000Z",
+    "revenue_paise": "15741194",
+    "running_revenue_paise": "2345221260"
+  },
+  {
+    "order_date": "2025-03-19T00:00:00.000Z",
+    "revenue_paise": "19386920",
+    "running_revenue_paise": "2364608180"
+  },
+  {
+    "order_date": "2025-03-20T00:00:00.000Z",
+    "revenue_paise": "14948477",
+    "running_revenue_paise": "2379556657"
+  },
+  {
+    "order_date": "2025-03-21T00:00:00.000Z",
+    "revenue_paise": "16390571",
+    "running_revenue_paise": "2395947228"
+  },
+  {
+    "order_date": "2025-03-22T00:00:00.000Z",
+    "revenue_paise": "23080854",
+    "running_revenue_paise": "2419028082"
+  },
+  {
+    "order_date": "2025-03-23T00:00:00.000Z",
+    "revenue_paise": "19660634",
+    "running_revenue_paise": "2438688716"
+  },
+  {
+    "order_date": "2025-03-24T00:00:00.000Z",
+    "revenue_paise": "15669979",
+    "running_revenue_paise": "2454358695"
+  },
+  {
+    "order_date": "2025-03-25T00:00:00.000Z",
+    "revenue_paise": "18002362",
+    "running_revenue_paise": "2472361057"
+  },
+  {
+    "order_date": "2025-03-26T00:00:00.000Z",
+    "revenue_paise": "15472582",
+    "running_revenue_paise": "2487833639"
+  },
+  {
+    "order_date": "2025-03-27T00:00:00.000Z",
+    "revenue_paise": "18656782",
+    "running_revenue_paise": "2506490421"
+  },
+  {
+    "order_date": "2025-03-28T00:00:00.000Z",
+    "revenue_paise": "16898590",
+    "running_revenue_paise": "2523389011"
+  },
+  {
+    "order_date": "2025-03-29T00:00:00.000Z",
+    "revenue_paise": "14391978",
+    "running_revenue_paise": "2537780989"
+  },
+  {
+    "order_date": "2025-03-30T00:00:00.000Z",
+    "revenue_paise": "22458366",
+    "running_revenue_paise": "2560239355"
+  },
+  {
+    "order_date": "2025-03-31T00:00:00.000Z",
+    "revenue_paise": "16355026",
+    "running_revenue_paise": "2576594381"
+  },
+  {
+    "order_date": "2025-04-01T00:00:00.000Z",
+    "revenue_paise": "16310621",
+    "running_revenue_paise": "2592905002"
+  },
+  {
+    "order_date": "2025-04-02T00:00:00.000Z",
+    "revenue_paise": "18279165",
+    "running_revenue_paise": "2611184167"
+  },
+  {
+    "order_date": "2025-04-03T00:00:00.000Z",
+    "revenue_paise": "20476137",
+    "running_revenue_paise": "2631660304"
+  },
+  {
+    "order_date": "2025-04-04T00:00:00.000Z",
+    "revenue_paise": "17467285",
+    "running_revenue_paise": "2649127589"
+  },
+  {
+    "order_date": "2025-04-05T00:00:00.000Z",
+    "revenue_paise": "18418317",
+    "running_revenue_paise": "2667545906"
+  },
+  {
+    "order_date": "2025-04-06T00:00:00.000Z",
+    "revenue_paise": "16771092",
+    "running_revenue_paise": "2684316998"
+  },
+  {
+    "order_date": "2025-04-07T00:00:00.000Z",
+    "revenue_paise": "14573045",
+    "running_revenue_paise": "2698890043"
+  },
+  {
+    "order_date": "2025-04-08T00:00:00.000Z",
+    "revenue_paise": "14589871",
+    "running_revenue_paise": "2713479914"
+  },
+  {
+    "order_date": "2025-04-09T00:00:00.000Z",
+    "revenue_paise": "16741320",
+    "running_revenue_paise": "2730221234"
+  },
+  {
+    "order_date": "2025-04-10T00:00:00.000Z",
+    "revenue_paise": "17046093",
+    "running_revenue_paise": "2747267327"
+  },
+  {
+    "order_date": "2025-04-11T00:00:00.000Z",
+    "revenue_paise": "18140736",
+    "running_revenue_paise": "2765408063"
+  },
+  {
+    "order_date": "2025-04-12T00:00:00.000Z",
+    "revenue_paise": "22441357",
+    "running_revenue_paise": "2787849420"
+  },
+  {
+    "order_date": "2025-04-13T00:00:00.000Z",
+    "revenue_paise": "17986576",
+    "running_revenue_paise": "2805835996"
+  },
+  {
+    "order_date": "2025-04-14T00:00:00.000Z",
+    "revenue_paise": "19179162",
+    "running_revenue_paise": "2825015158"
+  },
+  {
+    "order_date": "2025-04-15T00:00:00.000Z",
+    "revenue_paise": "14011278",
+    "running_revenue_paise": "2839026436"
+  },
+  {
+    "order_date": "2025-04-16T00:00:00.000Z",
+    "revenue_paise": "19471446",
+    "running_revenue_paise": "2858497882"
+  },
+  {
+    "order_date": "2025-04-17T00:00:00.000Z",
+    "revenue_paise": "17439515",
+    "running_revenue_paise": "2875937397"
+  },
+  {
+    "order_date": "2025-04-18T00:00:00.000Z",
+    "revenue_paise": "20761742",
+    "running_revenue_paise": "2896699139"
+  },
+  {
+    "order_date": "2025-04-19T00:00:00.000Z",
+    "revenue_paise": "17582352",
+    "running_revenue_paise": "2914281491"
+  },
+  {
+    "order_date": "2025-04-20T00:00:00.000Z",
+    "revenue_paise": "23040403",
+    "running_revenue_paise": "2937321894"
+  },
+  {
+    "order_date": "2025-04-21T00:00:00.000Z",
+    "revenue_paise": "19040997",
+    "running_revenue_paise": "2956362891"
+  },
+  {
+    "order_date": "2025-04-22T00:00:00.000Z",
+    "revenue_paise": "18167792",
+    "running_revenue_paise": "2974530683"
+  },
+  {
+    "order_date": "2025-04-23T00:00:00.000Z",
+    "revenue_paise": "17551490",
+    "running_revenue_paise": "2992082173"
+  },
+  {
+    "order_date": "2025-04-24T00:00:00.000Z",
+    "revenue_paise": "18059684",
+    "running_revenue_paise": "3010141857"
+  },
+  {
+    "order_date": "2025-04-25T00:00:00.000Z",
+    "revenue_paise": "18271124",
+    "running_revenue_paise": "3028412981"
+  },
+  {
+    "order_date": "2025-04-26T00:00:00.000Z",
+    "revenue_paise": "21425336",
+    "running_revenue_paise": "3049838317"
+  },
+  {
+    "order_date": "2025-04-27T00:00:00.000Z",
+    "revenue_paise": "21560255",
+    "running_revenue_paise": "3071398572"
+  },
+  {
+    "order_date": "2025-04-28T00:00:00.000Z",
+    "revenue_paise": "15856234",
+    "running_revenue_paise": "3087254806"
+  },
+  {
+    "order_date": "2025-04-29T00:00:00.000Z",
+    "revenue_paise": "18465805",
+    "running_revenue_paise": "3105720611"
+  },
+  {
+    "order_date": "2025-04-30T00:00:00.000Z",
+    "revenue_paise": "15766267",
+    "running_revenue_paise": "3121486878"
+  },
+  {
+    "order_date": "2025-05-01T00:00:00.000Z",
+    "revenue_paise": "19359113",
+    "running_revenue_paise": "3140845991"
+  },
+  {
+    "order_date": "2025-05-02T00:00:00.000Z",
+    "revenue_paise": "16765981",
+    "running_revenue_paise": "3157611972"
+  },
+  {
+    "order_date": "2025-05-03T00:00:00.000Z",
+    "revenue_paise": "16922103",
+    "running_revenue_paise": "3174534075"
+  },
+  {
+    "order_date": "2025-05-04T00:00:00.000Z",
+    "revenue_paise": "20270620",
+    "running_revenue_paise": "3194804695"
+  },
+  {
+    "order_date": "2025-05-05T00:00:00.000Z",
+    "revenue_paise": "18708091",
+    "running_revenue_paise": "3213512786"
+  },
+  {
+    "order_date": "2025-05-06T00:00:00.000Z",
+    "revenue_paise": "18148370",
+    "running_revenue_paise": "3231661156"
+  },
+  {
+    "order_date": "2025-05-07T00:00:00.000Z",
+    "revenue_paise": "13358411",
+    "running_revenue_paise": "3245019567"
+  },
+  {
+    "order_date": "2025-05-08T00:00:00.000Z",
+    "revenue_paise": "19340251",
+    "running_revenue_paise": "3264359818"
+  },
+  {
+    "order_date": "2025-05-09T00:00:00.000Z",
+    "revenue_paise": "17573274",
+    "running_revenue_paise": "3281933092"
+  },
+  {
+    "order_date": "2025-05-10T00:00:00.000Z",
+    "revenue_paise": "18823952",
+    "running_revenue_paise": "3300757044"
+  },
+  {
+    "order_date": "2025-05-11T00:00:00.000Z",
+    "revenue_paise": "25159268",
+    "running_revenue_paise": "3325916312"
+  },
+  {
+    "order_date": "2025-05-12T00:00:00.000Z",
+    "revenue_paise": "17371002",
+    "running_revenue_paise": "3343287314"
+  },
+  {
+    "order_date": "2025-05-13T00:00:00.000Z",
+    "revenue_paise": "19839155",
+    "running_revenue_paise": "3363126469"
+  },
+  {
+    "order_date": "2025-05-14T00:00:00.000Z",
+    "revenue_paise": "20166862",
+    "running_revenue_paise": "3383293331"
+  },
+  {
+    "order_date": "2025-05-15T00:00:00.000Z",
+    "revenue_paise": "22333037",
+    "running_revenue_paise": "3405626368"
+  },
+  {
+    "order_date": "2025-05-16T00:00:00.000Z",
+    "revenue_paise": "18154470",
+    "running_revenue_paise": "3423780838"
+  },
+  {
+    "order_date": "2025-05-17T00:00:00.000Z",
+    "revenue_paise": "26471851",
+    "running_revenue_paise": "3450252689"
+  },
+  {
+    "order_date": "2025-05-18T00:00:00.000Z",
+    "revenue_paise": "22536059",
+    "running_revenue_paise": "3472788748"
+  },
+  {
+    "order_date": "2025-05-19T00:00:00.000Z",
+    "revenue_paise": "18280821",
+    "running_revenue_paise": "3491069569"
+  },
+  {
+    "order_date": "2025-05-20T00:00:00.000Z",
+    "revenue_paise": "18147660",
+    "running_revenue_paise": "3509217229"
+  },
+  {
+    "order_date": "2025-05-21T00:00:00.000Z",
+    "revenue_paise": "18496940",
+    "running_revenue_paise": "3527714169"
+  },
+  {
+    "order_date": "2025-05-22T00:00:00.000Z",
+    "revenue_paise": "20367065",
+    "running_revenue_paise": "3548081234"
+  },
+  {
+    "order_date": "2025-05-23T00:00:00.000Z",
+    "revenue_paise": "20020665",
+    "running_revenue_paise": "3568101899"
+  },
+  {
+    "order_date": "2025-05-24T00:00:00.000Z",
+    "revenue_paise": "20790642",
+    "running_revenue_paise": "3588892541"
+  },
+  {
+    "order_date": "2025-05-25T00:00:00.000Z",
+    "revenue_paise": "21914263",
+    "running_revenue_paise": "3610806804"
+  },
+  {
+    "order_date": "2025-05-26T00:00:00.000Z",
+    "revenue_paise": "14169492",
+    "running_revenue_paise": "3624976296"
+  },
+  {
+    "order_date": "2025-05-27T00:00:00.000Z",
+    "revenue_paise": "20406709",
+    "running_revenue_paise": "3645383005"
+  },
+  {
+    "order_date": "2025-05-28T00:00:00.000Z",
+    "revenue_paise": "14802100",
+    "running_revenue_paise": "3660185105"
+  },
+  {
+    "order_date": "2025-05-29T00:00:00.000Z",
+    "revenue_paise": "17913307",
+    "running_revenue_paise": "3678098412"
+  },
+  {
+    "order_date": "2025-05-30T00:00:00.000Z",
+    "revenue_paise": "17662538",
+    "running_revenue_paise": "3695760950"
+  },
+  {
+    "order_date": "2025-05-31T00:00:00.000Z",
+    "revenue_paise": "22356535",
+    "running_revenue_paise": "3718117485"
+  },
+  {
+    "order_date": "2025-06-01T00:00:00.000Z",
+    "revenue_paise": "19286755",
+    "running_revenue_paise": "3737404240"
+  },
+  {
+    "order_date": "2025-06-02T00:00:00.000Z",
+    "revenue_paise": "17816836",
+    "running_revenue_paise": "3755221076"
+  },
+  {
+    "order_date": "2025-06-03T00:00:00.000Z",
+    "revenue_paise": "20245072",
+    "running_revenue_paise": "3775466148"
+  },
+  {
+    "order_date": "2025-06-04T00:00:00.000Z",
+    "revenue_paise": "19072071",
+    "running_revenue_paise": "3794538219"
+  },
+  {
+    "order_date": "2025-06-05T00:00:00.000Z",
+    "revenue_paise": "19605490",
+    "running_revenue_paise": "3814143709"
+  },
+  {
+    "order_date": "2025-06-06T00:00:00.000Z",
+    "revenue_paise": "25001214",
+    "running_revenue_paise": "3839144923"
+  },
+  {
+    "order_date": "2025-06-07T00:00:00.000Z",
+    "revenue_paise": "18643738",
+    "running_revenue_paise": "3857788661"
+  },
+  {
+    "order_date": "2025-06-08T00:00:00.000Z",
+    "revenue_paise": "23142330",
+    "running_revenue_paise": "3880930991"
+  },
+  {
+    "order_date": "2025-06-09T00:00:00.000Z",
+    "revenue_paise": "20074742",
+    "running_revenue_paise": "3901005733"
+  },
+  {
+    "order_date": "2025-06-10T00:00:00.000Z",
+    "revenue_paise": "19407230",
+    "running_revenue_paise": "3920412963"
+  },
+  {
+    "order_date": "2025-06-11T00:00:00.000Z",
+    "revenue_paise": "19418609",
+    "running_revenue_paise": "3939831572"
+  },
+  {
+    "order_date": "2025-06-12T00:00:00.000Z",
+    "revenue_paise": "16346767",
+    "running_revenue_paise": "3956178339"
+  },
+  {
+    "order_date": "2025-06-13T00:00:00.000Z",
+    "revenue_paise": "19410850",
+    "running_revenue_paise": "3975589189"
+  },
+  {
+    "order_date": "2025-06-14T00:00:00.000Z",
+    "revenue_paise": "19500955",
+    "running_revenue_paise": "3995090144"
+  },
+  {
+    "order_date": "2025-06-15T00:00:00.000Z",
+    "revenue_paise": "20744415",
+    "running_revenue_paise": "4015834559"
+  },
+  {
+    "order_date": "2025-06-16T00:00:00.000Z",
+    "revenue_paise": "16870026",
+    "running_revenue_paise": "4032704585"
+  },
+  {
+    "order_date": "2025-06-17T00:00:00.000Z",
+    "revenue_paise": "15802784",
+    "running_revenue_paise": "4048507369"
+  },
+  {
+    "order_date": "2025-06-18T00:00:00.000Z",
+    "revenue_paise": "20218689",
+    "running_revenue_paise": "4068726058"
+  },
+  {
+    "order_date": "2025-06-19T00:00:00.000Z",
+    "revenue_paise": "16282269",
+    "running_revenue_paise": "4085008327"
+  },
+  {
+    "order_date": "2025-06-20T00:00:00.000Z",
+    "revenue_paise": "17986647",
+    "running_revenue_paise": "4102994974"
+  },
+  {
+    "order_date": "2025-06-21T00:00:00.000Z",
+    "revenue_paise": "19543402",
+    "running_revenue_paise": "4122538376"
+  },
+  {
+    "order_date": "2025-06-22T00:00:00.000Z",
+    "revenue_paise": "21322288",
+    "running_revenue_paise": "4143860664"
+  },
+  {
+    "order_date": "2025-06-23T00:00:00.000Z",
+    "revenue_paise": "16655558",
+    "running_revenue_paise": "4160516222"
+  },
+  {
+    "order_date": "2025-06-24T00:00:00.000Z",
+    "revenue_paise": "17833325",
+    "running_revenue_paise": "4178349547"
+  },
+  {
+    "order_date": "2025-06-25T00:00:00.000Z",
+    "revenue_paise": "23616037",
+    "running_revenue_paise": "4201965584"
+  },
+  {
+    "order_date": "2025-06-26T00:00:00.000Z",
+    "revenue_paise": "19671237",
+    "running_revenue_paise": "4221636821"
+  },
+  {
+    "order_date": "2025-06-27T00:00:00.000Z",
+    "revenue_paise": "19399226",
+    "running_revenue_paise": "4241036047"
+  },
+  {
+    "order_date": "2025-06-28T00:00:00.000Z",
+    "revenue_paise": "24723561",
+    "running_revenue_paise": "4265759608"
+  },
+  {
+    "order_date": "2025-06-29T00:00:00.000Z",
+    "revenue_paise": "22459310",
+    "running_revenue_paise": "4288218918"
+  },
+  {
+    "order_date": "2025-06-30T00:00:00.000Z",
+    "revenue_paise": "23915098",
+    "running_revenue_paise": "4312134016"
+  },
+  {
+    "order_date": "2025-07-01T00:00:00.000Z",
+    "revenue_paise": "17165388",
+    "running_revenue_paise": "4329299404"
+  },
+  {
+    "order_date": "2025-07-02T00:00:00.000Z",
+    "revenue_paise": "20186468",
+    "running_revenue_paise": "4349485872"
+  },
+  {
+    "order_date": "2025-07-03T00:00:00.000Z",
+    "revenue_paise": "23617688",
+    "running_revenue_paise": "4373103560"
+  },
+  {
+    "order_date": "2025-07-04T00:00:00.000Z",
+    "revenue_paise": "19278095",
+    "running_revenue_paise": "4392381655"
+  },
+  {
+    "order_date": "2025-07-05T00:00:00.000Z",
+    "revenue_paise": "25672778",
+    "running_revenue_paise": "4418054433"
+  },
+  {
+    "order_date": "2025-07-06T00:00:00.000Z",
+    "revenue_paise": "20766611",
+    "running_revenue_paise": "4438821044"
+  },
+  {
+    "order_date": "2025-07-07T00:00:00.000Z",
+    "revenue_paise": "16349725",
+    "running_revenue_paise": "4455170769"
+  },
+  {
+    "order_date": "2025-07-08T00:00:00.000Z",
+    "revenue_paise": "18904354",
+    "running_revenue_paise": "4474075123"
+  },
+  {
+    "order_date": "2025-07-09T00:00:00.000Z",
+    "revenue_paise": "16424267",
+    "running_revenue_paise": "4490499390"
+  },
+  {
+    "order_date": "2025-07-10T00:00:00.000Z",
+    "revenue_paise": "21402869",
+    "running_revenue_paise": "4511902259"
+  },
+  {
+    "order_date": "2025-07-11T00:00:00.000Z",
+    "revenue_paise": "19199266",
+    "running_revenue_paise": "4531101525"
+  },
+  {
+    "order_date": "2025-07-12T00:00:00.000Z",
+    "revenue_paise": "17706326",
+    "running_revenue_paise": "4548807851"
+  },
+  {
+    "order_date": "2025-07-13T00:00:00.000Z",
+    "revenue_paise": "20211179",
+    "running_revenue_paise": "4569019030"
+  },
+  {
+    "order_date": "2025-07-14T00:00:00.000Z",
+    "revenue_paise": "18697120",
+    "running_revenue_paise": "4587716150"
+  },
+  {
+    "order_date": "2025-07-15T00:00:00.000Z",
+    "revenue_paise": "21028955",
+    "running_revenue_paise": "4608745105"
+  },
+  {
+    "order_date": "2025-07-16T00:00:00.000Z",
+    "revenue_paise": "15724428",
+    "running_revenue_paise": "4624469533"
+  },
+  {
+    "order_date": "2025-07-17T00:00:00.000Z",
+    "revenue_paise": "17363402",
+    "running_revenue_paise": "4641832935"
+  },
+  {
+    "order_date": "2025-07-18T00:00:00.000Z",
+    "revenue_paise": "16541270",
+    "running_revenue_paise": "4658374205"
+  },
+  {
+    "order_date": "2025-07-19T00:00:00.000Z",
+    "revenue_paise": "18918445",
+    "running_revenue_paise": "4677292650"
+  },
+  {
+    "order_date": "2025-07-20T00:00:00.000Z",
+    "revenue_paise": "21366683",
+    "running_revenue_paise": "4698659333"
+  },
+  {
+    "order_date": "2025-07-21T00:00:00.000Z",
+    "revenue_paise": "21385444",
+    "running_revenue_paise": "4720044777"
+  },
+  {
+    "order_date": "2025-07-22T00:00:00.000Z",
+    "revenue_paise": "23488645",
+    "running_revenue_paise": "4743533422"
+  },
+  {
+    "order_date": "2025-07-23T00:00:00.000Z",
+    "revenue_paise": "15925874",
+    "running_revenue_paise": "4759459296"
+  },
+  {
+    "order_date": "2025-07-24T00:00:00.000Z",
+    "revenue_paise": "12755453",
+    "running_revenue_paise": "4772214749"
+  },
+  {
+    "order_date": "2025-07-25T00:00:00.000Z",
+    "revenue_paise": "20980593",
+    "running_revenue_paise": "4793195342"
+  },
+  {
+    "order_date": "2025-07-26T00:00:00.000Z",
+    "revenue_paise": "18929623",
+    "running_revenue_paise": "4812124965"
+  },
+  {
+    "order_date": "2025-07-27T00:00:00.000Z",
+    "revenue_paise": "23589025",
+    "running_revenue_paise": "4835713990"
+  },
+  {
+    "order_date": "2025-07-28T00:00:00.000Z",
+    "revenue_paise": "20953795",
+    "running_revenue_paise": "4856667785"
+  },
+  {
+    "order_date": "2025-07-29T00:00:00.000Z",
+    "revenue_paise": "17311148",
+    "running_revenue_paise": "4873978933"
+  },
+  {
+    "order_date": "2025-07-30T00:00:00.000Z",
+    "revenue_paise": "19493060",
+    "running_revenue_paise": "4893471993"
+  },
+  {
+    "order_date": "2025-07-31T00:00:00.000Z",
+    "revenue_paise": "18776567",
+    "running_revenue_paise": "4912248560"
+  },
+  {
+    "order_date": "2025-08-01T00:00:00.000Z",
+    "revenue_paise": "14715363",
+    "running_revenue_paise": "4926963923"
+  },
+  {
+    "order_date": "2025-08-02T00:00:00.000Z",
+    "revenue_paise": "22596584",
+    "running_revenue_paise": "4949560507"
+  },
+  {
+    "order_date": "2025-08-03T00:00:00.000Z",
+    "revenue_paise": "23617873",
+    "running_revenue_paise": "4973178380"
+  },
+  {
+    "order_date": "2025-08-04T00:00:00.000Z",
+    "revenue_paise": "18445854",
+    "running_revenue_paise": "4991624234"
+  },
+  {
+    "order_date": "2025-08-05T00:00:00.000Z",
+    "revenue_paise": "19884028",
+    "running_revenue_paise": "5011508262"
+  },
+  {
+    "order_date": "2025-08-06T00:00:00.000Z",
+    "revenue_paise": "21229036",
+    "running_revenue_paise": "5032737298"
+  },
+  {
+    "order_date": "2025-08-07T00:00:00.000Z",
+    "revenue_paise": "19373575",
+    "running_revenue_paise": "5052110873"
+  },
+  {
+    "order_date": "2025-08-08T00:00:00.000Z",
+    "revenue_paise": "22032115",
+    "running_revenue_paise": "5074142988"
+  },
+  {
+    "order_date": "2025-08-09T00:00:00.000Z",
+    "revenue_paise": "21218472",
+    "running_revenue_paise": "5095361460"
+  },
+  {
+    "order_date": "2025-08-10T00:00:00.000Z",
+    "revenue_paise": "23716824",
+    "running_revenue_paise": "5119078284"
+  },
+  {
+    "order_date": "2025-08-11T00:00:00.000Z",
+    "revenue_paise": "18282123",
+    "running_revenue_paise": "5137360407"
+  },
+  {
+    "order_date": "2025-08-12T00:00:00.000Z",
+    "revenue_paise": "21626028",
+    "running_revenue_paise": "5158986435"
+  },
+  {
+    "order_date": "2025-08-13T00:00:00.000Z",
+    "revenue_paise": "18077589",
+    "running_revenue_paise": "5177064024"
+  },
+  {
+    "order_date": "2025-08-14T00:00:00.000Z",
+    "revenue_paise": "18568273",
+    "running_revenue_paise": "5195632297"
+  },
+  {
+    "order_date": "2025-08-15T00:00:00.000Z",
+    "revenue_paise": "17485798",
+    "running_revenue_paise": "5213118095"
+  },
+  {
+    "order_date": "2025-08-16T00:00:00.000Z",
+    "revenue_paise": "22611730",
+    "running_revenue_paise": "5235729825"
+  },
+  {
+    "order_date": "2025-08-17T00:00:00.000Z",
+    "revenue_paise": "21831853",
+    "running_revenue_paise": "5257561678"
+  },
+  {
+    "order_date": "2025-08-18T00:00:00.000Z",
+    "revenue_paise": "18557112",
+    "running_revenue_paise": "5276118790"
+  },
+  {
+    "order_date": "2025-08-19T00:00:00.000Z",
+    "revenue_paise": "20028398",
+    "running_revenue_paise": "5296147188"
+  },
+  {
+    "order_date": "2025-08-20T00:00:00.000Z",
+    "revenue_paise": "17761809",
+    "running_revenue_paise": "5313908997"
+  },
+  {
+    "order_date": "2025-08-21T00:00:00.000Z",
+    "revenue_paise": "19643512",
+    "running_revenue_paise": "5333552509"
+  },
+  {
+    "order_date": "2025-08-22T00:00:00.000Z",
+    "revenue_paise": "20974585",
+    "running_revenue_paise": "5354527094"
+  },
+  {
+    "order_date": "2025-08-23T00:00:00.000Z",
+    "revenue_paise": "20700194",
+    "running_revenue_paise": "5375227288"
+  },
+  {
+    "order_date": "2025-08-24T00:00:00.000Z",
+    "revenue_paise": "23596360",
+    "running_revenue_paise": "5398823648"
+  },
+  {
+    "order_date": "2025-08-25T00:00:00.000Z",
+    "revenue_paise": "18488846",
+    "running_revenue_paise": "5417312494"
+  },
+  {
+    "order_date": "2025-08-26T00:00:00.000Z",
+    "revenue_paise": "20180356",
+    "running_revenue_paise": "5437492850"
+  },
+  {
+    "order_date": "2025-08-27T00:00:00.000Z",
+    "revenue_paise": "16714218",
+    "running_revenue_paise": "5454207068"
+  },
+  {
+    "order_date": "2025-08-28T00:00:00.000Z",
+    "revenue_paise": "19707232",
+    "running_revenue_paise": "5473914300"
+  },
+  {
+    "order_date": "2025-08-29T00:00:00.000Z",
+    "revenue_paise": "23655479",
+    "running_revenue_paise": "5497569779"
+  },
+  {
+    "order_date": "2025-08-30T00:00:00.000Z",
+    "revenue_paise": "22188628",
+    "running_revenue_paise": "5519758407"
+  },
+  {
+    "order_date": "2025-08-31T00:00:00.000Z",
+    "revenue_paise": "28060962",
+    "running_revenue_paise": "5547819369"
+  },
+  {
+    "order_date": "2025-09-01T00:00:00.000Z",
+    "revenue_paise": "21175268",
+    "running_revenue_paise": "5568994637"
+  },
+  {
+    "order_date": "2025-09-02T00:00:00.000Z",
+    "revenue_paise": "19060109",
+    "running_revenue_paise": "5588054746"
+  },
+  {
+    "order_date": "2025-09-03T00:00:00.000Z",
+    "revenue_paise": "19701080",
+    "running_revenue_paise": "5607755826"
+  },
+  {
+    "order_date": "2025-09-04T00:00:00.000Z",
+    "revenue_paise": "20131608",
+    "running_revenue_paise": "5627887434"
+  },
+  {
+    "order_date": "2025-09-05T00:00:00.000Z",
+    "revenue_paise": "19432084",
+    "running_revenue_paise": "5647319518"
+  },
+  {
+    "order_date": "2025-09-06T00:00:00.000Z",
+    "revenue_paise": "23984674",
+    "running_revenue_paise": "5671304192"
+  },
+  {
+    "order_date": "2025-09-07T00:00:00.000Z",
+    "revenue_paise": "22457490",
+    "running_revenue_paise": "5693761682"
+  },
+  {
+    "order_date": "2025-09-08T00:00:00.000Z",
+    "revenue_paise": "20396492",
+    "running_revenue_paise": "5714158174"
+  },
+  {
+    "order_date": "2025-09-09T00:00:00.000Z",
+    "revenue_paise": "18115212",
+    "running_revenue_paise": "5732273386"
+  },
+  {
+    "order_date": "2025-09-10T00:00:00.000Z",
+    "revenue_paise": "20899642",
+    "running_revenue_paise": "5753173028"
+  },
+  {
+    "order_date": "2025-09-11T00:00:00.000Z",
+    "revenue_paise": "17200535",
+    "running_revenue_paise": "5770373563"
+  },
+  {
+    "order_date": "2025-09-12T00:00:00.000Z",
+    "revenue_paise": "20087610",
+    "running_revenue_paise": "5790461173"
+  },
+  {
+    "order_date": "2025-09-13T00:00:00.000Z",
+    "revenue_paise": "27844084",
+    "running_revenue_paise": "5818305257"
+  },
+  {
+    "order_date": "2025-09-14T00:00:00.000Z",
+    "revenue_paise": "22342536",
+    "running_revenue_paise": "5840647793"
+  },
+  {
+    "order_date": "2025-09-15T00:00:00.000Z",
+    "revenue_paise": "24043606",
+    "running_revenue_paise": "5864691399"
+  },
+  {
+    "order_date": "2025-09-16T00:00:00.000Z",
+    "revenue_paise": "16200054",
+    "running_revenue_paise": "5880891453"
+  },
+  {
+    "order_date": "2025-09-17T00:00:00.000Z",
+    "revenue_paise": "22314466",
+    "running_revenue_paise": "5903205919"
+  },
+  {
+    "order_date": "2025-09-18T00:00:00.000Z",
+    "revenue_paise": "17430871",
+    "running_revenue_paise": "5920636790"
+  },
+  {
+    "order_date": "2025-09-19T00:00:00.000Z",
+    "revenue_paise": "16839132",
+    "running_revenue_paise": "5937475922"
+  },
+  {
+    "order_date": "2025-09-20T00:00:00.000Z",
+    "revenue_paise": "21993050",
+    "running_revenue_paise": "5959468972"
+  },
+  {
+    "order_date": "2025-09-21T00:00:00.000Z",
+    "revenue_paise": "22261616",
+    "running_revenue_paise": "5981730588"
+  },
+  {
+    "order_date": "2025-09-22T00:00:00.000Z",
+    "revenue_paise": "17975075",
+    "running_revenue_paise": "5999705663"
+  },
+  {
+    "order_date": "2025-09-23T00:00:00.000Z",
+    "revenue_paise": "22991780",
+    "running_revenue_paise": "6022697443"
+  },
+  {
+    "order_date": "2025-09-24T00:00:00.000Z",
+    "revenue_paise": "16415264",
+    "running_revenue_paise": "6039112707"
+  },
+  {
+    "order_date": "2025-09-25T00:00:00.000Z",
+    "revenue_paise": "21578736",
+    "running_revenue_paise": "6060691443"
+  },
+  {
+    "order_date": "2025-09-26T00:00:00.000Z",
+    "revenue_paise": "25397077",
+    "running_revenue_paise": "6086088520"
+  },
+  {
+    "order_date": "2025-09-27T00:00:00.000Z",
+    "revenue_paise": "21823224",
+    "running_revenue_paise": "6107911744"
+  },
+  {
+    "order_date": "2025-09-28T00:00:00.000Z",
+    "revenue_paise": "24457448",
+    "running_revenue_paise": "6132369192"
+  },
+  {
+    "order_date": "2025-09-29T00:00:00.000Z",
+    "revenue_paise": "16398775",
+    "running_revenue_paise": "6148767967"
+  },
+  {
+    "order_date": "2025-09-30T00:00:00.000Z",
+    "revenue_paise": "21569082",
+    "running_revenue_paise": "6170337049"
+  },
+  {
+    "order_date": "2025-10-01T00:00:00.000Z",
+    "revenue_paise": "26936584",
+    "running_revenue_paise": "6197273633"
+  },
+  {
+    "order_date": "2025-10-02T00:00:00.000Z",
+    "revenue_paise": "25902488",
+    "running_revenue_paise": "6223176121"
+  },
+  {
+    "order_date": "2025-10-03T00:00:00.000Z",
+    "revenue_paise": "25894742",
+    "running_revenue_paise": "6249070863"
+  },
+  {
+    "order_date": "2025-10-04T00:00:00.000Z",
+    "revenue_paise": "29713578",
+    "running_revenue_paise": "6278784441"
+  },
+  {
+    "order_date": "2025-10-05T00:00:00.000Z",
+    "revenue_paise": "31614367",
+    "running_revenue_paise": "6310398808"
+  },
+  {
+    "order_date": "2025-10-06T00:00:00.000Z",
+    "revenue_paise": "24936905",
+    "running_revenue_paise": "6335335713"
+  },
+  {
+    "order_date": "2025-10-07T00:00:00.000Z",
+    "revenue_paise": "27600199",
+    "running_revenue_paise": "6362935912"
+  },
+  {
+    "order_date": "2025-10-08T00:00:00.000Z",
+    "revenue_paise": "26333441",
+    "running_revenue_paise": "6389269353"
+  },
+  {
+    "order_date": "2025-10-09T00:00:00.000Z",
+    "revenue_paise": "26287632",
+    "running_revenue_paise": "6415556985"
+  },
+  {
+    "order_date": "2025-10-10T00:00:00.000Z",
+    "revenue_paise": "28709526",
+    "running_revenue_paise": "6444266511"
+  },
+  {
+    "order_date": "2025-10-11T00:00:00.000Z",
+    "revenue_paise": "30224463",
+    "running_revenue_paise": "6474490974"
+  },
+  {
+    "order_date": "2025-10-12T00:00:00.000Z",
+    "revenue_paise": "28566104",
+    "running_revenue_paise": "6503057078"
+  },
+  {
+    "order_date": "2025-10-13T00:00:00.000Z",
+    "revenue_paise": "28453697",
+    "running_revenue_paise": "6531510775"
+  },
+  {
+    "order_date": "2025-10-14T00:00:00.000Z",
+    "revenue_paise": "24113959",
+    "running_revenue_paise": "6555624734"
+  },
+  {
+    "order_date": "2025-10-15T00:00:00.000Z",
+    "revenue_paise": "23018717",
+    "running_revenue_paise": "6578643451"
+  },
+  {
+    "order_date": "2025-10-16T00:00:00.000Z",
+    "revenue_paise": "24897647",
+    "running_revenue_paise": "6603541098"
+  },
+  {
+    "order_date": "2025-10-17T00:00:00.000Z",
+    "revenue_paise": "22127974",
+    "running_revenue_paise": "6625669072"
+  },
+  {
+    "order_date": "2025-10-18T00:00:00.000Z",
+    "revenue_paise": "30526911",
+    "running_revenue_paise": "6656195983"
+  },
+  {
+    "order_date": "2025-10-19T00:00:00.000Z",
+    "revenue_paise": "35068800",
+    "running_revenue_paise": "6691264783"
+  },
+  {
+    "order_date": "2025-10-20T00:00:00.000Z",
+    "revenue_paise": "20984914",
+    "running_revenue_paise": "6712249697"
+  },
+  {
+    "order_date": "2025-10-21T00:00:00.000Z",
+    "revenue_paise": "29181937",
+    "running_revenue_paise": "6741431634"
+  },
+  {
+    "order_date": "2025-10-22T00:00:00.000Z",
+    "revenue_paise": "25307621",
+    "running_revenue_paise": "6766739255"
+  },
+  {
+    "order_date": "2025-10-23T00:00:00.000Z",
+    "revenue_paise": "23037642",
+    "running_revenue_paise": "6789776897"
+  },
+  {
+    "order_date": "2025-10-24T00:00:00.000Z",
+    "revenue_paise": "21323492",
+    "running_revenue_paise": "6811100389"
+  },
+  {
+    "order_date": "2025-10-25T00:00:00.000Z",
+    "revenue_paise": "34107987",
+    "running_revenue_paise": "6845208376"
+  },
+  {
+    "order_date": "2025-10-26T00:00:00.000Z",
+    "revenue_paise": "28022958",
+    "running_revenue_paise": "6873231334"
+  },
+  {
+    "order_date": "2025-10-27T00:00:00.000Z",
+    "revenue_paise": "31011431",
+    "running_revenue_paise": "6904242765"
+  },
+  {
+    "order_date": "2025-10-28T00:00:00.000Z",
+    "revenue_paise": "28438037",
+    "running_revenue_paise": "6932680802"
+  },
+  {
+    "order_date": "2025-10-29T00:00:00.000Z",
+    "revenue_paise": "23031296",
+    "running_revenue_paise": "6955712098"
+  },
+  {
+    "order_date": "2025-10-30T00:00:00.000Z",
+    "revenue_paise": "23955495",
+    "running_revenue_paise": "6979667593"
+  },
+  {
+    "order_date": "2025-10-31T00:00:00.000Z",
+    "revenue_paise": "24168919",
+    "running_revenue_paise": "7003836512"
+  },
+  {
+    "order_date": "2025-11-01T00:00:00.000Z",
+    "revenue_paise": "45691125",
+    "running_revenue_paise": "7049527637"
+  },
+  {
+    "order_date": "2025-11-02T00:00:00.000Z",
+    "revenue_paise": "36069678",
+    "running_revenue_paise": "7085597315"
+  },
+  {
+    "order_date": "2025-11-03T00:00:00.000Z",
+    "revenue_paise": "31937172",
+    "running_revenue_paise": "7117534487"
+  },
+  {
+    "order_date": "2025-11-04T00:00:00.000Z",
+    "revenue_paise": "29824802",
+    "running_revenue_paise": "7147359289"
+  },
+  {
+    "order_date": "2025-11-05T00:00:00.000Z",
+    "revenue_paise": "31824540",
+    "running_revenue_paise": "7179183829"
+  },
+  {
+    "order_date": "2025-11-06T00:00:00.000Z",
+    "revenue_paise": "36793823",
+    "running_revenue_paise": "7215977652"
+  },
+  {
+    "order_date": "2025-11-07T00:00:00.000Z",
+    "revenue_paise": "32943155",
+    "running_revenue_paise": "7248920807"
+  },
+  {
+    "order_date": "2025-11-08T00:00:00.000Z",
+    "revenue_paise": "45347689",
+    "running_revenue_paise": "7294268496"
+  },
+  {
+    "order_date": "2025-11-09T00:00:00.000Z",
+    "revenue_paise": "43582443",
+    "running_revenue_paise": "7337850939"
+  },
+  {
+    "order_date": "2025-11-10T00:00:00.000Z",
+    "revenue_paise": "36326408",
+    "running_revenue_paise": "7374177347"
+  },
+  {
+    "order_date": "2025-11-11T00:00:00.000Z",
+    "revenue_paise": "36737658",
+    "running_revenue_paise": "7410915005"
+  },
+  {
+    "order_date": "2025-11-12T00:00:00.000Z",
+    "revenue_paise": "35545656",
+    "running_revenue_paise": "7446460661"
+  },
+  {
+    "order_date": "2025-11-13T00:00:00.000Z",
+    "revenue_paise": "29685528",
+    "running_revenue_paise": "7476146189"
+  },
+  {
+    "order_date": "2025-11-14T00:00:00.000Z",
+    "revenue_paise": "29147801",
+    "running_revenue_paise": "7505293990"
+  },
+  {
+    "order_date": "2025-11-15T00:00:00.000Z",
+    "revenue_paise": "43836256",
+    "running_revenue_paise": "7549130246"
+  },
+  {
+    "order_date": "2025-11-16T00:00:00.000Z",
+    "revenue_paise": "35798361",
+    "running_revenue_paise": "7584928607"
+  },
+  {
+    "order_date": "2025-11-17T00:00:00.000Z",
+    "revenue_paise": "31658907",
+    "running_revenue_paise": "7616587514"
+  },
+  {
+    "order_date": "2025-11-18T00:00:00.000Z",
+    "revenue_paise": "37153836",
+    "running_revenue_paise": "7653741350"
+  },
+  {
+    "order_date": "2025-11-19T00:00:00.000Z",
+    "revenue_paise": "34707861",
+    "running_revenue_paise": "7688449211"
+  },
+  {
+    "order_date": "2025-11-20T00:00:00.000Z",
+    "revenue_paise": "32405458",
+    "running_revenue_paise": "7720854669"
+  },
+  {
+    "order_date": "2025-11-21T00:00:00.000Z",
+    "revenue_paise": "32129826",
+    "running_revenue_paise": "7752984495"
+  },
+  {
+    "order_date": "2025-11-22T00:00:00.000Z",
+    "revenue_paise": "37500238",
+    "running_revenue_paise": "7790484733"
+  },
+  {
+    "order_date": "2025-11-23T00:00:00.000Z",
+    "revenue_paise": "36692935",
+    "running_revenue_paise": "7827177668"
+  },
+  {
+    "order_date": "2025-11-24T00:00:00.000Z",
+    "revenue_paise": "33772720",
+    "running_revenue_paise": "7860950388"
+  },
+  {
+    "order_date": "2025-11-25T00:00:00.000Z",
+    "revenue_paise": "30251229",
+    "running_revenue_paise": "7891201617"
+  },
+  {
+    "order_date": "2025-11-26T00:00:00.000Z",
+    "revenue_paise": "33111978",
+    "running_revenue_paise": "7924313595"
+  },
+  {
+    "order_date": "2025-11-27T00:00:00.000Z",
+    "revenue_paise": "39011544",
+    "running_revenue_paise": "7963325139"
+  },
+  {
+    "order_date": "2025-11-28T00:00:00.000Z",
+    "revenue_paise": "31005299",
+    "running_revenue_paise": "7994330438"
+  },
+  {
+    "order_date": "2025-11-29T00:00:00.000Z",
+    "revenue_paise": "43275166",
+    "running_revenue_paise": "8037605604"
+  },
+  {
+    "order_date": "2025-11-30T00:00:00.000Z",
+    "revenue_paise": "46008491",
+    "running_revenue_paise": "8083614095"
+  },
+  {
+    "order_date": "2025-12-01T00:00:00.000Z",
+    "revenue_paise": "24353591",
+    "running_revenue_paise": "8107967686"
+  },
+  {
+    "order_date": "2025-12-02T00:00:00.000Z",
+    "revenue_paise": "28288320",
+    "running_revenue_paise": "8136256006"
+  },
+  {
+    "order_date": "2025-12-03T00:00:00.000Z",
+    "revenue_paise": "25859919",
+    "running_revenue_paise": "8162115925"
+  },
+  {
+    "order_date": "2025-12-04T00:00:00.000Z",
+    "revenue_paise": "26403644",
+    "running_revenue_paise": "8188519569"
+  },
+  {
+    "order_date": "2025-12-05T00:00:00.000Z",
+    "revenue_paise": "26635241",
+    "running_revenue_paise": "8215154810"
+  },
+  {
+    "order_date": "2025-12-06T00:00:00.000Z",
+    "revenue_paise": "29429132",
+    "running_revenue_paise": "8244583942"
+  },
+  {
+    "order_date": "2025-12-07T00:00:00.000Z",
+    "revenue_paise": "38282760",
+    "running_revenue_paise": "8282866702"
+  },
+  {
+    "order_date": "2025-12-08T00:00:00.000Z",
+    "revenue_paise": "24101434",
+    "running_revenue_paise": "8306968136"
+  },
+  {
+    "order_date": "2025-12-09T00:00:00.000Z",
+    "revenue_paise": "27959163",
+    "running_revenue_paise": "8334927299"
+  },
+  {
+    "order_date": "2025-12-10T00:00:00.000Z",
+    "revenue_paise": "25732480",
+    "running_revenue_paise": "8360659779"
+  },
+  {
+    "order_date": "2025-12-11T00:00:00.000Z",
+    "revenue_paise": "27977275",
+    "running_revenue_paise": "8388637054"
+  },
+  {
+    "order_date": "2025-12-12T00:00:00.000Z",
+    "revenue_paise": "24444326",
+    "running_revenue_paise": "8413081380"
+  },
+  {
+    "order_date": "2025-12-13T00:00:00.000Z",
+    "revenue_paise": "35513000",
+    "running_revenue_paise": "8448594380"
+  },
+  {
+    "order_date": "2025-12-14T00:00:00.000Z",
+    "revenue_paise": "33306811",
+    "running_revenue_paise": "8481901191"
+  },
+  {
+    "order_date": "2025-12-15T00:00:00.000Z",
+    "revenue_paise": "26439236",
+    "running_revenue_paise": "8508340427"
+  },
+  {
+    "order_date": "2025-12-16T00:00:00.000Z",
+    "revenue_paise": "33264770",
+    "running_revenue_paise": "8541605197"
+  },
+  {
+    "order_date": "2025-12-17T00:00:00.000Z",
+    "revenue_paise": "29688872",
+    "running_revenue_paise": "8571294069"
+  },
+  {
+    "order_date": "2025-12-18T00:00:00.000Z",
+    "revenue_paise": "23167269",
+    "running_revenue_paise": "8594461338"
+  },
+  {
+    "order_date": "2025-12-19T00:00:00.000Z",
+    "revenue_paise": "32962282",
+    "running_revenue_paise": "8627423620"
+  },
+  {
+    "order_date": "2025-12-20T00:00:00.000Z",
+    "revenue_paise": "30112832",
+    "running_revenue_paise": "8657536452"
+  },
+  {
+    "order_date": "2025-12-21T00:00:00.000Z",
+    "revenue_paise": "37832560",
+    "running_revenue_paise": "8695369012"
+  },
+  {
+    "order_date": "2025-12-22T00:00:00.000Z",
+    "revenue_paise": "25675768",
+    "running_revenue_paise": "8721044780"
+  },
+  {
+    "order_date": "2025-12-23T00:00:00.000Z",
+    "revenue_paise": "27150076",
+    "running_revenue_paise": "8748194856"
+  },
+  {
+    "order_date": "2025-12-24T00:00:00.000Z",
+    "revenue_paise": "30870402",
+    "running_revenue_paise": "8779065258"
+  },
+  {
+    "order_date": "2025-12-25T00:00:00.000Z",
+    "revenue_paise": "30760158",
+    "running_revenue_paise": "8809825416"
+  },
+  {
+    "order_date": "2025-12-26T00:00:00.000Z",
+    "revenue_paise": "23969763",
+    "running_revenue_paise": "8833795179"
+  },
+  {
+    "order_date": "2025-12-27T00:00:00.000Z",
+    "revenue_paise": "39418203",
+    "running_revenue_paise": "8873213382"
+  },
+  {
+    "order_date": "2025-12-28T00:00:00.000Z",
+    "revenue_paise": "38745990",
+    "running_revenue_paise": "8911959372"
+  },
+  {
+    "order_date": "2025-12-29T00:00:00.000Z",
+    "revenue_paise": "28609090",
+    "running_revenue_paise": "8940568462"
+  },
+  {
+    "order_date": "2025-12-30T00:00:00.000Z",
+    "revenue_paise": "26214732",
+    "running_revenue_paise": "8966783194"
+  },
+  {
+    "order_date": "2025-12-31T00:00:00.000Z",
+    "revenue_paise": "30392809",
+    "running_revenue_paise": "8997176003"
+  },
+  {
+    "order_date": "2026-01-01T00:00:00.000Z",
+    "revenue_paise": "30634255",
+    "running_revenue_paise": "9027810258"
+  },
+  {
+    "order_date": "2026-01-02T00:00:00.000Z",
+    "revenue_paise": "30226622",
+    "running_revenue_paise": "9058036880"
+  },
+  {
+    "order_date": "2026-01-03T00:00:00.000Z",
+    "revenue_paise": "31815754",
+    "running_revenue_paise": "9089852634"
+  },
+  {
+    "order_date": "2026-01-04T00:00:00.000Z",
+    "revenue_paise": "33543938",
+    "running_revenue_paise": "9123396572"
+  },
+  {
+    "order_date": "2026-01-05T00:00:00.000Z",
+    "revenue_paise": "27448788",
+    "running_revenue_paise": "9150845360"
+  },
+  {
+    "order_date": "2026-01-06T00:00:00.000Z",
+    "revenue_paise": "29411208",
+    "running_revenue_paise": "9180256568"
+  },
+  {
+    "order_date": "2026-01-07T00:00:00.000Z",
+    "revenue_paise": "26900551",
+    "running_revenue_paise": "9207157119"
+  },
+  {
+    "order_date": "2026-01-08T00:00:00.000Z",
+    "revenue_paise": "27303352",
+    "running_revenue_paise": "9234460471"
+  },
+  {
+    "order_date": "2026-01-09T00:00:00.000Z",
+    "revenue_paise": "31339404",
+    "running_revenue_paise": "9265799875"
+  },
+  {
+    "order_date": "2026-01-10T00:00:00.000Z",
+    "revenue_paise": "32340849",
+    "running_revenue_paise": "9298140724"
+  },
+  {
+    "order_date": "2026-01-11T00:00:00.000Z",
+    "revenue_paise": "34236385",
+    "running_revenue_paise": "9332377109"
+  },
+  {
+    "order_date": "2026-01-12T00:00:00.000Z",
+    "revenue_paise": "27796153",
+    "running_revenue_paise": "9360173262"
+  },
+  {
+    "order_date": "2026-01-13T00:00:00.000Z",
+    "revenue_paise": "28970251",
+    "running_revenue_paise": "9389143513"
+  },
+  {
+    "order_date": "2026-01-14T00:00:00.000Z",
+    "revenue_paise": "28569862",
+    "running_revenue_paise": "9417713375"
+  },
+  {
+    "order_date": "2026-01-15T00:00:00.000Z",
+    "revenue_paise": "29042865",
+    "running_revenue_paise": "9446756240"
+  },
+  {
+    "order_date": "2026-01-16T00:00:00.000Z",
+    "revenue_paise": "24609303",
+    "running_revenue_paise": "9471365543"
+  },
+  {
+    "order_date": "2026-01-17T00:00:00.000Z",
+    "revenue_paise": "40480843",
+    "running_revenue_paise": "9511846386"
+  },
+  {
+    "order_date": "2026-01-18T00:00:00.000Z",
+    "revenue_paise": "33755052",
+    "running_revenue_paise": "9545601438"
+  },
+  {
+    "order_date": "2026-01-19T00:00:00.000Z",
+    "revenue_paise": "30553094",
+    "running_revenue_paise": "9576154532"
+  },
+  {
+    "order_date": "2026-01-20T00:00:00.000Z",
+    "revenue_paise": "23035714",
+    "running_revenue_paise": "9599190246"
+  },
+  {
+    "order_date": "2026-01-21T00:00:00.000Z",
+    "revenue_paise": "31168644",
+    "running_revenue_paise": "9630358890"
+  },
+  {
+    "order_date": "2026-01-22T00:00:00.000Z",
+    "revenue_paise": "27422106",
+    "running_revenue_paise": "9657780996"
+  },
+  {
+    "order_date": "2026-01-23T00:00:00.000Z",
+    "revenue_paise": "29133721",
+    "running_revenue_paise": "9686914717"
+  },
+  {
+    "order_date": "2026-01-24T00:00:00.000Z",
+    "revenue_paise": "38428544",
+    "running_revenue_paise": "9725343261"
+  },
+  {
+    "order_date": "2026-01-25T00:00:00.000Z",
+    "revenue_paise": "32158205",
+    "running_revenue_paise": "9757501466"
+  },
+  {
+    "order_date": "2026-01-26T00:00:00.000Z",
+    "revenue_paise": "28771140",
+    "running_revenue_paise": "9786272606"
+  },
+  {
+    "order_date": "2026-01-27T00:00:00.000Z",
+    "revenue_paise": "27550195",
+    "running_revenue_paise": "9813822801"
+  },
+  {
+    "order_date": "2026-01-28T00:00:00.000Z",
+    "revenue_paise": "30583667",
+    "running_revenue_paise": "9844406468"
+  },
+  {
+    "order_date": "2026-01-29T00:00:00.000Z",
+    "revenue_paise": "27077692",
+    "running_revenue_paise": "9871484160"
+  },
+  {
+    "order_date": "2026-01-30T00:00:00.000Z",
+    "revenue_paise": "28206382",
+    "running_revenue_paise": "9899690542"
+  },
+  {
+    "order_date": "2026-01-31T00:00:00.000Z",
+    "revenue_paise": "35517074",
+    "running_revenue_paise": "9935207616"
+  },
+  {
+    "order_date": "2026-02-01T00:00:00.000Z",
+    "revenue_paise": "37125540",
+    "running_revenue_paise": "9972333156"
+  },
+  {
+    "order_date": "2026-02-02T00:00:00.000Z",
+    "revenue_paise": "32932289",
+    "running_revenue_paise": "10005265445"
+  },
+  {
+    "order_date": "2026-02-03T00:00:00.000Z",
+    "revenue_paise": "34274171",
+    "running_revenue_paise": "10039539616"
+  },
+  {
+    "order_date": "2026-02-04T00:00:00.000Z",
+    "revenue_paise": "33096838",
+    "running_revenue_paise": "10072636454"
+  },
+  {
+    "order_date": "2026-02-05T00:00:00.000Z",
+    "revenue_paise": "30071782",
+    "running_revenue_paise": "10102708236"
+  },
+  {
+    "order_date": "2026-02-06T00:00:00.000Z",
+    "revenue_paise": "29828369",
+    "running_revenue_paise": "10132536605"
+  },
+  {
+    "order_date": "2026-02-07T00:00:00.000Z",
+    "revenue_paise": "36392552",
+    "running_revenue_paise": "10168929157"
+  },
+  {
+    "order_date": "2026-02-08T00:00:00.000Z",
+    "revenue_paise": "34770347",
+    "running_revenue_paise": "10203699504"
+  },
+  {
+    "order_date": "2026-02-09T00:00:00.000Z",
+    "revenue_paise": "37708588",
+    "running_revenue_paise": "10241408092"
+  },
+  {
+    "order_date": "2026-02-10T00:00:00.000Z",
+    "revenue_paise": "31112373",
+    "running_revenue_paise": "10272520465"
+  },
+  {
+    "order_date": "2026-02-11T00:00:00.000Z",
+    "revenue_paise": "29622440",
+    "running_revenue_paise": "10302142905"
+  },
+  {
+    "order_date": "2026-02-12T00:00:00.000Z",
+    "revenue_paise": "30963652",
+    "running_revenue_paise": "10333106557"
+  },
+  {
+    "order_date": "2026-02-13T00:00:00.000Z",
+    "revenue_paise": "26011168",
+    "running_revenue_paise": "10359117725"
+  },
+  {
+    "order_date": "2026-02-14T00:00:00.000Z",
+    "revenue_paise": "31242567",
+    "running_revenue_paise": "10390360292"
+  },
+  {
+    "order_date": "2026-02-15T00:00:00.000Z",
+    "revenue_paise": "30612265",
+    "running_revenue_paise": "10420972557"
+  },
+  {
+    "order_date": "2026-02-16T00:00:00.000Z",
+    "revenue_paise": "30622353",
+    "running_revenue_paise": "10451594910"
+  },
+  {
+    "order_date": "2026-02-17T00:00:00.000Z",
+    "revenue_paise": "31777594",
+    "running_revenue_paise": "10483372504"
+  },
+  {
+    "order_date": "2026-02-18T00:00:00.000Z",
+    "revenue_paise": "29764610",
+    "running_revenue_paise": "10513137114"
+  },
+  {
+    "order_date": "2026-02-19T00:00:00.000Z",
+    "revenue_paise": "28197568",
+    "running_revenue_paise": "10541334682"
+  },
+  {
+    "order_date": "2026-02-20T00:00:00.000Z",
+    "revenue_paise": "29607862",
+    "running_revenue_paise": "10570942544"
+  },
+  {
+    "order_date": "2026-02-21T00:00:00.000Z",
+    "revenue_paise": "29077618",
+    "running_revenue_paise": "10600020162"
+  },
+  {
+    "order_date": "2026-02-22T00:00:00.000Z",
+    "revenue_paise": "36620526",
+    "running_revenue_paise": "10636640688"
+  },
+  {
+    "order_date": "2026-02-23T00:00:00.000Z",
+    "revenue_paise": "22761241",
+    "running_revenue_paise": "10659401929"
+  },
+  {
+    "order_date": "2026-02-24T00:00:00.000Z",
+    "revenue_paise": "25530981",
+    "running_revenue_paise": "10684932910"
+  },
+  {
+    "order_date": "2026-02-25T00:00:00.000Z",
+    "revenue_paise": "31907134",
+    "running_revenue_paise": "10716840044"
+  },
+  {
+    "order_date": "2026-02-26T00:00:00.000Z",
+    "revenue_paise": "28511143",
+    "running_revenue_paise": "10745351187"
+  },
+  {
+    "order_date": "2026-02-27T00:00:00.000Z",
+    "revenue_paise": "33082038",
+    "running_revenue_paise": "10778433225"
+  },
+  {
+    "order_date": "2026-02-28T00:00:00.000Z",
+    "revenue_paise": "33610116",
+    "running_revenue_paise": "10812043341"
+  },
+  {
+    "order_date": "2026-03-01T00:00:00.000Z",
+    "revenue_paise": "25797965",
+    "running_revenue_paise": "10837841306"
+  },
+  {
+    "order_date": "2026-03-02T00:00:00.000Z",
+    "revenue_paise": "21235729",
+    "running_revenue_paise": "10859077035"
+  },
+  {
+    "order_date": "2026-03-03T00:00:00.000Z",
+    "revenue_paise": "25920368",
+    "running_revenue_paise": "10884997403"
+  },
+  {
+    "order_date": "2026-03-04T00:00:00.000Z",
+    "revenue_paise": "21258439",
+    "running_revenue_paise": "10906255842"
+  },
+  {
+    "order_date": "2026-03-05T00:00:00.000Z",
+    "revenue_paise": "16559995",
+    "running_revenue_paise": "10922815837"
+  },
+  {
+    "order_date": "2026-03-06T00:00:00.000Z",
+    "revenue_paise": "27438498",
+    "running_revenue_paise": "10950254335"
+  },
+  {
+    "order_date": "2026-03-07T00:00:00.000Z",
+    "revenue_paise": "29659076",
+    "running_revenue_paise": "10979913411"
+  },
+  {
+    "order_date": "2026-03-08T00:00:00.000Z",
+    "revenue_paise": "25027739",
+    "running_revenue_paise": "11004941150"
+  },
+  {
+    "order_date": "2026-03-09T00:00:00.000Z",
+    "revenue_paise": "22055637",
+    "running_revenue_paise": "11026996787"
+  },
+  {
+    "order_date": "2026-03-10T00:00:00.000Z",
+    "revenue_paise": "26158057",
+    "running_revenue_paise": "11053154844"
+  },
+  {
+    "order_date": "2026-03-11T00:00:00.000Z",
+    "revenue_paise": "25570008",
+    "running_revenue_paise": "11078724852"
+  },
+  {
+    "order_date": "2026-03-12T00:00:00.000Z",
+    "revenue_paise": "21174596",
+    "running_revenue_paise": "11099899448"
+  },
+  {
+    "order_date": "2026-03-13T00:00:00.000Z",
+    "revenue_paise": "24758052",
+    "running_revenue_paise": "11124657500"
+  },
+  {
+    "order_date": "2026-03-14T00:00:00.000Z",
+    "revenue_paise": "23100641",
+    "running_revenue_paise": "11147758141"
+  },
+  {
+    "order_date": "2026-03-15T00:00:00.000Z",
+    "revenue_paise": "25372343",
+    "running_revenue_paise": "11173130484"
+  },
+  {
+    "order_date": "2026-03-16T00:00:00.000Z",
+    "revenue_paise": "22126900",
+    "running_revenue_paise": "11195257384"
+  },
+  {
+    "order_date": "2026-03-17T00:00:00.000Z",
+    "revenue_paise": "23974372",
+    "running_revenue_paise": "11219231756"
+  },
+  {
+    "order_date": "2026-03-18T00:00:00.000Z",
+    "revenue_paise": "27270232",
+    "running_revenue_paise": "11246501988"
+  },
+  {
+    "order_date": "2026-03-19T00:00:00.000Z",
+    "revenue_paise": "21481531",
+    "running_revenue_paise": "11267983519"
+  },
+  {
+    "order_date": "2026-03-20T00:00:00.000Z",
+    "revenue_paise": "21164396",
+    "running_revenue_paise": "11289147915"
+  },
+  {
+    "order_date": "2026-03-21T00:00:00.000Z",
+    "revenue_paise": "29010925",
+    "running_revenue_paise": "11318158840"
+  },
+  {
+    "order_date": "2026-03-22T00:00:00.000Z",
+    "revenue_paise": "27754701",
+    "running_revenue_paise": "11345913541"
+  },
+  {
+    "order_date": "2026-03-23T00:00:00.000Z",
+    "revenue_paise": "21431521",
+    "running_revenue_paise": "11367345062"
+  },
+  {
+    "order_date": "2026-03-24T00:00:00.000Z",
+    "revenue_paise": "18773241",
+    "running_revenue_paise": "11386118303"
+  },
+  {
+    "order_date": "2026-03-25T00:00:00.000Z",
+    "revenue_paise": "19063540",
+    "running_revenue_paise": "11405181843"
+  },
+  {
+    "order_date": "2026-03-26T00:00:00.000Z",
+    "revenue_paise": "20062280",
+    "running_revenue_paise": "11425244123"
+  },
+  {
+    "order_date": "2026-03-27T00:00:00.000Z",
+    "revenue_paise": "18747634",
+    "running_revenue_paise": "11443991757"
+  },
+  {
+    "order_date": "2026-03-28T00:00:00.000Z",
+    "revenue_paise": "27449413",
+    "running_revenue_paise": "11471441170"
+  },
+  {
+    "order_date": "2026-03-29T00:00:00.000Z",
+    "revenue_paise": "24897157",
+    "running_revenue_paise": "11496338327"
+  },
+  {
+    "order_date": "2026-03-30T00:00:00.000Z",
+    "revenue_paise": "17789044",
+    "running_revenue_paise": "11514127371"
+  },
+  {
+    "order_date": "2026-03-31T00:00:00.000Z",
+    "revenue_paise": "23194266",
+    "running_revenue_paise": "11537321637"
+  },
+  {
+    "order_date": "2026-04-01T00:00:00.000Z",
+    "revenue_paise": "20628622",
+    "running_revenue_paise": "11557950259"
+  },
+  {
+    "order_date": "2026-04-02T00:00:00.000Z",
+    "revenue_paise": "21914692",
+    "running_revenue_paise": "11579864951"
+  },
+  {
+    "order_date": "2026-04-03T00:00:00.000Z",
+    "revenue_paise": "22899123",
+    "running_revenue_paise": "11602764074"
+  },
+  {
+    "order_date": "2026-04-04T00:00:00.000Z",
+    "revenue_paise": "24396741",
+    "running_revenue_paise": "11627160815"
+  },
+  {
+    "order_date": "2026-04-05T00:00:00.000Z",
+    "revenue_paise": "24887857",
+    "running_revenue_paise": "11652048672"
+  },
+  {
+    "order_date": "2026-04-06T00:00:00.000Z",
+    "revenue_paise": "22946133",
+    "running_revenue_paise": "11674994805"
+  },
+  {
+    "order_date": "2026-04-07T00:00:00.000Z",
+    "revenue_paise": "20463440",
+    "running_revenue_paise": "11695458245"
+  },
+  {
+    "order_date": "2026-04-08T00:00:00.000Z",
+    "revenue_paise": "22595162",
+    "running_revenue_paise": "11718053407"
+  },
+  {
+    "order_date": "2026-04-09T00:00:00.000Z",
+    "revenue_paise": "23226702",
+    "running_revenue_paise": "11741280109"
+  },
+  {
+    "order_date": "2026-04-10T00:00:00.000Z",
+    "revenue_paise": "24103392",
+    "running_revenue_paise": "11765383501"
+  },
+  {
+    "order_date": "2026-04-11T00:00:00.000Z",
+    "revenue_paise": "27708060",
+    "running_revenue_paise": "11793091561"
+  },
+  {
+    "order_date": "2026-04-12T00:00:00.000Z",
+    "revenue_paise": "27723909",
+    "running_revenue_paise": "11820815470"
+  },
+  {
+    "order_date": "2026-04-13T00:00:00.000Z",
+    "revenue_paise": "29850188",
+    "running_revenue_paise": "11850665658"
+  },
+  {
+    "order_date": "2026-04-14T00:00:00.000Z",
+    "revenue_paise": "21026911",
+    "running_revenue_paise": "11871692569"
+  },
+  {
+    "order_date": "2026-04-15T00:00:00.000Z",
+    "revenue_paise": "22368307",
+    "running_revenue_paise": "11894060876"
+  },
+  {
+    "order_date": "2026-04-16T00:00:00.000Z",
+    "revenue_paise": "17746490",
+    "running_revenue_paise": "11911807366"
+  },
+  {
+    "order_date": "2026-04-17T00:00:00.000Z",
+    "revenue_paise": "18482733",
+    "running_revenue_paise": "11930290099"
+  },
+  {
+    "order_date": "2026-04-18T00:00:00.000Z",
+    "revenue_paise": "25049156",
+    "running_revenue_paise": "11955339255"
+  },
+  {
+    "order_date": "2026-04-19T00:00:00.000Z",
+    "revenue_paise": "22999759",
+    "running_revenue_paise": "11978339014"
+  },
+  {
+    "order_date": "2026-04-20T00:00:00.000Z",
+    "revenue_paise": "20447380",
+    "running_revenue_paise": "11998786394"
+  },
+  {
+    "order_date": "2026-04-21T00:00:00.000Z",
+    "revenue_paise": "26804470",
+    "running_revenue_paise": "12025590864"
+  },
+  {
+    "order_date": "2026-04-22T00:00:00.000Z",
+    "revenue_paise": "22085277",
+    "running_revenue_paise": "12047676141"
+  },
+  {
+    "order_date": "2026-04-23T00:00:00.000Z",
+    "revenue_paise": "19578544",
+    "running_revenue_paise": "12067254685"
+  },
+  {
+    "order_date": "2026-04-24T00:00:00.000Z",
+    "revenue_paise": "23147645",
+    "running_revenue_paise": "12090402330"
+  },
+  {
+    "order_date": "2026-04-25T00:00:00.000Z",
+    "revenue_paise": "26625588",
+    "running_revenue_paise": "12117027918"
+  },
+  {
+    "order_date": "2026-04-26T00:00:00.000Z",
+    "revenue_paise": "25006441",
+    "running_revenue_paise": "12142034359"
+  },
+  {
+    "order_date": "2026-04-27T00:00:00.000Z",
+    "revenue_paise": "22175568",
+    "running_revenue_paise": "12164209927"
+  },
+  {
+    "order_date": "2026-04-28T00:00:00.000Z",
+    "revenue_paise": "18757267",
+    "running_revenue_paise": "12182967194"
+  },
+  {
+    "order_date": "2026-04-29T00:00:00.000Z",
+    "revenue_paise": "19725201",
+    "running_revenue_paise": "12202692395"
+  },
+  {
+    "order_date": "2026-04-30T00:00:00.000Z",
+    "revenue_paise": "24541501",
+    "running_revenue_paise": "12227233896"
+  },
+  {
+    "order_date": "2026-05-01T00:00:00.000Z",
+    "revenue_paise": "24987083",
+    "running_revenue_paise": "12252220979"
+  },
+  {
+    "order_date": "2026-05-02T00:00:00.000Z",
+    "revenue_paise": "29767098",
+    "running_revenue_paise": "12281988077"
+  },
+  {
+    "order_date": "2026-05-03T00:00:00.000Z",
+    "revenue_paise": "23026574",
+    "running_revenue_paise": "12305014651"
+  },
+  {
+    "order_date": "2026-05-04T00:00:00.000Z",
+    "revenue_paise": "26780600",
+    "running_revenue_paise": "12331795251"
+  },
+  {
+    "order_date": "2026-05-05T00:00:00.000Z",
+    "revenue_paise": "23540140",
+    "running_revenue_paise": "12355335391"
+  },
+  {
+    "order_date": "2026-05-06T00:00:00.000Z",
+    "revenue_paise": "21664048",
+    "running_revenue_paise": "12376999439"
+  },
+  {
+    "order_date": "2026-05-07T00:00:00.000Z",
+    "revenue_paise": "25117206",
+    "running_revenue_paise": "12402116645"
+  },
+  {
+    "order_date": "2026-05-08T00:00:00.000Z",
+    "revenue_paise": "25072614",
+    "running_revenue_paise": "12427189259"
+  },
+  {
+    "order_date": "2026-05-09T00:00:00.000Z",
+    "revenue_paise": "32439012",
+    "running_revenue_paise": "12459628271"
+  },
+  {
+    "order_date": "2026-05-10T00:00:00.000Z",
+    "revenue_paise": "28848815",
+    "running_revenue_paise": "12488477086"
+  },
+  {
+    "order_date": "2026-05-11T00:00:00.000Z",
+    "revenue_paise": "21070223",
+    "running_revenue_paise": "12509547309"
+  },
+  {
+    "order_date": "2026-05-12T00:00:00.000Z",
+    "revenue_paise": "24392182",
+    "running_revenue_paise": "12533939491"
+  },
+  {
+    "order_date": "2026-05-13T00:00:00.000Z",
+    "revenue_paise": "24668338",
+    "running_revenue_paise": "12558607829"
+  },
+  {
+    "order_date": "2026-05-14T00:00:00.000Z",
+    "revenue_paise": "21847648",
+    "running_revenue_paise": "12580455477"
+  },
+  {
+    "order_date": "2026-05-15T00:00:00.000Z",
+    "revenue_paise": "23608447",
+    "running_revenue_paise": "12604063924"
+  },
+  {
+    "order_date": "2026-05-16T00:00:00.000Z",
+    "revenue_paise": "27142717",
+    "running_revenue_paise": "12631206641"
+  },
+  {
+    "order_date": "2026-05-17T00:00:00.000Z",
+    "revenue_paise": "20946967",
+    "running_revenue_paise": "12652153608"
+  },
+  {
+    "order_date": "2026-05-18T00:00:00.000Z",
+    "revenue_paise": "22933371",
+    "running_revenue_paise": "12675086979"
+  },
+  {
+    "order_date": "2026-05-19T00:00:00.000Z",
+    "revenue_paise": "25987483",
+    "running_revenue_paise": "12701074462"
+  },
+  {
+    "order_date": "2026-05-20T00:00:00.000Z",
+    "revenue_paise": "21361570",
+    "running_revenue_paise": "12722436032"
+  },
+  {
+    "order_date": "2026-05-21T00:00:00.000Z",
+    "revenue_paise": "22533215",
+    "running_revenue_paise": "12744969247"
+  },
+  {
+    "order_date": "2026-05-22T00:00:00.000Z",
+    "revenue_paise": "25152778",
+    "running_revenue_paise": "12770122025"
+  },
+  {
+    "order_date": "2026-05-23T00:00:00.000Z",
+    "revenue_paise": "22828788",
+    "running_revenue_paise": "12792950813"
+  },
+  {
+    "order_date": "2026-05-24T00:00:00.000Z",
+    "revenue_paise": "25820175",
+    "running_revenue_paise": "12818770988"
+  },
+  {
+    "order_date": "2026-05-25T00:00:00.000Z",
+    "revenue_paise": "26095483",
+    "running_revenue_paise": "12844866471"
+  },
+  {
+    "order_date": "2026-05-26T00:00:00.000Z",
+    "revenue_paise": "25151659",
+    "running_revenue_paise": "12870018130"
+  },
+  {
+    "order_date": "2026-05-27T00:00:00.000Z",
+    "revenue_paise": "21457296",
+    "running_revenue_paise": "12891475426"
+  },
+  {
+    "order_date": "2026-05-28T00:00:00.000Z",
+    "revenue_paise": "19212807",
+    "running_revenue_paise": "12910688233"
+  },
+  {
+    "order_date": "2026-05-29T00:00:00.000Z",
+    "revenue_paise": "24476200",
+    "running_revenue_paise": "12935164433"
+  },
+  {
+    "order_date": "2026-05-30T00:00:00.000Z",
+    "revenue_paise": "22900770",
+    "running_revenue_paise": "12958065203"
+  },
+  {
+    "order_date": "2026-05-31T00:00:00.000Z",
+    "revenue_paise": "24032254",
+    "running_revenue_paise": "12982097457"
+  },
+  {
+    "order_date": "2026-06-01T00:00:00.000Z",
+    "revenue_paise": "23976925",
+    "running_revenue_paise": "13006074382"
+  },
+  {
+    "order_date": "2026-06-02T00:00:00.000Z",
+    "revenue_paise": "22536415",
+    "running_revenue_paise": "13028610797"
+  },
+  {
+    "order_date": "2026-06-03T00:00:00.000Z",
+    "revenue_paise": "22229129",
+    "running_revenue_paise": "13050839926"
+  },
+  {
+    "order_date": "2026-06-04T00:00:00.000Z",
+    "revenue_paise": "22370927",
+    "running_revenue_paise": "13073210853"
+  },
+  {
+    "order_date": "2026-06-05T00:00:00.000Z",
+    "revenue_paise": "21122844",
+    "running_revenue_paise": "13094333697"
+  },
+  {
+    "order_date": "2026-06-06T00:00:00.000Z",
+    "revenue_paise": "25681863",
+    "running_revenue_paise": "13120015560"
+  },
+  {
+    "order_date": "2026-06-07T00:00:00.000Z",
+    "revenue_paise": "21617137",
+    "running_revenue_paise": "13141632697"
+  },
+  {
+    "order_date": "2026-06-08T00:00:00.000Z",
+    "revenue_paise": "22964478",
+    "running_revenue_paise": "13164597175"
+  },
+  {
+    "order_date": "2026-06-09T00:00:00.000Z",
+    "revenue_paise": "22690920",
+    "running_revenue_paise": "13187288095"
+  },
+  {
+    "order_date": "2026-06-10T00:00:00.000Z",
+    "revenue_paise": "18607777",
+    "running_revenue_paise": "13205895872"
+  },
+  {
+    "order_date": "2026-06-11T00:00:00.000Z",
+    "revenue_paise": "15276088",
+    "running_revenue_paise": "13221171960"
+  },
+  {
+    "order_date": "2026-06-12T00:00:00.000Z",
+    "revenue_paise": "21586992",
+    "running_revenue_paise": "13242758952"
+  },
+  {
+    "order_date": "2026-06-13T00:00:00.000Z",
+    "revenue_paise": "22278861",
+    "running_revenue_paise": "13265037813"
+  },
+  {
+    "order_date": "2026-06-14T00:00:00.000Z",
+    "revenue_paise": "27383813",
+    "running_revenue_paise": "13292421626"
+  },
+  {
+    "order_date": "2026-06-15T00:00:00.000Z",
+    "revenue_paise": "24652787",
+    "running_revenue_paise": "13317074413"
+  },
+  {
+    "order_date": "2026-06-16T00:00:00.000Z",
+    "revenue_paise": "15516164",
+    "running_revenue_paise": "13332590577"
+  },
+  {
+    "order_date": "2026-06-17T00:00:00.000Z",
+    "revenue_paise": "20664176",
+    "running_revenue_paise": "13353254753"
+  },
+  {
+    "order_date": "2026-06-18T00:00:00.000Z",
+    "revenue_paise": "23228470",
+    "running_revenue_paise": "13376483223"
+  },
+  {
+    "order_date": "2026-06-19T00:00:00.000Z",
+    "revenue_paise": "22818463",
+    "running_revenue_paise": "13399301686"
+  },
+  {
+    "order_date": "2026-06-20T00:00:00.000Z",
+    "revenue_paise": "27363861",
+    "running_revenue_paise": "13426665547"
+  },
+  {
+    "order_date": "2026-06-21T00:00:00.000Z",
+    "revenue_paise": "22914003",
+    "running_revenue_paise": "13449579550"
+  },
+  {
+    "order_date": "2026-06-22T00:00:00.000Z",
+    "revenue_paise": "21303941",
+    "running_revenue_paise": "13470883491"
+  },
+  {
+    "order_date": "2026-06-23T00:00:00.000Z",
+    "revenue_paise": "21224736",
+    "running_revenue_paise": "13492108227"
+  },
+  {
+    "order_date": "2026-06-24T00:00:00.000Z",
+    "revenue_paise": "24328803",
+    "running_revenue_paise": "13516437030"
+  },
+  {
+    "order_date": "2026-06-25T00:00:00.000Z",
+    "revenue_paise": "21685141",
+    "running_revenue_paise": "13538122171"
+  },
+  {
+    "order_date": "2026-06-26T00:00:00.000Z",
+    "revenue_paise": "20164786",
+    "running_revenue_paise": "13558286957"
+  },
+  {
+    "order_date": "2026-06-27T00:00:00.000Z",
+    "revenue_paise": "24130209",
+    "running_revenue_paise": "13582417166"
+  },
+  {
+    "order_date": "2026-06-28T00:00:00.000Z",
+    "revenue_paise": "27411203",
+    "running_revenue_paise": "13609828369"
+  },
+  {
+    "order_date": "2026-06-29T00:00:00.000Z",
+    "revenue_paise": "23744972",
+    "running_revenue_paise": "13633573341"
+  },
+  {
+    "order_date": "2026-06-30T00:00:00.000Z",
+    "revenue_paise": "19136471",
+    "running_revenue_paise": "13652709812"
+  },
+  {
+    "order_date": "2026-07-01T00:00:00.000Z",
+    "revenue_paise": "21368144",
+    "running_revenue_paise": "13674077956"
+  },
+  {
+    "order_date": "2026-07-02T00:00:00.000Z",
+    "revenue_paise": "24659080",
+    "running_revenue_paise": "13698737036"
+  },
+  {
+    "order_date": "2026-07-03T00:00:00.000Z",
+    "revenue_paise": "20686602",
+    "running_revenue_paise": "13719423638"
+  },
+  {
+    "order_date": "2026-07-04T00:00:00.000Z",
+    "revenue_paise": "26652353",
+    "running_revenue_paise": "13746075991"
+  },
+  {
+    "order_date": "2026-07-05T00:00:00.000Z",
+    "revenue_paise": "24675581",
+    "running_revenue_paise": "13770751572"
+  },
+  {
+    "order_date": "2026-07-06T00:00:00.000Z",
+    "revenue_paise": "21247212",
+    "running_revenue_paise": "13791998784"
+  },
+  {
+    "order_date": "2026-07-07T00:00:00.000Z",
+    "revenue_paise": "19141556",
+    "running_revenue_paise": "13811140340"
+  },
+  {
+    "order_date": "2026-07-08T00:00:00.000Z",
+    "revenue_paise": "21455283",
+    "running_revenue_paise": "13832595623"
+  },
+  {
+    "order_date": "2026-07-09T00:00:00.000Z",
+    "revenue_paise": "24530784",
+    "running_revenue_paise": "13857126407"
+  },
+  {
+    "order_date": "2026-07-10T00:00:00.000Z",
+    "revenue_paise": "24579167",
+    "running_revenue_paise": "13881705574"
+  },
+  {
+    "order_date": "2026-07-11T00:00:00.000Z",
+    "revenue_paise": "25011619",
+    "running_revenue_paise": "13906717193"
+  },
+  {
+    "order_date": "2026-07-12T00:00:00.000Z",
+    "revenue_paise": "31235169",
+    "running_revenue_paise": "13937952362"
+  },
+  {
+    "order_date": "2026-07-13T00:00:00.000Z",
+    "revenue_paise": "22315555",
+    "running_revenue_paise": "13960267917"
+  },
+  {
+    "order_date": "2026-07-14T00:00:00.000Z",
+    "revenue_paise": "24337519",
+    "running_revenue_paise": "13984605436"
+  },
+  {
+    "order_date": "2026-07-15T00:00:00.000Z",
+    "revenue_paise": "22031062",
+    "running_revenue_paise": "14006636498"
+  },
+  {
+    "order_date": "2026-07-16T00:00:00.000Z",
+    "revenue_paise": "23983736",
+    "running_revenue_paise": "14030620234"
+  },
+  {
+    "order_date": "2026-07-17T00:00:00.000Z",
+    "revenue_paise": "24503359",
+    "running_revenue_paise": "14055123593"
+  },
+  {
+    "order_date": "2026-07-18T00:00:00.000Z",
+    "revenue_paise": "24508837",
+    "running_revenue_paise": "14079632430"
+  },
+  {
+    "order_date": "2026-07-19T00:00:00.000Z",
+    "revenue_paise": "24964936",
+    "running_revenue_paise": "14104597366"
+  },
+  {
+    "order_date": "2026-07-20T00:00:00.000Z",
+    "revenue_paise": "21296841",
+    "running_revenue_paise": "14125894207"
+  },
+  {
+    "order_date": "2026-07-21T00:00:00.000Z",
+    "revenue_paise": "22997724",
+    "running_revenue_paise": "14148891931"
+  },
+  {
+    "order_date": "2026-07-22T00:00:00.000Z",
+    "revenue_paise": "22569046",
+    "running_revenue_paise": "14171460977"
+  },
+  {
+    "order_date": "2026-07-23T00:00:00.000Z",
+    "revenue_paise": "24852595",
+    "running_revenue_paise": "14196313572"
+  },
+  {
+    "order_date": "2026-07-24T00:00:00.000Z",
+    "revenue_paise": "25749103",
+    "running_revenue_paise": "14222062675"
+  },
+  {
+    "order_date": "2026-07-25T00:00:00.000Z",
+    "revenue_paise": "25608548",
+    "running_revenue_paise": "14247671223"
+  },
+  {
+    "order_date": "2026-07-26T00:00:00.000Z",
+    "revenue_paise": "26677587",
+    "running_revenue_paise": "14274348810"
+  },
+  {
+    "order_date": "2026-07-27T00:00:00.000Z",
+    "revenue_paise": "21697974",
+    "running_revenue_paise": "14296046784"
+  },
+  {
+    "order_date": "2026-07-28T00:00:00.000Z",
+    "revenue_paise": "18430101",
+    "running_revenue_paise": "14314476885"
+  },
+  {
+    "order_date": "2026-07-29T00:00:00.000Z",
+    "revenue_paise": "24003596",
+    "running_revenue_paise": "14338480481"
+  },
+  {
+    "order_date": "2026-07-30T00:00:00.000Z",
+    "revenue_paise": "23099027",
+    "running_revenue_paise": "14361579508"
+  },
+  {
+    "order_date": "2026-07-31T00:00:00.000Z",
+    "revenue_paise": "24451072",
+    "running_revenue_paise": "14386030580"
+  },
+  {
+    "order_date": "2026-08-01T00:00:00.000Z",
+    "revenue_paise": "27289882",
+    "running_revenue_paise": "14413320462"
+  },
+  {
+    "order_date": "2026-08-02T00:00:00.000Z",
+    "revenue_paise": "26086368",
+    "running_revenue_paise": "14439406830"
+  },
+  {
+    "order_date": "2026-08-03T00:00:00.000Z",
+    "revenue_paise": "22670125",
+    "running_revenue_paise": "14462076955"
+  },
+  {
+    "order_date": "2026-08-04T00:00:00.000Z",
+    "revenue_paise": "25880160",
+    "running_revenue_paise": "14487957115"
+  },
+  {
+    "order_date": "2026-08-05T00:00:00.000Z",
+    "revenue_paise": "23160295",
+    "running_revenue_paise": "14511117410"
+  },
+  {
+    "order_date": "2026-08-06T00:00:00.000Z",
+    "revenue_paise": "20090776",
+    "running_revenue_paise": "14531208186"
+  },
+  {
+    "order_date": "2026-08-07T00:00:00.000Z",
+    "revenue_paise": "25397629",
+    "running_revenue_paise": "14556605815"
+  },
+  {
+    "order_date": "2026-08-08T00:00:00.000Z",
+    "revenue_paise": "25386507",
+    "running_revenue_paise": "14581992322"
+  },
+  {
+    "order_date": "2026-08-09T00:00:00.000Z",
+    "revenue_paise": "26418547",
+    "running_revenue_paise": "14608410869"
+  },
+  {
+    "order_date": "2026-08-10T00:00:00.000Z",
+    "revenue_paise": "20806766",
+    "running_revenue_paise": "14629217635"
+  },
+  {
+    "order_date": "2026-08-11T00:00:00.000Z",
+    "revenue_paise": "22303724",
+    "running_revenue_paise": "14651521359"
+  },
+  {
+    "order_date": "2026-08-12T00:00:00.000Z",
+    "revenue_paise": "22519327",
+    "running_revenue_paise": "14674040686"
+  },
+  {
+    "order_date": "2026-08-13T00:00:00.000Z",
+    "revenue_paise": "20892073",
+    "running_revenue_paise": "14694932759"
+  },
+  {
+    "order_date": "2026-08-14T00:00:00.000Z",
+    "revenue_paise": "22788560",
+    "running_revenue_paise": "14717721319"
+  },
+  {
+    "order_date": "2026-08-15T00:00:00.000Z",
+    "revenue_paise": "29763473",
+    "running_revenue_paise": "14747484792"
+  },
+  {
+    "order_date": "2026-08-16T00:00:00.000Z",
+    "revenue_paise": "19797700",
+    "running_revenue_paise": "14767282492"
+  },
+  {
+    "order_date": "2026-08-17T00:00:00.000Z",
+    "revenue_paise": "25162526",
+    "running_revenue_paise": "14792445018"
+  },
+  {
+    "order_date": "2026-08-18T00:00:00.000Z",
+    "revenue_paise": "26238375",
+    "running_revenue_paise": "14818683393"
+  },
+  {
+    "order_date": "2026-08-19T00:00:00.000Z",
+    "revenue_paise": "21903535",
+    "running_revenue_paise": "14840586928"
+  },
+  {
+    "order_date": "2026-08-20T00:00:00.000Z",
+    "revenue_paise": "23328753",
+    "running_revenue_paise": "14863915681"
+  },
+  {
+    "order_date": "2026-08-21T00:00:00.000Z",
+    "revenue_paise": "20365208",
+    "running_revenue_paise": "14884280889"
+  },
+  {
+    "order_date": "2026-08-22T00:00:00.000Z",
+    "revenue_paise": "23799555",
+    "running_revenue_paise": "14908080444"
+  },
+  {
+    "order_date": "2026-08-23T00:00:00.000Z",
+    "revenue_paise": "26155420",
+    "running_revenue_paise": "14934235864"
+  },
+  {
+    "order_date": "2026-08-24T00:00:00.000Z",
+    "revenue_paise": "21703619",
+    "running_revenue_paise": "14955939483"
+  },
+  {
+    "order_date": "2026-08-25T00:00:00.000Z",
+    "revenue_paise": "24947315",
+    "running_revenue_paise": "14980886798"
+  },
+  {
+    "order_date": "2026-08-26T00:00:00.000Z",
+    "revenue_paise": "21232034",
+    "running_revenue_paise": "15002118832"
+  },
+  {
+    "order_date": "2026-08-27T00:00:00.000Z",
+    "revenue_paise": "21177109",
+    "running_revenue_paise": "15023295941"
+  },
+  {
+    "order_date": "2026-08-28T00:00:00.000Z",
+    "revenue_paise": "23675424",
+    "running_revenue_paise": "15046971365"
+  },
+  {
+    "order_date": "2026-08-29T00:00:00.000Z",
+    "revenue_paise": "28828125",
+    "running_revenue_paise": "15075799490"
+  },
+  {
+    "order_date": "2026-08-30T00:00:00.000Z",
+    "revenue_paise": "21506725",
+    "running_revenue_paise": "15097306215"
+  },
+  {
+    "order_date": "2026-08-31T00:00:00.000Z",
+    "revenue_paise": "19286783",
+    "running_revenue_paise": "15116592998"
+  },
+  {
+    "order_date": "2026-09-01T00:00:00.000Z",
+    "revenue_paise": "23749530",
+    "running_revenue_paise": "15140342528"
+  },
+  {
+    "order_date": "2026-09-02T00:00:00.000Z",
+    "revenue_paise": "21430930",
+    "running_revenue_paise": "15161773458"
+  },
+  {
+    "order_date": "2026-09-03T00:00:00.000Z",
+    "revenue_paise": "23839445",
+    "running_revenue_paise": "15185612903"
+  },
+  {
+    "order_date": "2026-09-04T00:00:00.000Z",
+    "revenue_paise": "23234404",
+    "running_revenue_paise": "15208847307"
+  },
+  {
+    "order_date": "2026-09-05T00:00:00.000Z",
+    "revenue_paise": "29712690",
+    "running_revenue_paise": "15238559997"
+  },
+  {
+    "order_date": "2026-09-06T00:00:00.000Z",
+    "revenue_paise": "27461410",
+    "running_revenue_paise": "15266021407"
+  },
+  {
+    "order_date": "2026-09-07T00:00:00.000Z",
+    "revenue_paise": "20453852",
+    "running_revenue_paise": "15286475259"
+  },
+  {
+    "order_date": "2026-09-08T00:00:00.000Z",
+    "revenue_paise": "20711962",
+    "running_revenue_paise": "15307187221"
+  },
+  {
+    "order_date": "2026-09-09T00:00:00.000Z",
+    "revenue_paise": "22326943",
+    "running_revenue_paise": "15329514164"
+  },
+  {
+    "order_date": "2026-09-10T00:00:00.000Z",
+    "revenue_paise": "21178722",
+    "running_revenue_paise": "15350692886"
+  },
+  {
+    "order_date": "2026-09-11T00:00:00.000Z",
+    "revenue_paise": "22702349",
+    "running_revenue_paise": "15373395235"
+  },
+  {
+    "order_date": "2026-09-12T00:00:00.000Z",
+    "revenue_paise": "26488024",
+    "running_revenue_paise": "15399883259"
+  },
+  {
+    "order_date": "2026-09-13T00:00:00.000Z",
+    "revenue_paise": "28788313",
+    "running_revenue_paise": "15428671572"
+  },
+  {
+    "order_date": "2026-09-14T00:00:00.000Z",
+    "revenue_paise": "21871433",
+    "running_revenue_paise": "15450543005"
+  },
+  {
+    "order_date": "2026-09-15T00:00:00.000Z",
+    "revenue_paise": "23346482",
+    "running_revenue_paise": "15473889487"
+  },
+  {
+    "order_date": "2026-09-16T00:00:00.000Z",
+    "revenue_paise": "23818282",
+    "running_revenue_paise": "15497707769"
+  },
+  {
+    "order_date": "2026-09-17T00:00:00.000Z",
+    "revenue_paise": "27077605",
+    "running_revenue_paise": "15524785374"
+  },
+  {
+    "order_date": "2026-09-18T00:00:00.000Z",
+    "revenue_paise": "17019046",
+    "running_revenue_paise": "15541804420"
+  },
+  {
+    "order_date": "2026-09-19T00:00:00.000Z",
+    "revenue_paise": "28142028",
+    "running_revenue_paise": "15569946448"
+  },
+  {
+    "order_date": "2026-09-20T00:00:00.000Z",
+    "revenue_paise": "29256379",
+    "running_revenue_paise": "15599202827"
+  },
+  {
+    "order_date": "2026-09-21T00:00:00.000Z",
+    "revenue_paise": "21409124",
+    "running_revenue_paise": "15620611951"
+  },
+  {
+    "order_date": "2026-09-22T00:00:00.000Z",
+    "revenue_paise": "25321539",
+    "running_revenue_paise": "15645933490"
+  },
+  {
+    "order_date": "2026-09-23T00:00:00.000Z",
+    "revenue_paise": "24249423",
+    "running_revenue_paise": "15670182913"
+  },
+  {
+    "order_date": "2026-09-24T00:00:00.000Z",
+    "revenue_paise": "21315154",
+    "running_revenue_paise": "15691498067"
+  },
+  {
+    "order_date": "2026-09-25T00:00:00.000Z",
+    "revenue_paise": "24298623",
+    "running_revenue_paise": "15715796690"
+  },
+  {
+    "order_date": "2026-09-26T00:00:00.000Z",
+    "revenue_paise": "29778689",
+    "running_revenue_paise": "15745575379"
+  },
+  {
+    "order_date": "2026-09-27T00:00:00.000Z",
+    "revenue_paise": "22800494",
+    "running_revenue_paise": "15768375873"
+  },
+  {
+    "order_date": "2026-09-28T00:00:00.000Z",
+    "revenue_paise": "28466605",
+    "running_revenue_paise": "15796842478"
+  },
+  {
+    "order_date": "2026-09-29T00:00:00.000Z",
+    "revenue_paise": "20346424",
+    "running_revenue_paise": "15817188902"
+  },
+  {
+    "order_date": "2026-09-30T00:00:00.000Z",
+    "revenue_paise": "28297453",
+    "running_revenue_paise": "15845486355"
+  },
+  {
+    "order_date": "2026-10-01T00:00:00.000Z",
+    "revenue_paise": "29419906",
+    "running_revenue_paise": "15874906261"
+  },
+  {
+    "order_date": "2026-10-02T00:00:00.000Z",
+    "revenue_paise": "30660783",
+    "running_revenue_paise": "15905567044"
+  },
+  {
+    "order_date": "2026-10-03T00:00:00.000Z",
+    "revenue_paise": "34056563",
+    "running_revenue_paise": "15939623607"
+  },
+  {
+    "order_date": "2026-10-04T00:00:00.000Z",
+    "revenue_paise": "40823666",
+    "running_revenue_paise": "15980447273"
+  },
+  {
+    "order_date": "2026-10-05T00:00:00.000Z",
+    "revenue_paise": "29702067",
+    "running_revenue_paise": "16010149340"
+  },
+  {
+    "order_date": "2026-10-06T00:00:00.000Z",
+    "revenue_paise": "24338496",
+    "running_revenue_paise": "16034487836"
+  },
+  {
+    "order_date": "2026-10-07T00:00:00.000Z",
+    "revenue_paise": "29914797",
+    "running_revenue_paise": "16064402633"
+  },
+  {
+    "order_date": "2026-10-08T00:00:00.000Z",
+    "revenue_paise": "27118115",
+    "running_revenue_paise": "16091520748"
+  },
+  {
+    "order_date": "2026-10-09T00:00:00.000Z",
+    "revenue_paise": "27540171",
+    "running_revenue_paise": "16119060919"
+  },
+  {
+    "order_date": "2026-10-10T00:00:00.000Z",
+    "revenue_paise": "41887551",
+    "running_revenue_paise": "16160948470"
+  },
+  {
+    "order_date": "2026-10-11T00:00:00.000Z",
+    "revenue_paise": "38725523",
+    "running_revenue_paise": "16199673993"
+  },
+  {
+    "order_date": "2026-10-12T00:00:00.000Z",
+    "revenue_paise": "32321904",
+    "running_revenue_paise": "16231995897"
+  },
+  {
+    "order_date": "2026-10-13T00:00:00.000Z",
+    "revenue_paise": "33498895",
+    "running_revenue_paise": "16265494792"
+  },
+  {
+    "order_date": "2026-10-14T00:00:00.000Z",
+    "revenue_paise": "26480484",
+    "running_revenue_paise": "16291975276"
+  },
+  {
+    "order_date": "2026-10-15T00:00:00.000Z",
+    "revenue_paise": "29323625",
+    "running_revenue_paise": "16321298901"
+  },
+  {
+    "order_date": "2026-10-16T00:00:00.000Z",
+    "revenue_paise": "27911432",
+    "running_revenue_paise": "16349210333"
+  },
+  {
+    "order_date": "2026-10-17T00:00:00.000Z",
+    "revenue_paise": "30916891",
+    "running_revenue_paise": "16380127224"
+  },
+  {
+    "order_date": "2026-10-18T00:00:00.000Z",
+    "revenue_paise": "38850917",
+    "running_revenue_paise": "16418978141"
+  },
+  {
+    "order_date": "2026-10-19T00:00:00.000Z",
+    "revenue_paise": "25996969",
+    "running_revenue_paise": "16444975110"
+  },
+  {
+    "order_date": "2026-10-20T00:00:00.000Z",
+    "revenue_paise": "26742493",
+    "running_revenue_paise": "16471717603"
+  },
+  {
+    "order_date": "2026-10-21T00:00:00.000Z",
+    "revenue_paise": "31542179",
+    "running_revenue_paise": "16503259782"
+  },
+  {
+    "order_date": "2026-10-22T00:00:00.000Z",
+    "revenue_paise": "31250864",
+    "running_revenue_paise": "16534510646"
+  },
+  {
+    "order_date": "2026-10-23T00:00:00.000Z",
+    "revenue_paise": "30558558",
+    "running_revenue_paise": "16565069204"
+  },
+  {
+    "order_date": "2026-10-24T00:00:00.000Z",
+    "revenue_paise": "36834975",
+    "running_revenue_paise": "16601904179"
+  },
+  {
+    "order_date": "2026-10-25T00:00:00.000Z",
+    "revenue_paise": "36003009",
+    "running_revenue_paise": "16637907188"
+  },
+  {
+    "order_date": "2026-10-26T00:00:00.000Z",
+    "revenue_paise": "30207657",
+    "running_revenue_paise": "16668114845"
+  },
+  {
+    "order_date": "2026-10-27T00:00:00.000Z",
+    "revenue_paise": "26091004",
+    "running_revenue_paise": "16694205849"
+  },
+  {
+    "order_date": "2026-10-28T00:00:00.000Z",
+    "revenue_paise": "28869224",
+    "running_revenue_paise": "16723075073"
+  },
+  {
+    "order_date": "2026-10-29T00:00:00.000Z",
+    "revenue_paise": "31004350",
+    "running_revenue_paise": "16754079423"
+  },
+  {
+    "order_date": "2026-10-30T00:00:00.000Z",
+    "revenue_paise": "33674769",
+    "running_revenue_paise": "16787754192"
+  },
+  {
+    "order_date": "2026-10-31T00:00:00.000Z",
+    "revenue_paise": "34487373",
+    "running_revenue_paise": "16822241565"
+  },
+  {
+    "order_date": "2026-11-01T00:00:00.000Z",
+    "revenue_paise": "44797639",
+    "running_revenue_paise": "16867039204"
+  },
+  {
+    "order_date": "2026-11-02T00:00:00.000Z",
+    "revenue_paise": "41025883",
+    "running_revenue_paise": "16908065087"
+  },
+  {
+    "order_date": "2026-11-03T00:00:00.000Z",
+    "revenue_paise": "41005191",
+    "running_revenue_paise": "16949070278"
+  },
+  {
+    "order_date": "2026-11-04T00:00:00.000Z",
+    "revenue_paise": "39368422",
+    "running_revenue_paise": "16988438700"
+  },
+  {
+    "order_date": "2026-11-05T00:00:00.000Z",
+    "revenue_paise": "41554121",
+    "running_revenue_paise": "17029992821"
+  },
+  {
+    "order_date": "2026-11-06T00:00:00.000Z",
+    "revenue_paise": "41031644",
+    "running_revenue_paise": "17071024465"
+  },
+  {
+    "order_date": "2026-11-07T00:00:00.000Z",
+    "revenue_paise": "44727232",
+    "running_revenue_paise": "17115751697"
+  },
+  {
+    "order_date": "2026-11-08T00:00:00.000Z",
+    "revenue_paise": "42734709",
+    "running_revenue_paise": "17158486406"
+  },
+  {
+    "order_date": "2026-11-09T00:00:00.000Z",
+    "revenue_paise": "33313892",
+    "running_revenue_paise": "17191800298"
+  },
+  {
+    "order_date": "2026-11-10T00:00:00.000Z",
+    "revenue_paise": "41622628",
+    "running_revenue_paise": "17233422926"
+  },
+  {
+    "order_date": "2026-11-11T00:00:00.000Z",
+    "revenue_paise": "31320303",
+    "running_revenue_paise": "17264743229"
+  },
+  {
+    "order_date": "2026-11-12T00:00:00.000Z",
+    "revenue_paise": "39170393",
+    "running_revenue_paise": "17303913622"
+  },
+  {
+    "order_date": "2026-11-13T00:00:00.000Z",
+    "revenue_paise": "42142569",
+    "running_revenue_paise": "17346056191"
+  },
+  {
+    "order_date": "2026-11-14T00:00:00.000Z",
+    "revenue_paise": "51016972",
+    "running_revenue_paise": "17397073163"
+  },
+  {
+    "order_date": "2026-11-15T00:00:00.000Z",
+    "revenue_paise": "47473418",
+    "running_revenue_paise": "17444546581"
+  },
+  {
+    "order_date": "2026-11-16T00:00:00.000Z",
+    "revenue_paise": "39571418",
+    "running_revenue_paise": "17484117999"
+  },
+  {
+    "order_date": "2026-11-17T00:00:00.000Z",
+    "revenue_paise": "39619090",
+    "running_revenue_paise": "17523737089"
+  },
+  {
+    "order_date": "2026-11-18T00:00:00.000Z",
+    "revenue_paise": "42588038",
+    "running_revenue_paise": "17566325127"
+  },
+  {
+    "order_date": "2026-11-19T00:00:00.000Z",
+    "revenue_paise": "39057403",
+    "running_revenue_paise": "17605382530"
+  },
+  {
+    "order_date": "2026-11-20T00:00:00.000Z",
+    "revenue_paise": "40003883",
+    "running_revenue_paise": "17645386413"
+  },
+  {
+    "order_date": "2026-11-21T00:00:00.000Z",
+    "revenue_paise": "50907955",
+    "running_revenue_paise": "17696294368"
+  },
+  {
+    "order_date": "2026-11-22T00:00:00.000Z",
+    "revenue_paise": "52051695",
+    "running_revenue_paise": "17748346063"
+  },
+  {
+    "order_date": "2026-11-23T00:00:00.000Z",
+    "revenue_paise": "40110664",
+    "running_revenue_paise": "17788456727"
+  },
+  {
+    "order_date": "2026-11-24T00:00:00.000Z",
+    "revenue_paise": "43882771",
+    "running_revenue_paise": "17832339498"
+  },
+  {
+    "order_date": "2026-11-25T00:00:00.000Z",
+    "revenue_paise": "42499831",
+    "running_revenue_paise": "17874839329"
+  },
+  {
+    "order_date": "2026-11-26T00:00:00.000Z",
+    "revenue_paise": "45756182",
+    "running_revenue_paise": "17920595511"
+  },
+  {
+    "order_date": "2026-11-27T00:00:00.000Z",
+    "revenue_paise": "41669140",
+    "running_revenue_paise": "17962264651"
+  },
+  {
+    "order_date": "2026-11-28T00:00:00.000Z",
+    "revenue_paise": "62622704",
+    "running_revenue_paise": "18024887355"
+  },
+  {
+    "order_date": "2026-11-29T00:00:00.000Z",
+    "revenue_paise": "56856128",
+    "running_revenue_paise": "18081743483"
+  },
+  {
+    "order_date": "2026-11-30T00:00:00.000Z",
+    "revenue_paise": "40786531",
+    "running_revenue_paise": "18122530014"
+  }
+]
