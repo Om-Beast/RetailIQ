@@ -115,7 +115,7 @@ Executed evidence is recorded in [docs/validation](docs/validation):
 - 23 browser interaction checks, including filtering, search, pagination, detail, date presets, empty state, sorting, theme and downloads. Mobile CSS was checked in a **390×844 iframe viewport**, with 375px client width after the scrollbar; this is not a physical-device test.
 - Seven workbook totals reconcile to independent Python controls. An input change proved dependent revenue recalculation before the input was restored. Saved XLSX files were checked for formula errors, and a browser-downloaded workbook matched the original SHA256.
 
-SQL ran in **PGlite's actual PostgreSQL engine compiled to WebAssembly**, not a networked PostgreSQL server. CI configuration is supplied; a GitHub-hosted Actions run is not claimed. Microsoft Desktop feature execution and Docker deployment were not available for verification.
+SQL ran in **PGlite's actual PostgreSQL engine compiled to WebAssembly**, not a networked PostgreSQL server. GitHub Actions regenerates the data and runs the Python, TypeScript and PostgreSQL checks, lint and production build. See the [successful publication validation](https://github.com/Om-Beast/RetailIQ/actions/runs/46547675165) and the [continuous validation workflow](https://github.com/Om-Beast/RetailIQ/actions/workflows/ci.yml). Microsoft Desktop feature execution and Docker deployment were not available for verification.
 
 ## Technology
 
