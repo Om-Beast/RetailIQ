@@ -1,0 +1,50 @@
+version: 2
+models:
+  - name: stg_sales
+    description: One row per attempted sales line, including cancelled and stockout lines.
+    columns:
+      - name: line_id
+        tests: [unique, not_null]
+      - name: order_date
+        tests: [not_null]
+      - name: order_id
+        tests: [not_null]
+      - name: channel_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_channels')
+              field: channel_id
+      - name: status
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['fulfilled', 'cancelled', 'stockout']
+      - name: net_revenue_paise
+        tests: [not_null]
+      - name: contribution_paise
+        tests: [not_null]
+  - name: stg_channels
+    description: One row per sales channel.
+    columns:
+      - name: channel_id
+        tests: [unique, not_null]
+      - name: channel
+        tests: [not_null]
+  - name: mart_daily_channel
+    description: Daily channel metrics; returns attributed to original order date. Orders and ratios must be recomputed at broader grains.
+    columns:
+      - name: order_date
+        tests: [not_null]
+      - name: channel_id
+        tests: [not_null]
+      - name: channel
+        tests: [not_null]
+      - name: net_revenue_paise
+        description: Gross sales minus discounts and observed refunds, in INR paise.
+      - name: aov_paise
+        description: Net revenue divided by distinct fulfilled orders within the daily channel grain; null on zero denominator.
+      - name: contribution_margin
+        description: Contribution divided by net revenue; null on zero denominator.
+      - name: unit_return_rate
+        description: Returned units divided by shipped units; recent orders have immature returns.

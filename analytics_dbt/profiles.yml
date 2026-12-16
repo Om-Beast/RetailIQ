@@ -1,0 +1,8 @@
+retailiq_analytics:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: retailiq.duckdb
+      schema: analytics
+      threads: 4
