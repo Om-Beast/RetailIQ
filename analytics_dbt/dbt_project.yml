@@ -1,0 +1,14 @@
+name: retailiq_analytics
+version: '1.0.0'
+config-version: 2
+profile: retailiq_analytics
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+clean-targets: ["target", "dbt_packages"]
+models:
+  retailiq_analytics:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
